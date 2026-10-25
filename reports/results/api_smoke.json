@@ -1,0 +1,46 @@
+{
+  "device": "cpu",
+  "health": {
+    "status": "ok",
+    "backend": "lora"
+  },
+  "requests": [
+    {
+      "narrative": "While driving about 40 mph the brake pedal went to the floor and the car did not slow down. I rear-ended the vehicle in front of me. My passenger was taken to the hospital with a neck injury.",
+      "status": 200,
+      "response": {
+        "record": {
+          "components": [
+            "SERVICE BRAKES"
+          ],
+          "crash": true,
+          "fire": false,
+          "injured": 1,
+          "deaths": 0
+        },
+        "backend": "lora",
+        "latency_ms": 2684.6
+      },
+      "wall_s": 2.69
+    },
+    {
+      "narrative": "The rearview camera screen goes black when I shift into reverse. It has happened several times this month and the dealer could not find the problem.",
+      "status": 200,
+      "response": {
+        "record": {
+          "components": [
+            "BACK OVER PREVENTION"
+          ],
+          "crash": false,
+          "fire": false,
+          "injured": 0,
+          "deaths": 0
+        },
+        "backend": "lora",
+        "latency_ms": 2562.0
+      },
+      "wall_s": 2.57
+    }
+  ],
+  "empty_narrative_status": 422
+}

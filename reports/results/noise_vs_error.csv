@@ -1,0 +1,1987 @@
+system,decision,field,nhtsa,reference,model,kind,direction,odino
+keyword,component:AIR BAGS,components,False,False,True,model error,model says yes,11728650
+keyword,component:ELECTRICAL SYSTEM,components,True,True,False,model error,model says no,11728650
+keyword,component:SEAT BELTS,components,False,False,True,model error,model says yes,11728650
+keyword,component:SERVICE BRAKES,components,False,False,True,model error,model says yes,11728650
+keyword,deaths,deaths,True,True,False,model error,model says no,11728650
+keyword,component:STRUCTURE,components,True,False,False,label noise,model says no,11731981
+keyword,component:VISIBILITY,components,False,True,True,label noise,model says yes,11731981
+keyword,component:WHEELS AND TIRES,components,False,False,True,model error,model says yes,11731981
+keyword,component:ELECTRICAL SYSTEM,components,True,True,False,model error,model says no,11733079
+keyword,component:FUEL/PROPULSION SYSTEM,components,False,False,True,model error,model says yes,11733079
+keyword,component:LATCHES/LOCKS/LINKAGES,components,False,False,True,model error,model says yes,11733079
+keyword,component:STEERING,components,False,True,True,label noise,model says yes,11733079
+keyword,deaths,deaths,True,False,False,label noise,model says no,11733079
+keyword,component:VISIBILITY,components,False,True,True,label noise,model says yes,11733326
+keyword,crash,crash,True,False,False,label noise,model says no,11733742
+keyword,injured,injured,True,False,False,label noise,model says no,11733742
+keyword,component:AIR BAGS,components,False,False,True,model error,model says yes,11734004
+keyword,component:ENGINE,components,True,False,False,label noise,model says no,11734004
+keyword,component:FUEL/PROPULSION SYSTEM,components,True,False,False,label noise,model says no,11734004
+keyword,component:SERVICE BRAKES,components,False,False,True,model error,model says yes,11734004
+keyword,component:STEERING,components,False,False,True,model error,model says yes,11734004
+keyword,component:VEHICLE SPEED CONTROL,components,True,True,False,model error,model says no,11734004
+keyword,component:ENGINE,components,False,False,True,model error,model says yes,11734606
+keyword,component:ENGINE,components,False,False,True,model error,model says yes,11734722
+keyword,component:SUSPENSION,components,True,False,False,label noise,model says no,11734722
+keyword,component:ENGINE,components,True,False,False,label noise,model says no,11734923
+keyword,component:SERVICE BRAKES,components,True,True,False,model error,model says no,11734923
+keyword,component:UNKNOWN OR OTHER,components,False,True,True,label noise,model says yes,11734923
+keyword,component:ELECTRICAL SYSTEM,components,False,True,True,label noise,model says yes,11735479
+keyword,component:LANE DEPARTURE,components,True,False,False,label noise,model says no,11735479
+keyword,component:POWER TRAIN,components,False,False,True,model error,model says yes,11735479
+keyword,injured,injured,True,False,False,label noise,model says no,11735954
+keyword,component:ENGINE,components,False,False,True,model error,model says yes,11737084
+keyword,component:UNKNOWN OR OTHER,components,True,False,False,label noise,model says no,11737084
+keyword,component:ENGINE,components,False,False,True,model error,model says yes,11737493
+keyword,component:FUEL/PROPULSION SYSTEM,components,False,True,True,label noise,model says yes,11737493
+keyword,component:SERVICE BRAKES,components,True,False,False,label noise,model says no,11737493
+keyword,component:SERVICE BRAKES,components,True,False,False,label noise,model says no,11737530
+keyword,component:UNKNOWN OR OTHER,components,False,True,True,label noise,model says yes,11737530
+keyword,injured,injured,True,False,False,label noise,model says no,11737530
+keyword,component:ELECTRICAL SYSTEM,components,True,False,False,label noise,model says no,11737810
+keyword,component:FORWARD COLLISION AVOIDANCE,components,True,True,False,model error,model says no,11737810
+keyword,component:LATCHES/LOCKS/LINKAGES,components,False,False,True,model error,model says yes,11737810
+keyword,injured,injured,True,False,False,label noise,model says no,11737810
+keyword,component:FUEL/PROPULSION SYSTEM,components,True,False,False,label noise,model says no,11737888
+keyword,component:ENGINE,components,True,False,False,label noise,model says no,11738920
+keyword,component:LATCHES/LOCKS/LINKAGES,components,False,False,True,model error,model says yes,11738920
+keyword,component:SERVICE BRAKES,components,False,False,True,model error,model says yes,11738920
+keyword,component:STEERING,components,True,True,False,model error,model says no,11738920
+keyword,component:ENGINE,components,False,False,True,model error,model says yes,11739168
+keyword,component:STRUCTURE,components,False,False,True,model error,model says yes,11739168
+keyword,component:AIR BAGS,components,False,True,True,label noise,model says yes,11739611
+keyword,component:STEERING,components,False,False,True,model error,model says yes,11739611
+keyword,component:VEHICLE SPEED CONTROL,components,True,True,False,model error,model says no,11739611
+keyword,crash,crash,False,False,True,model error,model says yes,11739724
+keyword,injured,injured,True,True,False,model error,model says no,11739724
+keyword,component:AIR BAGS,components,False,False,True,model error,model says yes,11739960
+keyword,component:VEHICLE SPEED CONTROL,components,True,False,False,label noise,model says no,11739960
+keyword,component:ENGINE,components,False,False,True,model error,model says yes,11740444
+keyword,component:FORWARD COLLISION AVOIDANCE,components,True,False,False,label noise,model says no,11740444
+keyword,component:ENGINE,components,False,False,True,model error,model says yes,11741522
+keyword,component:STEERING,components,False,False,True,model error,model says yes,11741522
+keyword,component:UNKNOWN OR OTHER,components,True,False,False,label noise,model says no,11741522
+keyword,deaths,deaths,False,False,True,model error,model says yes,11741522
+keyword,component:ENGINE,components,False,False,True,model error,model says yes,11742245
+keyword,component:SERVICE BRAKES,components,True,True,False,model error,model says no,11742245
+keyword,component:ENGINE,components,True,False,False,label noise,model says no,11742388
+keyword,component:STRUCTURE,components,False,False,True,model error,model says yes,11742388
+keyword,component:SERVICE BRAKES,components,False,False,True,model error,model says yes,11742642
+keyword,crash,crash,True,False,False,label noise,model says no,11742802
+keyword,component:WHEELS AND TIRES,components,False,False,True,model error,model says yes,11742992
+keyword,crash,crash,False,False,True,model error,model says yes,11742992
+keyword,component:BACK OVER PREVENTION,components,True,False,False,label noise,model says no,11743489
+keyword,component:ENGINE,components,False,False,True,model error,model says yes,11743489
+keyword,component:FUEL/PROPULSION SYSTEM,components,True,False,False,label noise,model says no,11743489
+keyword,component:SERVICE BRAKES,components,True,False,False,label noise,model says no,11743489
+keyword,component:STRUCTURE,components,False,False,True,model error,model says yes,11743489
+keyword,component:VEHICLE SPEED CONTROL,components,False,True,True,label noise,model says yes,11743489
+keyword,component:ELECTRICAL SYSTEM,components,False,False,True,model error,model says yes,11744116
+keyword,component:STRUCTURE,components,False,False,True,model error,model says yes,11744116
+keyword,component:UNKNOWN OR OTHER,components,True,False,False,label noise,model says no,11744116
+keyword,component:BACK OVER PREVENTION,components,True,True,False,model error,model says no,11744502
+keyword,component:UNKNOWN OR OTHER,components,False,False,True,model error,model says yes,11744502
+keyword,deaths,deaths,True,False,False,label noise,model says no,11744662
+keyword,component:ENGINE,components,True,False,False,label noise,model says no,11745341
+keyword,component:FUEL/PROPULSION SYSTEM,components,True,False,False,label noise,model says no,11745341
+keyword,component:VEHICLE SPEED CONTROL,components,False,False,True,model error,model says yes,11745341
+keyword,crash,crash,True,True,False,model error,model says no,11745341
+keyword,component:ELECTRICAL SYSTEM,components,True,False,False,label noise,model says no,11745882
+keyword,component:VISIBILITY,components,False,False,True,model error,model says yes,11745882
+keyword,component:UNKNOWN OR OTHER,components,True,False,False,label noise,model says no,11745882
+keyword,component:STEERING,components,False,False,True,model error,model says yes,11745901
+keyword,component:UNKNOWN OR OTHER,components,True,False,False,label noise,model says no,11746093
+keyword,crash,crash,False,False,True,model error,model says yes,11746093
+keyword,component:ENGINE,components,False,True,True,label noise,model says yes,11746535
+keyword,component:FORWARD COLLISION AVOIDANCE,components,True,True,False,model error,model says no,11746992
+keyword,component:SERVICE BRAKES,components,True,False,False,label noise,model says no,11746992
+keyword,component:UNKNOWN OR OTHER,components,False,False,True,model error,model says yes,11746992
+keyword,component:LATCHES/LOCKS/LINKAGES,components,False,False,True,model error,model says yes,11747188
+keyword,component:AIR BAGS,components,True,False,False,label noise,model says no,11748070
+keyword,component:ELECTRICAL SYSTEM,components,True,False,False,label noise,model says no,11748070
+keyword,component:STRUCTURE,components,False,False,True,model error,model says yes,11748070
+keyword,component:VISIBILITY,components,False,False,True,model error,model says yes,11748070
+keyword,component:SERVICE BRAKES,components,True,False,False,label noise,model says no,11748603
+keyword,component:UNKNOWN OR OTHER,components,False,True,True,label noise,model says yes,11748603
+keyword,crash,crash,True,False,False,label noise,model says no,11748603
+keyword,component:ELECTRICAL SYSTEM,components,True,False,False,label noise,model says no,11748978
+keyword,component:LATCHES/LOCKS/LINKAGES,components,False,True,True,label noise,model says yes,11748978
+keyword,component:SEATS,components,False,False,True,model error,model says yes,11748978
+keyword,component:LATCHES/LOCKS/LINKAGES,components,False,True,True,label noise,model says yes,11749002
+keyword,component:UNKNOWN OR OTHER,components,True,False,False,label noise,model says no,11749002
+keyword,component:ELECTRICAL SYSTEM,components,False,False,True,model error,model says yes,11749003
+keyword,component:SEATS,components,False,False,True,model error,model says yes,11749003
+keyword,deaths,deaths,False,False,True,model error,model says yes,11749003
+keyword,component:ELECTRICAL SYSTEM,components,True,False,False,label noise,model says no,11749271
+keyword,component:FUEL/PROPULSION SYSTEM,components,True,False,False,label noise,model says no,11749271
+keyword,component:ENGINE,components,False,True,True,label noise,model says yes,11749658
+keyword,component:FORWARD COLLISION AVOIDANCE,components,True,False,False,label noise,model says no,11749658
+keyword,component:SERVICE BRAKES,components,True,False,False,label noise,model says no,11749658
+keyword,component:SUSPENSION,components,True,False,False,label noise,model says no,11749658
+keyword,component:ELECTRICAL SYSTEM,components,False,False,True,model error,model says yes,11750627
+keyword,component:SEAT BELTS,components,True,False,False,label noise,model says no,11750627
+keyword,component:STEERING,components,False,False,True,model error,model says yes,11750627
+keyword,component:ENGINE,components,True,False,False,label noise,model says no,11750722
+keyword,component:VEHICLE SPEED CONTROL,components,False,True,True,label noise,model says yes,11750722
+keyword,component:WHEELS AND TIRES,components,False,False,True,model error,model says yes,11750722
+keyword,component:UNKNOWN OR OTHER,components,True,False,False,label noise,model says no,11750722
+keyword,component:STRUCTURE,components,True,True,False,model error,model says no,11751552
+keyword,component:ELECTRICAL SYSTEM,components,False,False,True,model error,model says yes,11752336
+keyword,component:STRUCTURE,components,False,False,True,model error,model says yes,11752336
+keyword,component:ELECTRICAL SYSTEM,components,False,False,True,model error,model says yes,11752997
+keyword,crash,crash,False,False,True,model error,model says yes,11752997
+keyword,injured,injured,True,False,False,label noise,model says no,11753127
+keyword,component:STEERING,components,False,True,True,label noise,model says yes,11753134
+keyword,component:STRUCTURE,components,True,True,False,model error,model says no,11753134
+keyword,component:ENGINE,components,True,False,False,label noise,model says no,11753707
+keyword,component:WHEELS AND TIRES,components,False,False,True,model error,model says yes,11754969
+keyword,component:STRUCTURE,components,False,False,True,model error,model says yes,11755594
+keyword,fire,fire,True,False,False,label noise,model says no,11755594
+keyword,component:ELECTRICAL SYSTEM,components,False,False,True,model error,model says yes,11758280
+keyword,component:ENGINE,components,False,False,True,model error,model says yes,11758280
+keyword,injured,injured,False,False,True,model error,model says yes,11758489
+keyword,deaths,deaths,True,False,False,label noise,model says no,11758645
+keyword,component:VISIBILITY,components,False,True,True,label noise,model says yes,11758832
+keyword,component:UNKNOWN OR OTHER,components,True,False,False,label noise,model says no,11758832
+keyword,component:FUEL/PROPULSION SYSTEM,components,False,False,True,model error,model says yes,11759722
+keyword,component:WHEELS AND TIRES,components,False,False,True,model error,model says yes,11759722
+keyword,component:AIR BAGS,components,False,False,True,model error,model says yes,11759787
+keyword,component:ENGINE,components,True,False,False,label noise,model says no,11759787
+keyword,fire,fire,False,False,True,model error,model says yes,11759787
+keyword,component:ELECTRICAL SYSTEM,components,True,False,False,label noise,model says no,11760647
+keyword,component:ELECTRICAL SYSTEM,components,False,True,True,label noise,model says yes,11761027
+keyword,component:ENGINE,components,True,False,False,label noise,model says no,11761027
+keyword,component:FUEL/PROPULSION SYSTEM,components,False,True,True,label noise,model says yes,11761027
+keyword,component:BACK OVER PREVENTION,components,False,True,True,label noise,model says yes,11761061
+keyword,component:ELECTRICAL SYSTEM,components,True,False,False,label noise,model says no,11761061
+keyword,component:BACK OVER PREVENTION,components,True,False,False,label noise,model says no,11761157
+keyword,component:ELECTRICAL SYSTEM,components,False,True,True,label noise,model says yes,11761157
+keyword,component:SERVICE BRAKES,components,False,False,True,model error,model says yes,11761157
+keyword,component:STEERING,components,True,False,False,label noise,model says no,11761157
+keyword,component:STRUCTURE,components,False,False,True,model error,model says yes,11761157
+keyword,component:UNKNOWN OR OTHER,components,True,False,False,label noise,model says no,11761157
+keyword,component:STRUCTURE,components,False,True,True,label noise,model says yes,11761796
+keyword,component:VISIBILITY,components,False,False,True,model error,model says yes,11761796
+keyword,component:UNKNOWN OR OTHER,components,True,False,False,label noise,model says no,11761796
+keyword,crash,crash,False,False,True,model error,model says yes,11761796
+keyword,component:ENGINE,components,False,False,True,model error,model says yes,11762352
+keyword,component:FUEL/PROPULSION SYSTEM,components,False,False,True,model error,model says yes,11762711
+keyword,component:STEERING,components,False,False,True,model error,model says yes,11762711
+keyword,component:UNKNOWN OR OTHER,components,True,False,False,label noise,model says no,11762711
+keyword,component:STEERING,components,False,False,True,model error,model says yes,11763340
+keyword,component:ELECTRICAL SYSTEM,components,False,False,True,model error,model says yes,11763361
+keyword,component:FUEL/PROPULSION SYSTEM,components,True,False,False,label noise,model says no,11763361
+keyword,component:VEHICLE SPEED CONTROL,components,False,False,True,model error,model says yes,11763361
+keyword,component:SEATS,components,False,False,True,model error,model says yes,11763792
+keyword,component:SUSPENSION,components,True,True,False,model error,model says no,11763792
+keyword,crash,crash,True,True,False,model error,model says no,11763792
+keyword,deaths,deaths,True,True,False,model error,model says no,11763792
+keyword,component:POWER TRAIN,components,False,False,True,model error,model says yes,11764091
+keyword,component:SEATS,components,False,False,True,model error,model says yes,11764091
+keyword,injured,injured,True,True,False,model error,model says no,11764091
+keyword,component:ELECTRICAL SYSTEM,components,True,False,False,label noise,model says no,11765184
+keyword,component:FUEL/PROPULSION SYSTEM,components,True,False,False,label noise,model says no,11765184
+keyword,injured,injured,True,True,False,model error,model says no,11765184
+keyword,component:STRUCTURE,components,False,False,True,model error,model says yes,11765298
+keyword,component:ELECTRICAL SYSTEM,components,True,False,False,label noise,model says no,11765301
+keyword,component:ENGINE,components,False,True,True,label noise,model says yes,11765301
+keyword,component:POWER TRAIN,components,True,False,False,label noise,model says no,11765301
+keyword,component:VEHICLE SPEED CONTROL,components,True,False,False,label noise,model says no,11765301
+keyword,component:ENGINE,components,True,False,False,label noise,model says no,11765955
+keyword,component:VEHICLE SPEED CONTROL,components,False,False,True,model error,model says yes,11765955
+keyword,component:AIR BAGS,components,False,False,True,model error,model says yes,11766819
+keyword,component:ELECTRICAL SYSTEM,components,False,True,True,label noise,model says yes,11766819
+keyword,component:FORWARD COLLISION AVOIDANCE,components,True,False,False,label noise,model says no,11766819
+keyword,component:FUEL/PROPULSION SYSTEM,components,True,False,False,label noise,model says no,11766819
+keyword,component:ELECTRICAL SYSTEM,components,True,False,False,label noise,model says no,11767563
+keyword,crash,crash,True,True,False,model error,model says no,11767563
+keyword,injured,injured,True,False,False,label noise,model says no,11767563
+tfidf,component:AIR BAGS,components,False,False,True,model error,model says yes,11728650
+tfidf,component:ELECTRICAL SYSTEM,components,True,True,False,model error,model says no,11728650
+tfidf,component:STRUCTURE,components,True,False,False,label noise,model says no,11731981
+tfidf,component:VISIBILITY,components,False,True,True,label noise,model says yes,11731981
+tfidf,component:UNKNOWN OR OTHER,components,False,False,True,model error,model says yes,11731981
+tfidf,component:STEERING,components,False,True,True,label noise,model says yes,11733079
+tfidf,deaths,deaths,True,False,False,label noise,model says no,11733079
+tfidf,component:FORWARD COLLISION AVOIDANCE,components,False,False,True,model error,model says yes,11733742
+tfidf,injured,injured,True,False,False,label noise,model says no,11733742
+tfidf,component:ENGINE,components,True,False,False,label noise,model says no,11734004
+tfidf,component:FORWARD COLLISION AVOIDANCE,components,False,False,True,model error,model says yes,11734004
+tfidf,component:FUEL/PROPULSION SYSTEM,components,True,False,False,label noise,model says no,11734004
+tfidf,component:VEHICLE SPEED CONTROL,components,True,True,False,model error,model says no,11734004
+tfidf,component:ELECTRICAL SYSTEM,components,False,False,True,model error,model says yes,11734606
+tfidf,component:SERVICE BRAKES,components,True,False,False,label noise,model says no,11734722
+tfidf,component:SUSPENSION,components,True,False,False,label noise,model says no,11734722
+tfidf,component:ELECTRICAL SYSTEM,components,False,False,True,model error,model says yes,11734923
+tfidf,component:SERVICE BRAKES,components,True,True,False,model error,model says no,11734923
+tfidf,component:UNKNOWN OR OTHER,components,False,True,True,label noise,model says yes,11734923
+tfidf,injured,injured,False,False,True,model error,model says yes,11734923
+tfidf,component:BACK OVER PREVENTION,components,True,True,False,model error,model says no,11735479
+tfidf,component:ELECTRICAL SYSTEM,components,False,True,True,label noise,model says yes,11735479
+tfidf,component:LANE DEPARTURE,components,True,False,False,label noise,model says no,11735479
+tfidf,component:FORWARD COLLISION AVOIDANCE,components,False,False,True,model error,model says yes,11735954
+tfidf,component:FUEL/PROPULSION SYSTEM,components,True,False,False,label noise,model says no,11736819
+tfidf,component:UNKNOWN OR OTHER,components,True,False,False,label noise,model says no,11737084
+tfidf,component:SERVICE BRAKES,components,True,False,False,label noise,model says no,11737493
+tfidf,component:SERVICE BRAKES,components,True,False,False,label noise,model says no,11737530
+tfidf,component:UNKNOWN OR OTHER,components,False,True,True,label noise,model says yes,11737530
+tfidf,component:ELECTRICAL SYSTEM,components,True,False,False,label noise,model says no,11737810
+tfidf,component:FORWARD COLLISION AVOIDANCE,components,True,True,False,model error,model says no,11737810
+tfidf,injured,injured,True,False,False,label noise,model says no,11737810
+tfidf,component:ELECTRICAL SYSTEM,components,False,False,True,model error,model says yes,11737888
+tfidf,component:FUEL/PROPULSION SYSTEM,components,True,False,False,label noise,model says no,11737888
+tfidf,component:UNKNOWN OR OTHER,components,False,False,True,model error,model says yes,11737888
+tfidf,component:ENGINE,components,True,False,False,label noise,model says no,11738920
+tfidf,component:FORWARD COLLISION AVOIDANCE,components,False,True,True,label noise,model says yes,11738920
+tfidf,component:STEERING,components,True,True,False,model error,model says no,11738920
+tfidf,component:AIR BAGS,components,False,True,True,label noise,model says yes,11739611
+tfidf,component:POWER TRAIN,components,True,False,False,label noise,model says no,11739611
+tfidf,crash,crash,False,False,True,model error,model says yes,11739724
+tfidf,injured,injured,True,True,False,model error,model says no,11739724
+tfidf,component:FORWARD COLLISION AVOIDANCE,components,False,False,True,model error,model says yes,11739960
+tfidf,component:SERVICE BRAKES,components,True,True,False,model error,model says no,11739960
+tfidf,component:VEHICLE SPEED CONTROL,components,True,False,False,label noise,model says no,11739960
+tfidf,component:ELECTRICAL SYSTEM,components,False,False,True,model error,model says yes,11740444
+tfidf,component:STRUCTURE,components,True,False,False,label noise,model says no,11740444
+tfidf,injured,injured,False,False,True,model error,model says yes,11740444
+tfidf,component:STEERING,components,False,False,True,model error,model says yes,11741522
+tfidf,component:STRUCTURE,components,True,True,False,model error,model says no,11741522
+tfidf,component:SUSPENSION,components,False,False,True,model error,model says yes,11741522
+tfidf,component:UNKNOWN OR OTHER,components,True,False,False,label noise,model says no,11741522
+tfidf,crash,crash,True,True,False,model error,model says no,11741522
+tfidf,component:POWER TRAIN,components,True,True,False,model error,model says no,11742245
+tfidf,component:ELECTRICAL SYSTEM,components,False,False,True,model error,model says yes,11742388
+tfidf,component:FUEL/PROPULSION SYSTEM,components,True,True,False,model error,model says no,11742388
+tfidf,component:FORWARD COLLISION AVOIDANCE,components,True,True,False,model error,model says no,11742642
+tfidf,component:VEHICLE SPEED CONTROL,components,False,False,True,model error,model says yes,11742642
+tfidf,injured,injured,True,True,False,model error,model says no,11742642
+tfidf,component:AIR BAGS,components,True,True,False,model error,model says no,11742802
+tfidf,component:SEATS,components,False,False,True,model error,model says yes,11742802
+tfidf,crash,crash,True,False,False,label noise,model says no,11742802
+tfidf,component:ELECTRICAL SYSTEM,components,False,False,True,model error,model says yes,11742992
+tfidf,component:BACK OVER PREVENTION,components,True,False,False,label noise,model says no,11743489
+tfidf,component:ENGINE,components,False,False,True,model error,model says yes,11743489
+tfidf,component:FUEL/PROPULSION SYSTEM,components,True,False,False,label noise,model says no,11743489
+tfidf,component:SERVICE BRAKES,components,True,False,False,label noise,model says no,11743489
+tfidf,component:VEHICLE SPEED CONTROL,components,False,True,True,label noise,model says yes,11743489
+tfidf,component:UNKNOWN OR OTHER,components,False,False,True,model error,model says yes,11743489
+tfidf,component:UNKNOWN OR OTHER,components,False,False,True,model error,model says yes,11743877
+tfidf,component:ELECTRICAL SYSTEM,components,False,False,True,model error,model says yes,11744116
+tfidf,component:UNKNOWN OR OTHER,components,True,False,False,label noise,model says no,11744116
+tfidf,crash,crash,False,True,True,label noise,model says yes,11744662
+tfidf,deaths,deaths,True,False,False,label noise,model says no,11744662
+tfidf,component:AIR BAGS,components,False,False,True,model error,model says yes,11745341
+tfidf,component:ENGINE,components,True,False,False,label noise,model says no,11745341
+tfidf,component:FUEL/PROPULSION SYSTEM,components,True,False,False,label noise,model says no,11745341
+tfidf,component:STRUCTURE,components,False,False,True,model error,model says yes,11745622
+tfidf,component:SUSPENSION,components,True,True,False,model error,model says no,11745622
+tfidf,component:STRUCTURE,components,True,True,False,model error,model says no,11746093
+tfidf,component:FORWARD COLLISION AVOIDANCE,components,True,True,False,model error,model says no,11746992
+tfidf,component:SERVICE BRAKES,components,True,False,False,label noise,model says no,11746992
+tfidf,component:UNKNOWN OR OTHER,components,False,False,True,model error,model says yes,11746992
+tfidf,injured,injured,True,True,False,model error,model says no,11746992
+tfidf,component:AIR BAGS,components,True,False,False,label noise,model says no,11748070
+tfidf,component:ENGINE,components,False,False,True,model error,model says yes,11748070
+tfidf,component:POWER TRAIN,components,True,True,False,model error,model says no,11748070
+tfidf,component:UNKNOWN OR OTHER,components,False,False,True,model error,model says yes,11748070
+tfidf,component:SERVICE BRAKES,components,True,False,False,label noise,model says no,11748603
+tfidf,component:UNKNOWN OR OTHER,components,False,True,True,label noise,model says yes,11748603
+tfidf,crash,crash,True,False,False,label noise,model says no,11748603
+tfidf,component:STRUCTURE,components,False,False,True,model error,model says yes,11748978
+tfidf,component:STRUCTURE,components,False,False,True,model error,model says yes,11749002
+tfidf,component:UNKNOWN OR OTHER,components,True,False,False,label noise,model says no,11749002
+tfidf,injured,injured,True,False,False,label noise,model says no,11749003
+tfidf,component:ELECTRICAL SYSTEM,components,True,False,False,label noise,model says no,11749271
+tfidf,component:FUEL/PROPULSION SYSTEM,components,True,False,False,label noise,model says no,11749271
+tfidf,component:FORWARD COLLISION AVOIDANCE,components,True,False,False,label noise,model says no,11749658
+tfidf,component:SERVICE BRAKES,components,True,False,False,label noise,model says no,11749658
+tfidf,component:SUSPENSION,components,True,False,False,label noise,model says no,11749658
+tfidf,component:UNKNOWN OR OTHER,components,False,False,True,model error,model says yes,11749658
+tfidf,component:ELECTRICAL SYSTEM,components,False,False,True,model error,model says yes,11750627
+tfidf,component:FORWARD COLLISION AVOIDANCE,components,False,False,True,model error,model says yes,11750627
+tfidf,component:LANE DEPARTURE,components,True,True,False,model error,model says no,11750627
+tfidf,component:SEAT BELTS,components,True,False,False,label noise,model says no,11750627
+tfidf,injured,injured,False,False,True,model error,model says yes,11750627
+tfidf,deaths,deaths,True,True,False,model error,model says no,11750627
+tfidf,component:ENGINE,components,True,False,False,label noise,model says no,11750722
+tfidf,component:SUSPENSION,components,False,False,True,model error,model says yes,11750722
+tfidf,component:FORWARD COLLISION AVOIDANCE,components,False,False,True,model error,model says yes,11751487
+tfidf,component:SERVICE BRAKES,components,False,False,True,model error,model says yes,11751487
+tfidf,injured,injured,False,False,True,model error,model says yes,11751487
+tfidf,component:ELECTRICAL SYSTEM,components,False,False,True,model error,model says yes,11752336
+tfidf,component:UNKNOWN OR OTHER,components,False,False,True,model error,model says yes,11752997
+tfidf,component:FORWARD COLLISION AVOIDANCE,components,False,False,True,model error,model says yes,11753127
+tfidf,component:SEATS,components,False,False,True,model error,model says yes,11753127
+tfidf,component:STEERING,components,False,True,True,label noise,model says yes,11753134
+tfidf,component:STRUCTURE,components,True,True,False,model error,model says no,11753134
+tfidf,component:ENGINE,components,True,False,False,label noise,model says no,11753707
+tfidf,fire,fire,True,False,False,label noise,model says no,11755594
+tfidf,component:ELECTRICAL SYSTEM,components,False,False,True,model error,model says yes,11758182
+tfidf,component:ENGINE,components,False,False,True,model error,model says yes,11758182
+tfidf,component:UNKNOWN OR OTHER,components,True,True,False,model error,model says no,11758182
+tfidf,injured,injured,False,False,True,model error,model says yes,11758182
+tfidf,component:FORWARD COLLISION AVOIDANCE,components,False,False,True,model error,model says yes,11758489
+tfidf,deaths,deaths,True,False,False,label noise,model says no,11758645
+tfidf,component:VISIBILITY,components,False,True,True,label noise,model says yes,11758832
+tfidf,component:SUSPENSION,components,False,True,True,label noise,model says yes,11759722
+tfidf,component:ENGINE,components,True,False,False,label noise,model says no,11759787
+tfidf,component:ELECTRICAL SYSTEM,components,True,False,False,label noise,model says no,11760647
+tfidf,injured,injured,False,False,True,model error,model says yes,11760678
+tfidf,component:ELECTRICAL SYSTEM,components,False,True,True,label noise,model says yes,11761027
+tfidf,component:ENGINE,components,True,False,False,label noise,model says no,11761027
+tfidf,component:BACK OVER PREVENTION,components,False,True,True,label noise,model says yes,11761061
+tfidf,component:ELECTRICAL SYSTEM,components,True,False,False,label noise,model says no,11761061
+tfidf,component:UNKNOWN OR OTHER,components,False,False,True,model error,model says yes,11761061
+tfidf,component:BACK OVER PREVENTION,components,True,False,False,label noise,model says no,11761157
+tfidf,component:FORWARD COLLISION AVOIDANCE,components,False,False,True,model error,model says yes,11761157
+tfidf,component:STEERING,components,True,False,False,label noise,model says no,11761157
+tfidf,component:UNKNOWN OR OTHER,components,True,False,False,label noise,model says no,11761157
+tfidf,component:ELECTRICAL SYSTEM,components,False,False,True,model error,model says yes,11761596
+tfidf,component:LANE DEPARTURE,components,True,True,False,model error,model says no,11761596
+tfidf,component:STRUCTURE,components,False,True,True,label noise,model says yes,11761796
+tfidf,component:ELECTRICAL SYSTEM,components,False,False,True,model error,model says yes,11762352
+tfidf,component:ENGINE,components,False,False,True,model error,model says yes,11762352
+tfidf,component:STEERING,components,False,False,True,model error,model says yes,11762711
+tfidf,component:UNKNOWN OR OTHER,components,True,False,False,label noise,model says no,11762711
+tfidf,component:SERVICE BRAKES,components,True,True,False,model error,model says no,11763340
+tfidf,component:ELECTRICAL SYSTEM,components,False,False,True,model error,model says yes,11763361
+tfidf,component:FUEL/PROPULSION SYSTEM,components,True,False,False,label noise,model says no,11763361
+tfidf,component:POWER TRAIN,components,False,False,True,model error,model says yes,11763361
+tfidf,injured,injured,False,False,True,model error,model says yes,11763792
+tfidf,deaths,deaths,True,True,False,model error,model says no,11763792
+tfidf,crash,crash,False,False,True,model error,model says yes,11764091
+tfidf,injured,injured,True,True,False,model error,model says no,11764091
+tfidf,component:STRUCTURE,components,False,False,True,model error,model says yes,11765065
+tfidf,component:ELECTRICAL SYSTEM,components,True,False,False,label noise,model says no,11765184
+tfidf,component:FUEL/PROPULSION SYSTEM,components,True,False,False,label noise,model says no,11765184
+tfidf,injured,injured,True,True,False,model error,model says no,11765184
+tfidf,component:SUSPENSION,components,False,False,True,model error,model says yes,11765298
+tfidf,component:ENGINE,components,False,True,True,label noise,model says yes,11765301
+tfidf,component:POWER TRAIN,components,True,False,False,label noise,model says no,11765301
+tfidf,component:VEHICLE SPEED CONTROL,components,True,False,False,label noise,model says no,11765301
+tfidf,component:ENGINE,components,True,False,False,label noise,model says no,11765955
+tfidf,component:POWER TRAIN,components,False,True,True,label noise,model says yes,11765955
+tfidf,component:FUEL/PROPULSION SYSTEM,components,True,False,False,label noise,model says no,11766819
+tfidf,component:LANE DEPARTURE,components,False,True,True,label noise,model says yes,11766819
+tfidf,component:STEERING,components,True,False,False,label noise,model says no,11766819
+tfidf,injured,injured,False,False,True,model error,model says yes,11766819
+tfidf,component:ELECTRICAL SYSTEM,components,True,False,False,label noise,model says no,11767563
+tfidf,component:SERVICE BRAKES,components,True,True,False,model error,model says no,11767563
+tfidf,component:VEHICLE SPEED CONTROL,components,True,True,False,model error,model says no,11767563
+tfidf,component:UNKNOWN OR OTHER,components,False,False,True,model error,model says yes,11767563
+tfidf,injured,injured,True,False,False,label noise,model says no,11767563
+tfidf,deaths,deaths,True,True,False,model error,model says no,11767563
+tfidf_full,component:ELECTRICAL SYSTEM,components,True,True,False,model error,model says no,11728650
+tfidf_full,component:SEAT BELTS,components,False,False,True,model error,model says yes,11728650
+tfidf_full,component:STRUCTURE,components,True,False,False,label noise,model says no,11731981
+tfidf_full,component:UNKNOWN OR OTHER,components,False,False,True,model error,model says yes,11731981
+tfidf_full,component:STEERING,components,False,True,True,label noise,model says yes,11733079
+tfidf_full,deaths,deaths,True,False,False,label noise,model says no,11733079
+tfidf_full,component:UNKNOWN OR OTHER,components,False,False,True,model error,model says yes,11733326
+tfidf_full,component:FORWARD COLLISION AVOIDANCE,components,False,False,True,model error,model says yes,11733742
+tfidf_full,injured,injured,True,False,False,label noise,model says no,11733742
+tfidf_full,component:ENGINE,components,True,False,False,label noise,model says no,11734004
+tfidf_full,component:FUEL/PROPULSION SYSTEM,components,True,False,False,label noise,model says no,11734004
+tfidf_full,component:UNKNOWN OR OTHER,components,False,False,True,model error,model says yes,11734004
+tfidf_full,component:SERVICE BRAKES,components,True,False,False,label noise,model says no,11734722
+tfidf_full,component:SUSPENSION,components,True,False,False,label noise,model says no,11734722
+tfidf_full,component:ELECTRICAL SYSTEM,components,False,False,True,model error,model says yes,11734923
+tfidf_full,component:ENGINE,components,True,False,False,label noise,model says no,11734923
+tfidf_full,injured,injured,False,False,True,model error,model says yes,11734923
+tfidf_full,component:ELECTRICAL SYSTEM,components,False,True,True,label noise,model says yes,11735479
+tfidf_full,component:LANE DEPARTURE,components,True,False,False,label noise,model says no,11735479
+tfidf_full,component:VISIBILITY,components,False,False,True,model error,model says yes,11735479
+tfidf_full,component:FUEL/PROPULSION SYSTEM,components,True,False,False,label noise,model says no,11736819
+tfidf_full,component:FUEL/PROPULSION SYSTEM,components,False,True,True,label noise,model says yes,11737493
+tfidf_full,component:SERVICE BRAKES,components,True,False,False,label noise,model says no,11737493
+tfidf_full,component:SERVICE BRAKES,components,True,False,False,label noise,model says no,11737530
+tfidf_full,component:UNKNOWN OR OTHER,components,False,True,True,label noise,model says yes,11737530
+tfidf_full,component:ELECTRICAL SYSTEM,components,True,False,False,label noise,model says no,11737810
+tfidf_full,component:FORWARD COLLISION AVOIDANCE,components,True,True,False,model error,model says no,11737810
+tfidf_full,injured,injured,True,False,False,label noise,model says no,11737810
+tfidf_full,component:ELECTRICAL SYSTEM,components,False,False,True,model error,model says yes,11737888
+tfidf_full,component:ENGINE,components,True,False,False,label noise,model says no,11738920
+tfidf_full,component:UNKNOWN OR OTHER,components,False,False,True,model error,model says yes,11738920
+tfidf_full,component:POWER TRAIN,components,True,False,False,label noise,model says no,11739611
+tfidf_full,component:STEERING,components,False,False,True,model error,model says yes,11739611
+tfidf_full,crash,crash,False,False,True,model error,model says yes,11739724
+tfidf_full,injured,injured,True,True,False,model error,model says no,11739724
+tfidf_full,component:VEHICLE SPEED CONTROL,components,True,False,False,label noise,model says no,11739960
+tfidf_full,component:STRUCTURE,components,True,False,False,label noise,model says no,11740444
+tfidf_full,injured,injured,False,False,True,model error,model says yes,11740444
+tfidf_full,component:STEERING,components,False,False,True,model error,model says yes,11741522
+tfidf_full,component:STRUCTURE,components,True,True,False,model error,model says no,11741522
+tfidf_full,component:SUSPENSION,components,False,False,True,model error,model says yes,11741522
+tfidf_full,component:UNKNOWN OR OTHER,components,True,False,False,label noise,model says no,11741522
+tfidf_full,crash,crash,True,True,False,model error,model says no,11741522
+tfidf_full,component:ELECTRICAL SYSTEM,components,True,False,False,label noise,model says no,11742245
+tfidf_full,component:POWER TRAIN,components,True,True,False,model error,model says no,11742245
+tfidf_full,component:FUEL/PROPULSION SYSTEM,components,True,True,False,model error,model says no,11742388
+tfidf_full,injured,injured,False,False,True,model error,model says yes,11742388
+tfidf_full,component:FORWARD COLLISION AVOIDANCE,components,True,True,False,model error,model says no,11742642
+tfidf_full,component:SERVICE BRAKES,components,False,False,True,model error,model says yes,11742642
+tfidf_full,crash,crash,True,False,False,label noise,model says no,11742802
+tfidf_full,component:BACK OVER PREVENTION,components,True,False,False,label noise,model says no,11743489
+tfidf_full,component:FUEL/PROPULSION SYSTEM,components,True,False,False,label noise,model says no,11743489
+tfidf_full,component:SERVICE BRAKES,components,True,False,False,label noise,model says no,11743489
+tfidf_full,component:VEHICLE SPEED CONTROL,components,False,True,True,label noise,model says yes,11743489
+tfidf_full,component:UNKNOWN OR OTHER,components,False,False,True,model error,model says yes,11743489
+tfidf_full,component:ELECTRICAL SYSTEM,components,False,False,True,model error,model says yes,11744116
+tfidf_full,component:LIGHTING,components,False,True,True,label noise,model says yes,11744116
+tfidf_full,crash,crash,False,True,True,label noise,model says yes,11744662
+tfidf_full,deaths,deaths,True,False,False,label noise,model says no,11744662
+tfidf_full,component:ENGINE,components,True,False,False,label noise,model says no,11745341
+tfidf_full,component:FUEL/PROPULSION SYSTEM,components,True,False,False,label noise,model says no,11745341
+tfidf_full,component:UNKNOWN OR OTHER,components,False,False,True,model error,model says yes,11745341
+tfidf_full,component:UNKNOWN OR OTHER,components,True,False,False,label noise,model says no,11745882
+tfidf_full,component:STEERING,components,False,False,True,model error,model says yes,11745901
+tfidf_full,component:STRUCTURE,components,True,True,False,model error,model says no,11746093
+tfidf_full,component:FORWARD COLLISION AVOIDANCE,components,True,True,False,model error,model says no,11746992
+tfidf_full,component:AIR BAGS,components,True,False,False,label noise,model says no,11748070
+tfidf_full,component:POWER TRAIN,components,True,True,False,model error,model says no,11748070
+tfidf_full,component:UNKNOWN OR OTHER,components,False,False,True,model error,model says yes,11748070
+tfidf_full,component:SERVICE BRAKES,components,True,False,False,label noise,model says no,11748603
+tfidf_full,component:UNKNOWN OR OTHER,components,False,True,True,label noise,model says yes,11748603
+tfidf_full,component:SEAT BELTS,components,True,True,False,model error,model says no,11748978
+tfidf_full,component:STRUCTURE,components,False,False,True,model error,model says yes,11748978
+tfidf_full,component:UNKNOWN OR OTHER,components,False,False,True,model error,model says yes,11748978
+tfidf_full,component:LATCHES/LOCKS/LINKAGES,components,False,True,True,label noise,model says yes,11749002
+tfidf_full,component:STRUCTURE,components,False,False,True,model error,model says yes,11749002
+tfidf_full,injured,injured,True,False,False,label noise,model says no,11749003
+tfidf_full,component:ELECTRICAL SYSTEM,components,True,False,False,label noise,model says no,11749271
+tfidf_full,component:FUEL/PROPULSION SYSTEM,components,True,False,False,label noise,model says no,11749271
+tfidf_full,component:UNKNOWN OR OTHER,components,False,False,True,model error,model says yes,11749271
+tfidf_full,component:FORWARD COLLISION AVOIDANCE,components,True,False,False,label noise,model says no,11749658
+tfidf_full,component:LIGHTING,components,False,False,True,model error,model says yes,11749658
+tfidf_full,component:SERVICE BRAKES,components,True,False,False,label noise,model says no,11749658
+tfidf_full,component:SUSPENSION,components,True,False,False,label noise,model says no,11749658
+tfidf_full,component:UNKNOWN OR OTHER,components,False,False,True,model error,model says yes,11750357
+tfidf_full,component:FORWARD COLLISION AVOIDANCE,components,False,False,True,model error,model says yes,11750627
+tfidf_full,component:SEAT BELTS,components,True,False,False,label noise,model says no,11750627
+tfidf_full,component:STEERING,components,False,False,True,model error,model says yes,11750627
+tfidf_full,injured,injured,False,False,True,model error,model says yes,11750627
+tfidf_full,deaths,deaths,True,True,False,model error,model says no,11750627
+tfidf_full,component:ENGINE,components,True,False,False,label noise,model says no,11750722
+tfidf_full,component:SUSPENSION,components,False,False,True,model error,model says yes,11750722
+tfidf_full,injured,injured,False,False,True,model error,model says yes,11751487
+tfidf_full,component:BACK OVER PREVENTION,components,False,False,True,model error,model says yes,11751552
+tfidf_full,component:UNKNOWN OR OTHER,components,False,False,True,model error,model says yes,11752997
+tfidf_full,component:STEERING,components,False,True,True,label noise,model says yes,11753134
+tfidf_full,component:STRUCTURE,components,True,True,False,model error,model says no,11753134
+tfidf_full,component:ENGINE,components,True,False,False,label noise,model says no,11753707
+tfidf_full,fire,fire,True,False,False,label noise,model says no,11755594
+tfidf_full,component:ENGINE,components,False,False,True,model error,model says yes,11758182
+tfidf_full,component:UNKNOWN OR OTHER,components,True,True,False,model error,model says no,11758182
+tfidf_full,injured,injured,False,False,True,model error,model says yes,11758645
+tfidf_full,deaths,deaths,True,False,False,label noise,model says no,11758645
+tfidf_full,component:STRUCTURE,components,False,False,True,model error,model says yes,11758832
+tfidf_full,component:SUSPENSION,components,False,True,True,label noise,model says yes,11759722
+tfidf_full,component:WHEELS AND TIRES,components,False,False,True,model error,model says yes,11759722
+tfidf_full,component:ENGINE,components,True,False,False,label noise,model says no,11759787
+tfidf_full,component:ELECTRICAL SYSTEM,components,True,False,False,label noise,model says no,11760647
+tfidf_full,component:UNKNOWN OR OTHER,components,False,False,True,model error,model says yes,11760678
+tfidf_full,component:ELECTRICAL SYSTEM,components,False,True,True,label noise,model says yes,11761027
+tfidf_full,component:ENGINE,components,True,False,False,label noise,model says no,11761027
+tfidf_full,component:UNKNOWN OR OTHER,components,False,False,True,model error,model says yes,11761061
+tfidf_full,component:FORWARD COLLISION AVOIDANCE,components,False,False,True,model error,model says yes,11761157
+tfidf_full,component:STEERING,components,True,False,False,label noise,model says no,11761157
+tfidf_full,component:STRUCTURE,components,False,True,True,label noise,model says yes,11761796
+tfidf_full,component:ENGINE,components,False,False,True,model error,model says yes,11762352
+tfidf_full,component:STEERING,components,False,False,True,model error,model says yes,11762711
+tfidf_full,component:UNKNOWN OR OTHER,components,True,False,False,label noise,model says no,11762711
+tfidf_full,component:POWER TRAIN,components,False,False,True,model error,model says yes,11763361
+tfidf_full,injured,injured,False,False,True,model error,model says yes,11763792
+tfidf_full,deaths,deaths,True,True,False,model error,model says no,11763792
+tfidf_full,component:ELECTRICAL SYSTEM,components,True,False,False,label noise,model says no,11765184
+tfidf_full,component:ENGINE,components,True,True,False,model error,model says no,11765184
+tfidf_full,component:FUEL/PROPULSION SYSTEM,components,True,False,False,label noise,model says no,11765184
+tfidf_full,component:POWER TRAIN,components,False,False,True,model error,model says yes,11765184
+tfidf_full,injured,injured,True,True,False,model error,model says no,11765184
+tfidf_full,component:SUSPENSION,components,False,False,True,model error,model says yes,11765298
+tfidf_full,component:ELECTRICAL SYSTEM,components,True,False,False,label noise,model says no,11765301
+tfidf_full,component:VEHICLE SPEED CONTROL,components,True,False,False,label noise,model says no,11765301
+tfidf_full,component:ENGINE,components,True,False,False,label noise,model says no,11765955
+tfidf_full,component:POWER TRAIN,components,False,True,True,label noise,model says yes,11765955
+tfidf_full,component:FUEL/PROPULSION SYSTEM,components,True,False,False,label noise,model says no,11766819
+tfidf_full,component:LANE DEPARTURE,components,False,True,True,label noise,model says yes,11766819
+tfidf_full,component:ELECTRICAL SYSTEM,components,True,False,False,label noise,model says no,11767563
+tfidf_full,component:SERVICE BRAKES,components,True,True,False,model error,model says no,11767563
+tfidf_full,component:VEHICLE SPEED CONTROL,components,True,True,False,model error,model says no,11767563
+tfidf_full,component:UNKNOWN OR OTHER,components,False,False,True,model error,model says yes,11767563
+tfidf_full,injured,injured,True,False,False,label noise,model says no,11767563
+tfidf_full,deaths,deaths,True,True,False,model error,model says no,11767563
+distilbert,component:AIR BAGS,components,False,False,True,model error,model says yes,11728650
+distilbert,component:ELECTRICAL SYSTEM,components,True,True,False,model error,model says no,11728650
+distilbert,component:VEHICLE SPEED CONTROL,components,False,False,True,model error,model says yes,11728650
+distilbert,component:VISIBILITY,components,False,True,True,label noise,model says yes,11731981
+distilbert,component:UNKNOWN OR OTHER,components,False,False,True,model error,model says yes,11731981
+distilbert,component:AIR BAGS,components,False,False,True,model error,model says yes,11733079
+distilbert,component:ELECTRICAL SYSTEM,components,True,True,False,model error,model says no,11733079
+distilbert,component:VEHICLE SPEED CONTROL,components,False,False,True,model error,model says yes,11733079
+distilbert,component:UNKNOWN OR OTHER,components,False,False,True,model error,model says yes,11733079
+distilbert,component:AIR BAGS,components,False,False,True,model error,model says yes,11733297
+distilbert,component:BACK OVER PREVENTION,components,True,True,False,model error,model says no,11733297
+distilbert,injured,injured,False,False,True,model error,model says yes,11733297
+distilbert,deaths,deaths,False,False,True,model error,model says yes,11733297
+distilbert,component:UNKNOWN OR OTHER,components,False,False,True,model error,model says yes,11733326
+distilbert,crash,crash,True,False,False,label noise,model says no,11733742
+distilbert,injured,injured,True,False,False,label noise,model says no,11733742
+distilbert,component:AIR BAGS,components,False,False,True,model error,model says yes,11734004
+distilbert,component:ENGINE,components,True,False,False,label noise,model says no,11734004
+distilbert,component:FUEL/PROPULSION SYSTEM,components,True,False,False,label noise,model says no,11734004
+distilbert,injured,injured,False,False,True,model error,model says yes,11734004
+distilbert,deaths,deaths,False,False,True,model error,model says yes,11734004
+distilbert,component:SERVICE BRAKES,components,True,False,False,label noise,model says no,11734722
+distilbert,component:STEERING,components,False,False,True,model error,model says yes,11734722
+distilbert,component:SUSPENSION,components,True,False,False,label noise,model says no,11734722
+distilbert,component:ELECTRICAL SYSTEM,components,False,False,True,model error,model says yes,11734923
+distilbert,component:SERVICE BRAKES,components,True,True,False,model error,model says no,11734923
+distilbert,component:UNKNOWN OR OTHER,components,False,True,True,label noise,model says yes,11734923
+distilbert,component:BACK OVER PREVENTION,components,True,True,False,model error,model says no,11735479
+distilbert,component:LANE DEPARTURE,components,True,False,False,label noise,model says no,11735479
+distilbert,component:VISIBILITY,components,False,False,True,model error,model says yes,11735479
+distilbert,component:UNKNOWN OR OTHER,components,False,False,True,model error,model says yes,11735479
+distilbert,deaths,deaths,False,False,True,model error,model says yes,11735954
+distilbert,component:FUEL/PROPULSION SYSTEM,components,True,False,False,label noise,model says no,11736819
+distilbert,component:STRUCTURE,components,False,False,True,model error,model says yes,11737084
+distilbert,deaths,deaths,False,False,True,model error,model says yes,11737245
+distilbert,component:SERVICE BRAKES,components,True,False,False,label noise,model says no,11737493
+distilbert,component:AIR BAGS,components,False,False,True,model error,model says yes,11737530
+distilbert,component:SERVICE BRAKES,components,True,False,False,label noise,model says no,11737530
+distilbert,component:VEHICLE SPEED CONTROL,components,False,False,True,model error,model says yes,11737530
+distilbert,component:ELECTRICAL SYSTEM,components,True,False,False,label noise,model says no,11737810
+distilbert,component:FORWARD COLLISION AVOIDANCE,components,True,True,False,model error,model says no,11737810
+distilbert,injured,injured,True,False,False,label noise,model says no,11737810
+distilbert,component:ELECTRICAL SYSTEM,components,False,False,True,model error,model says yes,11737888
+distilbert,component:FUEL/PROPULSION SYSTEM,components,True,False,False,label noise,model says no,11737888
+distilbert,component:ENGINE,components,True,False,False,label noise,model says no,11738920
+distilbert,component:FORWARD COLLISION AVOIDANCE,components,False,True,True,label noise,model says yes,11738920
+distilbert,component:SERVICE BRAKES,components,False,False,True,model error,model says yes,11738920
+distilbert,component:STEERING,components,True,True,False,model error,model says no,11738920
+distilbert,deaths,deaths,False,False,True,model error,model says yes,11738920
+distilbert,component:AIR BAGS,components,False,True,True,label noise,model says yes,11739611
+distilbert,component:POWER TRAIN,components,True,False,False,label noise,model says no,11739611
+distilbert,deaths,deaths,False,False,True,model error,model says yes,11739611
+distilbert,crash,crash,False,False,True,model error,model says yes,11739724
+distilbert,injured,injured,True,True,False,model error,model says no,11739724
+distilbert,component:FORWARD COLLISION AVOIDANCE,components,False,False,True,model error,model says yes,11739960
+distilbert,injured,injured,False,True,True,label noise,model says yes,11739960
+distilbert,deaths,deaths,False,False,True,model error,model says yes,11739960
+distilbert,component:FORWARD COLLISION AVOIDANCE,components,True,False,False,label noise,model says no,11740444
+distilbert,component:SEAT BELTS,components,False,False,True,model error,model says yes,11740444
+distilbert,component:STRUCTURE,components,True,False,False,label noise,model says no,11740444
+distilbert,injured,injured,False,False,True,model error,model says yes,11740444
+distilbert,deaths,deaths,False,False,True,model error,model says yes,11740444
+distilbert,component:FORWARD COLLISION AVOIDANCE,components,False,False,True,model error,model says yes,11741522
+distilbert,component:STEERING,components,False,False,True,model error,model says yes,11741522
+distilbert,component:STRUCTURE,components,True,True,False,model error,model says no,11741522
+distilbert,component:VEHICLE SPEED CONTROL,components,False,False,True,model error,model says yes,11741522
+distilbert,component:UNKNOWN OR OTHER,components,True,False,False,label noise,model says no,11741522
+distilbert,crash,crash,True,True,False,model error,model says no,11741522
+distilbert,component:FORWARD COLLISION AVOIDANCE,components,False,False,True,model error,model says yes,11742245
+distilbert,component:SERVICE BRAKES,components,True,True,False,model error,model says no,11742245
+distilbert,injured,injured,False,False,True,model error,model says yes,11742245
+distilbert,deaths,deaths,False,False,True,model error,model says yes,11742245
+distilbert,component:ELECTRICAL SYSTEM,components,False,False,True,model error,model says yes,11742388
+distilbert,component:FUEL/PROPULSION SYSTEM,components,True,True,False,model error,model says no,11742388
+distilbert,component:FORWARD COLLISION AVOIDANCE,components,True,True,False,model error,model says no,11742642
+distilbert,component:SERVICE BRAKES,components,False,False,True,model error,model says yes,11742642
+distilbert,injured,injured,True,True,False,model error,model says no,11742642
+distilbert,component:UNKNOWN OR OTHER,components,False,False,True,model error,model says yes,11742802
+distilbert,injured,injured,False,False,True,model error,model says yes,11742802
+distilbert,component:BACK OVER PREVENTION,components,True,False,False,label noise,model says no,11743489
+distilbert,component:FORWARD COLLISION AVOIDANCE,components,False,False,True,model error,model says yes,11743489
+distilbert,component:FUEL/PROPULSION SYSTEM,components,True,False,False,label noise,model says no,11743489
+distilbert,component:SERVICE BRAKES,components,True,False,False,label noise,model says no,11743489
+distilbert,component:VEHICLE SPEED CONTROL,components,False,True,True,label noise,model says yes,11743489
+distilbert,component:UNKNOWN OR OTHER,components,False,False,True,model error,model says yes,11743489
+distilbert,injured,injured,False,False,True,model error,model says yes,11743489
+distilbert,deaths,deaths,False,False,True,model error,model says yes,11743489
+distilbert,component:ELECTRICAL SYSTEM,components,False,False,True,model error,model says yes,11744116
+distilbert,component:VISIBILITY,components,False,False,True,model error,model says yes,11744116
+distilbert,component:STRUCTURE,components,False,False,True,model error,model says yes,11744502
+distilbert,component:VISIBILITY,components,False,False,True,model error,model says yes,11744502
+distilbert,crash,crash,False,True,True,label noise,model says yes,11744662
+distilbert,component:ENGINE,components,True,False,False,label noise,model says no,11745341
+distilbert,component:FUEL/PROPULSION SYSTEM,components,True,False,False,label noise,model says no,11745341
+distilbert,component:VEHICLE SPEED CONTROL,components,False,False,True,model error,model says yes,11745341
+distilbert,component:UNKNOWN OR OTHER,components,False,False,True,model error,model says yes,11745341
+distilbert,deaths,deaths,False,False,True,model error,model says yes,11745341
+distilbert,component:STRUCTURE,components,False,False,True,model error,model says yes,11745622
+distilbert,component:SUSPENSION,components,True,True,False,model error,model says no,11745622
+distilbert,component:UNKNOWN OR OTHER,components,False,False,True,model error,model says yes,11745622
+distilbert,component:LANE DEPARTURE,components,True,True,False,model error,model says no,11745882
+distilbert,deaths,deaths,False,False,True,model error,model says yes,11745901
+distilbert,component:FORWARD COLLISION AVOIDANCE,components,True,True,False,model error,model says no,11746992
+distilbert,component:SERVICE BRAKES,components,True,False,False,label noise,model says no,11746992
+distilbert,component:UNKNOWN OR OTHER,components,False,False,True,model error,model says yes,11746992
+distilbert,crash,crash,True,True,False,model error,model says no,11746992
+distilbert,injured,injured,True,True,False,model error,model says no,11746992
+distilbert,component:AIR BAGS,components,True,False,False,label noise,model says no,11748070
+distilbert,component:ENGINE,components,False,False,True,model error,model says yes,11748070
+distilbert,component:POWER TRAIN,components,True,True,False,model error,model says no,11748070
+distilbert,component:UNKNOWN OR OTHER,components,False,False,True,model error,model says yes,11748070
+distilbert,component:ELECTRICAL SYSTEM,components,False,False,True,model error,model says yes,11748603
+distilbert,component:SERVICE BRAKES,components,True,False,False,label noise,model says no,11748603
+distilbert,component:STRUCTURE,components,False,False,True,model error,model says yes,11748603
+distilbert,component:UNKNOWN OR OTHER,components,False,True,True,label noise,model says yes,11748603
+distilbert,crash,crash,True,False,False,label noise,model says no,11748603
+distilbert,component:ELECTRICAL SYSTEM,components,True,False,False,label noise,model says no,11748978
+distilbert,component:STRUCTURE,components,False,False,True,model error,model says yes,11748978
+distilbert,component:UNKNOWN OR OTHER,components,False,False,True,model error,model says yes,11748978
+distilbert,component:ELECTRICAL SYSTEM,components,False,False,True,model error,model says yes,11749002
+distilbert,component:VISIBILITY,components,False,False,True,model error,model says yes,11749002
+distilbert,component:ELECTRICAL SYSTEM,components,False,False,True,model error,model says yes,11749003
+distilbert,component:UNKNOWN OR OTHER,components,False,False,True,model error,model says yes,11749003
+distilbert,injured,injured,True,False,False,label noise,model says no,11749003
+distilbert,component:ELECTRICAL SYSTEM,components,True,False,False,label noise,model says no,11749271
+distilbert,component:FUEL/PROPULSION SYSTEM,components,True,False,False,label noise,model says no,11749271
+distilbert,component:FORWARD COLLISION AVOIDANCE,components,True,False,False,label noise,model says no,11749658
+distilbert,component:SERVICE BRAKES,components,True,False,False,label noise,model says no,11749658
+distilbert,component:VISIBILITY,components,False,False,True,model error,model says yes,11749658
+distilbert,component:UNKNOWN OR OTHER,components,False,False,True,model error,model says yes,11749658
+distilbert,component:FORWARD COLLISION AVOIDANCE,components,False,False,True,model error,model says yes,11750627
+distilbert,component:LANE DEPARTURE,components,True,True,False,model error,model says no,11750627
+distilbert,component:SEAT BELTS,components,True,False,False,label noise,model says no,11750627
+distilbert,component:STEERING,components,False,False,True,model error,model says yes,11750627
+distilbert,component:VEHICLE SPEED CONTROL,components,False,False,True,model error,model says yes,11750627
+distilbert,injured,injured,False,False,True,model error,model says yes,11750627
+distilbert,component:ENGINE,components,True,False,False,label noise,model says no,11750722
+distilbert,component:UNKNOWN OR OTHER,components,True,False,False,label noise,model says no,11750722
+distilbert,injured,injured,False,False,True,model error,model says yes,11751487
+distilbert,deaths,deaths,False,False,True,model error,model says yes,11751487
+distilbert,component:ELECTRICAL SYSTEM,components,True,True,False,model error,model says no,11751552
+distilbert,component:UNKNOWN OR OTHER,components,False,False,True,model error,model says yes,11751552
+distilbert,component:ELECTRICAL SYSTEM,components,False,False,True,model error,model says yes,11752336
+distilbert,deaths,deaths,False,False,True,model error,model says yes,11753127
+distilbert,component:STEERING,components,False,True,True,label noise,model says yes,11753134
+distilbert,component:STRUCTURE,components,True,True,False,model error,model says no,11753134
+distilbert,component:ENGINE,components,True,False,False,label noise,model says no,11753707
+distilbert,component:SERVICE BRAKES,components,True,True,False,model error,model says no,11753707
+distilbert,fire,fire,True,False,False,label noise,model says no,11755594
+distilbert,component:ELECTRICAL SYSTEM,components,False,False,True,model error,model says yes,11758182
+distilbert,component:ENGINE,components,False,False,True,model error,model says yes,11758182
+distilbert,injured,injured,False,False,True,model error,model says yes,11758489
+distilbert,deaths,deaths,False,False,True,model error,model says yes,11758489
+distilbert,component:FORWARD COLLISION AVOIDANCE,components,False,False,True,model error,model says yes,11758645
+distilbert,component:VEHICLE SPEED CONTROL,components,False,False,True,model error,model says yes,11758645
+distilbert,injured,injured,False,False,True,model error,model says yes,11758645
+distilbert,component:STRUCTURE,components,False,False,True,model error,model says yes,11758832
+distilbert,component:VISIBILITY,components,False,True,True,label noise,model says yes,11758832
+distilbert,component:AIR BAGS,components,False,False,True,model error,model says yes,11759787
+distilbert,component:ELECTRICAL SYSTEM,components,True,True,False,model error,model says no,11759787
+distilbert,component:ENGINE,components,True,False,False,label noise,model says no,11759787
+distilbert,component:VEHICLE SPEED CONTROL,components,False,False,True,model error,model says yes,11759787
+distilbert,injured,injured,False,False,True,model error,model says yes,11759787
+distilbert,deaths,deaths,False,False,True,model error,model says yes,11759787
+distilbert,component:ELECTRICAL SYSTEM,components,True,False,False,label noise,model says no,11760647
+distilbert,component:STRUCTURE,components,False,False,True,model error,model says yes,11760678
+distilbert,component:UNKNOWN OR OTHER,components,False,False,True,model error,model says yes,11760678
+distilbert,component:ELECTRICAL SYSTEM,components,False,True,True,label noise,model says yes,11761027
+distilbert,component:ENGINE,components,True,False,False,label noise,model says no,11761027
+distilbert,component:UNKNOWN OR OTHER,components,False,False,True,model error,model says yes,11761027
+distilbert,component:BACK OVER PREVENTION,components,False,True,True,label noise,model says yes,11761061
+distilbert,component:ELECTRICAL SYSTEM,components,True,False,False,label noise,model says no,11761061
+distilbert,component:VISIBILITY,components,False,False,True,model error,model says yes,11761061
+distilbert,component:UNKNOWN OR OTHER,components,False,False,True,model error,model says yes,11761061
+distilbert,component:BACK OVER PREVENTION,components,True,False,False,label noise,model says no,11761157
+distilbert,component:FORWARD COLLISION AVOIDANCE,components,False,False,True,model error,model says yes,11761157
+distilbert,component:STEERING,components,True,False,False,label noise,model says no,11761157
+distilbert,component:VEHICLE SPEED CONTROL,components,False,False,True,model error,model says yes,11761157
+distilbert,component:UNKNOWN OR OTHER,components,True,False,False,label noise,model says no,11761157
+distilbert,injured,injured,False,False,True,model error,model says yes,11761157
+distilbert,deaths,deaths,False,False,True,model error,model says yes,11761157
+distilbert,component:LANE DEPARTURE,components,True,True,False,model error,model says no,11761596
+distilbert,component:STEERING,components,False,False,True,model error,model says yes,11761596
+distilbert,component:STRUCTURE,components,False,True,True,label noise,model says yes,11761796
+distilbert,component:VISIBILITY,components,False,False,True,model error,model says yes,11761796
+distilbert,component:ENGINE,components,False,False,True,model error,model says yes,11762352
+distilbert,component:ELECTRICAL SYSTEM,components,False,False,True,model error,model says yes,11762445
+distilbert,component:LIGHTING,components,True,True,False,model error,model says no,11762445
+distilbert,component:STRUCTURE,components,False,False,True,model error,model says yes,11762445
+distilbert,component:UNKNOWN OR OTHER,components,False,False,True,model error,model says yes,11762445
+distilbert,component:STEERING,components,False,False,True,model error,model says yes,11762711
+distilbert,component:UNKNOWN OR OTHER,components,True,False,False,label noise,model says no,11762711
+distilbert,deaths,deaths,False,False,True,model error,model says yes,11763340
+distilbert,component:FUEL/PROPULSION SYSTEM,components,True,False,False,label noise,model says no,11763361
+distilbert,component:SUSPENSION,components,True,True,False,model error,model says no,11763792
+distilbert,component:VEHICLE SPEED CONTROL,components,False,False,True,model error,model says yes,11763792
+distilbert,injured,injured,False,False,True,model error,model says yes,11763792
+distilbert,crash,crash,False,False,True,model error,model says yes,11764091
+distilbert,deaths,deaths,False,False,True,model error,model says yes,11764091
+distilbert,component:UNKNOWN OR OTHER,components,False,False,True,model error,model says yes,11765065
+distilbert,component:FUEL/PROPULSION SYSTEM,components,True,False,False,label noise,model says no,11765184
+distilbert,component:UNKNOWN OR OTHER,components,False,False,True,model error,model says yes,11765184
+distilbert,injured,injured,True,True,False,model error,model says no,11765184
+distilbert,component:ELECTRICAL SYSTEM,components,True,False,False,label noise,model says no,11765301
+distilbert,component:ENGINE,components,False,True,True,label noise,model says yes,11765301
+distilbert,component:POWER TRAIN,components,True,False,False,label noise,model says no,11765301
+distilbert,component:VEHICLE SPEED CONTROL,components,True,False,False,label noise,model says no,11765301
+distilbert,component:ENGINE,components,True,False,False,label noise,model says no,11765955
+distilbert,component:POWER TRAIN,components,False,True,True,label noise,model says yes,11765955
+distilbert,component:AIR BAGS,components,False,False,True,model error,model says yes,11766819
+distilbert,component:FORWARD COLLISION AVOIDANCE,components,True,False,False,label noise,model says no,11766819
+distilbert,component:FUEL/PROPULSION SYSTEM,components,True,False,False,label noise,model says no,11766819
+distilbert,component:STEERING,components,True,False,False,label noise,model says no,11766819
+distilbert,component:VEHICLE SPEED CONTROL,components,False,False,True,model error,model says yes,11766819
+distilbert,injured,injured,False,False,True,model error,model says yes,11766819
+distilbert,deaths,deaths,False,False,True,model error,model says yes,11766819
+distilbert,component:ELECTRICAL SYSTEM,components,True,False,False,label noise,model says no,11767563
+distilbert,component:FORWARD COLLISION AVOIDANCE,components,False,False,True,model error,model says yes,11767563
+distilbert,component:VEHICLE SPEED CONTROL,components,True,True,False,model error,model says no,11767563
+distilbert,injured,injured,True,False,False,label noise,model says no,11767563
+distilbert,deaths,deaths,True,True,False,model error,model says no,11767563
+distilbert,component:UNKNOWN OR OTHER,components,False,False,True,model error,model says yes,11767694
+qwen05_zs,component:BACK OVER PREVENTION,components,False,False,True,model error,model says yes,11728650
+qwen05_zs,component:ELECTRICAL SYSTEM,components,True,True,False,model error,model says no,11728650
+qwen05_zs,component:SEATS,components,False,False,True,model error,model says yes,11728650
+qwen05_zs,deaths,deaths,True,True,False,model error,model says no,11728650
+qwen05_zs,component:BACK OVER PREVENTION,components,False,False,True,model error,model says yes,11731981
+qwen05_zs,component:ENGINE,components,False,False,True,model error,model says yes,11731981
+qwen05_zs,component:FUEL/PROPULSION SYSTEM,components,False,False,True,model error,model says yes,11731981
+qwen05_zs,component:STRUCTURE,components,True,False,False,label noise,model says no,11731981
+qwen05_zs,crash,crash,False,False,True,model error,model says yes,11731981
+qwen05_zs,injured,injured,False,False,True,model error,model says yes,11731981
+qwen05_zs,component:ELECTRICAL SYSTEM,components,True,True,False,model error,model says no,11733079
+qwen05_zs,component:ENGINE,components,False,False,True,model error,model says yes,11733079
+qwen05_zs,component:SEATS,components,False,False,True,model error,model says yes,11733079
+qwen05_zs,deaths,deaths,True,False,False,label noise,model says no,11733079
+qwen05_zs,component:BACK OVER PREVENTION,components,False,False,True,model error,model says yes,11733326
+qwen05_zs,component:ELECTRICAL SYSTEM,components,True,True,False,model error,model says no,11733326
+qwen05_zs,component:ENGINE,components,False,False,True,model error,model says yes,11733326
+qwen05_zs,component:FUEL/PROPULSION SYSTEM,components,False,False,True,model error,model says yes,11733326
+qwen05_zs,crash,crash,False,False,True,model error,model says yes,11733326
+qwen05_zs,component:SEATS,components,False,False,True,model error,model says yes,11733742
+qwen05_zs,component:SERVICE BRAKES,components,True,True,False,model error,model says no,11733742
+qwen05_zs,injured,injured,True,False,False,label noise,model says no,11733742
+qwen05_zs,component:BACK OVER PREVENTION,components,False,False,True,model error,model says yes,11734004
+qwen05_zs,component:VEHICLE SPEED CONTROL,components,True,True,False,model error,model says no,11734004
+qwen05_zs,component:ENGINE,components,False,False,True,model error,model says yes,11734606
+qwen05_zs,component:POWER TRAIN,components,True,True,False,model error,model says no,11734606
+qwen05_zs,component:SEATS,components,False,False,True,model error,model says yes,11734606
+qwen05_zs,crash,crash,False,False,True,model error,model says yes,11734606
+qwen05_zs,component:BACK OVER PREVENTION,components,False,False,True,model error,model says yes,11734722
+qwen05_zs,component:ENGINE,components,False,False,True,model error,model says yes,11734722
+qwen05_zs,component:FUEL/PROPULSION SYSTEM,components,False,False,True,model error,model says yes,11734722
+qwen05_zs,component:POWER TRAIN,components,True,True,False,model error,model says no,11734722
+qwen05_zs,component:SERVICE BRAKES,components,True,False,False,label noise,model says no,11734722
+qwen05_zs,component:SUSPENSION,components,True,False,False,label noise,model says no,11734722
+qwen05_zs,crash,crash,False,False,True,model error,model says yes,11734722
+qwen05_zs,component:FUEL/PROPULSION SYSTEM,components,False,False,True,model error,model says yes,11734923
+qwen05_zs,component:SEATS,components,False,False,True,model error,model says yes,11734923
+qwen05_zs,component:SERVICE BRAKES,components,True,True,False,model error,model says no,11734923
+qwen05_zs,crash,crash,False,False,True,model error,model says yes,11734923
+qwen05_zs,injured,injured,False,False,True,model error,model says yes,11734923
+qwen05_zs,component:ENGINE,components,False,False,True,model error,model says yes,11735479
+qwen05_zs,component:FUEL/PROPULSION SYSTEM,components,False,False,True,model error,model says yes,11735479
+qwen05_zs,component:LANE DEPARTURE,components,True,False,False,label noise,model says no,11735479
+qwen05_zs,crash,crash,False,False,True,model error,model says yes,11735479
+qwen05_zs,component:AIR BAGS,components,True,True,False,model error,model says no,11735954
+qwen05_zs,component:BACK OVER PREVENTION,components,False,False,True,model error,model says yes,11735954
+qwen05_zs,component:SEATS,components,False,False,True,model error,model says yes,11735954
+qwen05_zs,component:ELECTRICAL SYSTEM,components,True,True,False,model error,model says no,11736819
+qwen05_zs,component:FUEL/PROPULSION SYSTEM,components,True,False,False,label noise,model says no,11736819
+qwen05_zs,component:WHEELS AND TIRES,components,False,False,True,model error,model says yes,11736819
+qwen05_zs,crash,crash,False,False,True,model error,model says yes,11736819
+qwen05_zs,fire,fire,True,True,False,model error,model says no,11736819
+qwen05_zs,injured,injured,False,False,True,model error,model says yes,11736819
+qwen05_zs,component:ELECTRICAL SYSTEM,components,True,True,False,model error,model says no,11737084
+qwen05_zs,component:ENGINE,components,False,False,True,model error,model says yes,11737084
+qwen05_zs,component:SEATS,components,False,False,True,model error,model says yes,11737084
+qwen05_zs,component:UNKNOWN OR OTHER,components,True,False,False,label noise,model says no,11737084
+qwen05_zs,crash,crash,False,False,True,model error,model says yes,11737084
+qwen05_zs,injured,injured,False,False,True,model error,model says yes,11737084
+qwen05_zs,component:AIR BAGS,components,True,True,False,model error,model says no,11737245
+qwen05_zs,component:BACK OVER PREVENTION,components,False,False,True,model error,model says yes,11737245
+qwen05_zs,component:SEATS,components,False,False,True,model error,model says yes,11737245
+qwen05_zs,component:ELECTRICAL SYSTEM,components,True,True,False,model error,model says no,11737493
+qwen05_zs,component:ENGINE,components,False,False,True,model error,model says yes,11737493
+qwen05_zs,component:SEATS,components,False,False,True,model error,model says yes,11737493
+qwen05_zs,component:SERVICE BRAKES,components,True,False,False,label noise,model says no,11737493
+qwen05_zs,crash,crash,False,False,True,model error,model says yes,11737493
+qwen05_zs,component:BACK OVER PREVENTION,components,False,False,True,model error,model says yes,11737530
+qwen05_zs,component:SEATS,components,False,False,True,model error,model says yes,11737530
+qwen05_zs,component:SERVICE BRAKES,components,True,False,False,label noise,model says no,11737530
+qwen05_zs,deaths,deaths,True,True,False,model error,model says no,11737530
+qwen05_zs,component:ELECTRICAL SYSTEM,components,True,False,False,label noise,model says no,11737810
+qwen05_zs,component:ENGINE,components,False,False,True,model error,model says yes,11737810
+qwen05_zs,component:FORWARD COLLISION AVOIDANCE,components,True,True,False,model error,model says no,11737810
+qwen05_zs,component:SEATS,components,False,False,True,model error,model says yes,11737810
+qwen05_zs,component:SERVICE BRAKES,components,True,True,False,model error,model says no,11737810
+qwen05_zs,crash,crash,False,False,True,model error,model says yes,11737810
+qwen05_zs,injured,injured,True,False,False,label noise,model says no,11737810
+qwen05_zs,crash,crash,False,False,True,model error,model says yes,11737888
+qwen05_zs,injured,injured,False,False,True,model error,model says yes,11737888
+qwen05_zs,component:BACK OVER PREVENTION,components,False,False,True,model error,model says yes,11738920
+qwen05_zs,component:ENGINE,components,True,False,False,label noise,model says no,11738920
+qwen05_zs,component:SEATS,components,False,False,True,model error,model says yes,11738920
+qwen05_zs,component:STEERING,components,True,True,False,model error,model says no,11738920
+qwen05_zs,component:VEHICLE SPEED CONTROL,components,True,True,False,model error,model says no,11738920
+qwen05_zs,component:BACK OVER PREVENTION,components,False,False,True,model error,model says yes,11739168
+qwen05_zs,component:ENGINE,components,False,False,True,model error,model says yes,11739168
+qwen05_zs,component:FUEL/PROPULSION SYSTEM,components,False,False,True,model error,model says yes,11739168
+qwen05_zs,component:POWER TRAIN,components,True,True,False,model error,model says no,11739168
+qwen05_zs,crash,crash,False,False,True,model error,model says yes,11739168
+qwen05_zs,injured,injured,False,False,True,model error,model says yes,11739168
+qwen05_zs,component:BACK OVER PREVENTION,components,False,False,True,model error,model says yes,11739611
+qwen05_zs,component:ENGINE,components,False,False,True,model error,model says yes,11739611
+qwen05_zs,component:FUEL/PROPULSION SYSTEM,components,False,False,True,model error,model says yes,11739611
+qwen05_zs,component:POWER TRAIN,components,True,False,False,label noise,model says no,11739611
+qwen05_zs,component:VEHICLE SPEED CONTROL,components,True,True,False,model error,model says no,11739611
+qwen05_zs,component:BACK OVER PREVENTION,components,False,False,True,model error,model says yes,11739724
+qwen05_zs,component:ENGINE,components,False,False,True,model error,model says yes,11739724
+qwen05_zs,component:FORWARD COLLISION AVOIDANCE,components,True,True,False,model error,model says no,11739724
+qwen05_zs,component:FUEL/PROPULSION SYSTEM,components,False,False,True,model error,model says yes,11739724
+qwen05_zs,component:SERVICE BRAKES,components,True,False,False,label noise,model says no,11739724
+qwen05_zs,crash,crash,False,False,True,model error,model says yes,11739724
+qwen05_zs,injured,injured,True,True,False,model error,model says no,11739724
+qwen05_zs,component:BACK OVER PREVENTION,components,False,False,True,model error,model says yes,11739960
+qwen05_zs,component:ENGINE,components,False,False,True,model error,model says yes,11739960
+qwen05_zs,component:FUEL/PROPULSION SYSTEM,components,False,False,True,model error,model says yes,11739960
+qwen05_zs,component:SERVICE BRAKES,components,True,True,False,model error,model says no,11739960
+qwen05_zs,component:VEHICLE SPEED CONTROL,components,True,False,False,label noise,model says no,11739960
+qwen05_zs,injured,injured,False,True,True,label noise,model says yes,11739960
+qwen05_zs,component:ENGINE,components,False,False,True,model error,model says yes,11740029
+qwen05_zs,component:FUEL/PROPULSION SYSTEM,components,False,False,True,model error,model says yes,11740029
+qwen05_zs,component:STEERING,components,True,True,False,model error,model says no,11740029
+qwen05_zs,component:VEHICLE SPEED CONTROL,components,False,False,True,model error,model says yes,11740029
+qwen05_zs,crash,crash,False,False,True,model error,model says yes,11740029
+qwen05_zs,component:SEATS,components,False,False,True,model error,model says yes,11740116
+qwen05_zs,crash,crash,False,False,True,model error,model says yes,11740116
+qwen05_zs,component:AIR BAGS,components,True,True,False,model error,model says no,11740444
+qwen05_zs,component:BACK OVER PREVENTION,components,False,False,True,model error,model says yes,11740444
+qwen05_zs,component:FORWARD COLLISION AVOIDANCE,components,True,False,False,label noise,model says no,11740444
+qwen05_zs,component:SEATS,components,False,False,True,model error,model says yes,11740444
+qwen05_zs,component:STRUCTURE,components,True,False,False,label noise,model says no,11740444
+qwen05_zs,component:BACK OVER PREVENTION,components,False,False,True,model error,model says yes,11741522
+qwen05_zs,component:ENGINE,components,False,False,True,model error,model says yes,11741522
+qwen05_zs,component:FUEL/PROPULSION SYSTEM,components,False,False,True,model error,model says yes,11741522
+qwen05_zs,component:STRUCTURE,components,True,True,False,model error,model says no,11741522
+qwen05_zs,component:UNKNOWN OR OTHER,components,True,False,False,label noise,model says no,11741522
+qwen05_zs,injured,injured,False,False,True,model error,model says yes,11741522
+qwen05_zs,component:ELECTRICAL SYSTEM,components,True,False,False,label noise,model says no,11742245
+qwen05_zs,component:ENGINE,components,False,False,True,model error,model says yes,11742245
+qwen05_zs,component:POWER TRAIN,components,True,True,False,model error,model says no,11742245
+qwen05_zs,component:SEATS,components,False,False,True,model error,model says yes,11742245
+qwen05_zs,component:SERVICE BRAKES,components,True,True,False,model error,model says no,11742245
+qwen05_zs,injured,injured,False,False,True,model error,model says yes,11742245
+qwen05_zs,component:SEATS,components,False,False,True,model error,model says yes,11742388
+qwen05_zs,crash,crash,False,False,True,model error,model says yes,11742388
+qwen05_zs,injured,injured,False,False,True,model error,model says yes,11742388
+qwen05_zs,component:ENGINE,components,False,False,True,model error,model says yes,11742642
+qwen05_zs,component:FORWARD COLLISION AVOIDANCE,components,True,True,False,model error,model says no,11742642
+qwen05_zs,component:SEATS,components,False,False,True,model error,model says yes,11742642
+qwen05_zs,crash,crash,False,False,True,model error,model says yes,11742642
+qwen05_zs,component:AIR BAGS,components,True,True,False,model error,model says no,11742802
+qwen05_zs,component:BACK OVER PREVENTION,components,False,False,True,model error,model says yes,11742802
+qwen05_zs,component:SEATS,components,False,False,True,model error,model says yes,11742802
+qwen05_zs,component:BACK OVER PREVENTION,components,False,False,True,model error,model says yes,11742992
+qwen05_zs,component:ENGINE,components,False,False,True,model error,model says yes,11742992
+qwen05_zs,component:FORWARD COLLISION AVOIDANCE,components,True,True,False,model error,model says no,11742992
+qwen05_zs,component:FUEL/PROPULSION SYSTEM,components,False,False,True,model error,model says yes,11742992
+qwen05_zs,component:SERVICE BRAKES,components,True,True,False,model error,model says no,11742992
+qwen05_zs,crash,crash,False,False,True,model error,model says yes,11742992
+qwen05_zs,component:ENGINE,components,False,False,True,model error,model says yes,11743489
+qwen05_zs,component:SERVICE BRAKES,components,True,False,False,label noise,model says no,11743489
+qwen05_zs,injured,injured,False,False,True,model error,model says yes,11743489
+qwen05_zs,component:ENGINE,components,False,False,True,model error,model says yes,11743877
+qwen05_zs,crash,crash,False,False,True,model error,model says yes,11743877
+qwen05_zs,component:BACK OVER PREVENTION,components,False,False,True,model error,model says yes,11744116
+qwen05_zs,component:LIGHTING,components,False,True,True,label noise,model says yes,11744116
+qwen05_zs,component:UNKNOWN OR OTHER,components,True,False,False,label noise,model says no,11744116
+qwen05_zs,crash,crash,False,False,True,model error,model says yes,11744502
+qwen05_zs,component:AIR BAGS,components,True,True,False,model error,model says no,11744662
+qwen05_zs,component:BACK OVER PREVENTION,components,False,False,True,model error,model says yes,11744662
+qwen05_zs,component:SEATS,components,False,False,True,model error,model says yes,11744662
+qwen05_zs,crash,crash,False,True,True,label noise,model says yes,11744662
+qwen05_zs,deaths,deaths,True,False,False,label noise,model says no,11744662
+qwen05_zs,component:BACK OVER PREVENTION,components,False,False,True,model error,model says yes,11745341
+qwen05_zs,component:BACK OVER PREVENTION,components,False,False,True,model error,model says yes,11745622
+qwen05_zs,component:SUSPENSION,components,True,True,False,model error,model says no,11745622
+qwen05_zs,crash,crash,False,False,True,model error,model says yes,11745622
+qwen05_zs,component:BACK OVER PREVENTION,components,False,False,True,model error,model says yes,11745758
+qwen05_zs,component:ELECTRICAL SYSTEM,components,True,True,False,model error,model says no,11745758
+qwen05_zs,component:SEATS,components,False,False,True,model error,model says yes,11745758
+qwen05_zs,crash,crash,False,False,True,model error,model says yes,11745758
+qwen05_zs,component:BACK OVER PREVENTION,components,False,False,True,model error,model says yes,11745882
+qwen05_zs,component:ELECTRICAL SYSTEM,components,True,False,False,label noise,model says no,11745882
+qwen05_zs,component:LANE DEPARTURE,components,True,True,False,model error,model says no,11745882
+qwen05_zs,component:SEATS,components,False,False,True,model error,model says yes,11745882
+qwen05_zs,component:UNKNOWN OR OTHER,components,True,False,False,label noise,model says no,11745882
+qwen05_zs,crash,crash,False,False,True,model error,model says yes,11745882
+qwen05_zs,component:AIR BAGS,components,True,True,False,model error,model says no,11745901
+qwen05_zs,component:BACK OVER PREVENTION,components,False,False,True,model error,model says yes,11745901
+qwen05_zs,component:SEATS,components,False,False,True,model error,model says yes,11745901
+qwen05_zs,component:BACK OVER PREVENTION,components,False,False,True,model error,model says yes,11746093
+qwen05_zs,component:FUEL/PROPULSION SYSTEM,components,False,False,True,model error,model says yes,11746093
+qwen05_zs,component:SEATS,components,False,False,True,model error,model says yes,11746093
+qwen05_zs,component:STRUCTURE,components,True,True,False,model error,model says no,11746093
+qwen05_zs,component:UNKNOWN OR OTHER,components,True,False,False,label noise,model says no,11746093
+qwen05_zs,crash,crash,False,False,True,model error,model says yes,11746093
+qwen05_zs,component:ELECTRICAL SYSTEM,components,True,True,False,model error,model says no,11746535
+qwen05_zs,component:ENGINE,components,False,True,True,label noise,model says yes,11746535
+qwen05_zs,component:SEATS,components,False,False,True,model error,model says yes,11746535
+qwen05_zs,crash,crash,False,False,True,model error,model says yes,11746535
+qwen05_zs,component:ENGINE,components,False,False,True,model error,model says yes,11746992
+qwen05_zs,component:FORWARD COLLISION AVOIDANCE,components,True,True,False,model error,model says no,11746992
+qwen05_zs,component:SEATS,components,False,False,True,model error,model says yes,11746992
+qwen05_zs,component:SERVICE BRAKES,components,True,False,False,label noise,model says no,11746992
+qwen05_zs,component:BACK OVER PREVENTION,components,False,False,True,model error,model says yes,11747188
+qwen05_zs,component:ELECTRICAL SYSTEM,components,True,True,False,model error,model says no,11747188
+qwen05_zs,component:ENGINE,components,False,False,True,model error,model says yes,11747188
+qwen05_zs,component:FUEL/PROPULSION SYSTEM,components,False,False,True,model error,model says yes,11747188
+qwen05_zs,crash,crash,False,False,True,model error,model says yes,11747188
+qwen05_zs,component:AIR BAGS,components,True,False,False,label noise,model says no,11748070
+qwen05_zs,component:BACK OVER PREVENTION,components,False,False,True,model error,model says yes,11748070
+qwen05_zs,component:ELECTRICAL SYSTEM,components,True,False,False,label noise,model says no,11748070
+qwen05_zs,component:FUEL/PROPULSION SYSTEM,components,False,False,True,model error,model says yes,11748070
+qwen05_zs,component:POWER TRAIN,components,True,True,False,model error,model says no,11748070
+qwen05_zs,component:SEATS,components,False,False,True,model error,model says yes,11748070
+qwen05_zs,crash,crash,False,False,True,model error,model says yes,11748070
+qwen05_zs,injured,injured,False,False,True,model error,model says yes,11748070
+qwen05_zs,component:FUEL/PROPULSION SYSTEM,components,False,False,True,model error,model says yes,11748599
+qwen05_zs,crash,crash,False,False,True,model error,model says yes,11748599
+qwen05_zs,component:BACK OVER PREVENTION,components,False,False,True,model error,model says yes,11748603
+qwen05_zs,component:SEATS,components,False,False,True,model error,model says yes,11748603
+qwen05_zs,component:SERVICE BRAKES,components,True,False,False,label noise,model says no,11748603
+qwen05_zs,component:BACK OVER PREVENTION,components,False,False,True,model error,model says yes,11748978
+qwen05_zs,component:ELECTRICAL SYSTEM,components,True,False,False,label noise,model says no,11748978
+qwen05_zs,component:SEAT BELTS,components,True,True,False,model error,model says no,11748978
+qwen05_zs,component:SEATS,components,False,False,True,model error,model says yes,11748978
+qwen05_zs,crash,crash,False,False,True,model error,model says yes,11748978
+qwen05_zs,component:LATCHES/LOCKS/LINKAGES,components,False,True,True,label noise,model says yes,11749002
+qwen05_zs,component:UNKNOWN OR OTHER,components,True,False,False,label noise,model says no,11749002
+qwen05_zs,crash,crash,False,False,True,model error,model says yes,11749002
+qwen05_zs,component:BACK OVER PREVENTION,components,False,False,True,model error,model says yes,11749003
+qwen05_zs,component:FUEL/PROPULSION SYSTEM,components,False,False,True,model error,model says yes,11749003
+qwen05_zs,component:POWER TRAIN,components,True,True,False,model error,model says no,11749003
+qwen05_zs,component:SEATS,components,False,False,True,model error,model says yes,11749003
+qwen05_zs,crash,crash,False,False,True,model error,model says yes,11749003
+qwen05_zs,component:ELECTRICAL SYSTEM,components,True,False,False,label noise,model says no,11749271
+qwen05_zs,component:FUEL/PROPULSION SYSTEM,components,True,False,False,label noise,model says no,11749271
+qwen05_zs,component:SEATS,components,False,False,True,model error,model says yes,11749271
+qwen05_zs,crash,crash,False,False,True,model error,model says yes,11749271
+qwen05_zs,injured,injured,False,False,True,model error,model says yes,11749271
+qwen05_zs,component:BACK OVER PREVENTION,components,False,False,True,model error,model says yes,11749658
+qwen05_zs,component:ENGINE,components,False,True,True,label noise,model says yes,11749658
+qwen05_zs,component:FORWARD COLLISION AVOIDANCE,components,True,False,False,label noise,model says no,11749658
+qwen05_zs,component:FUEL/PROPULSION SYSTEM,components,False,False,True,model error,model says yes,11749658
+qwen05_zs,component:SERVICE BRAKES,components,True,False,False,label noise,model says no,11749658
+qwen05_zs,component:SUSPENSION,components,True,False,False,label noise,model says no,11749658
+qwen05_zs,crash,crash,False,False,True,model error,model says yes,11749658
+qwen05_zs,injured,injured,False,False,True,model error,model says yes,11749658
+qwen05_zs,component:BACK OVER PREVENTION,components,False,False,True,model error,model says yes,11750357
+qwen05_zs,component:SEATS,components,False,False,True,model error,model says yes,11750357
+qwen05_zs,crash,crash,False,False,True,model error,model says yes,11750357
+qwen05_zs,injured,injured,False,False,True,model error,model says yes,11750357
+qwen05_zs,component:LANE DEPARTURE,components,True,True,False,model error,model says no,11750627
+qwen05_zs,component:LATCHES/LOCKS/LINKAGES,components,False,False,True,model error,model says yes,11750627
+qwen05_zs,component:SEAT BELTS,components,True,False,False,label noise,model says no,11750627
+qwen05_zs,component:SEATS,components,False,False,True,model error,model says yes,11750627
+qwen05_zs,injured,injured,False,False,True,model error,model says yes,11750627
+qwen05_zs,deaths,deaths,True,True,False,model error,model says no,11750627
+qwen05_zs,component:SEATS,components,False,False,True,model error,model says yes,11750722
+qwen05_zs,component:STEERING,components,True,True,False,model error,model says no,11750722
+qwen05_zs,component:UNKNOWN OR OTHER,components,True,False,False,label noise,model says no,11750722
+qwen05_zs,crash,crash,False,False,True,model error,model says yes,11750722
+qwen05_zs,component:AIR BAGS,components,True,True,False,model error,model says no,11751487
+qwen05_zs,component:BACK OVER PREVENTION,components,False,False,True,model error,model says yes,11751487
+qwen05_zs,component:SEATS,components,False,False,True,model error,model says yes,11751487
+qwen05_zs,component:BACK OVER PREVENTION,components,False,False,True,model error,model says yes,11751552
+qwen05_zs,component:ELECTRICAL SYSTEM,components,True,True,False,model error,model says no,11751552
+qwen05_zs,component:ENGINE,components,False,False,True,model error,model says yes,11751552
+qwen05_zs,component:FUEL/PROPULSION SYSTEM,components,False,False,True,model error,model says yes,11751552
+qwen05_zs,component:STRUCTURE,components,True,True,False,model error,model says no,11751552
+qwen05_zs,crash,crash,False,False,True,model error,model says yes,11751552
+qwen05_zs,component:BACK OVER PREVENTION,components,False,False,True,model error,model says yes,11752336
+qwen05_zs,component:FUEL/PROPULSION SYSTEM,components,False,False,True,model error,model says yes,11752336
+qwen05_zs,crash,crash,False,False,True,model error,model says yes,11752336
+qwen05_zs,fire,fire,True,True,False,model error,model says no,11752336
+qwen05_zs,injured,injured,False,False,True,model error,model says yes,11752336
+qwen05_zs,component:ENGINE,components,False,False,True,model error,model says yes,11752997
+qwen05_zs,component:FUEL/PROPULSION SYSTEM,components,False,False,True,model error,model says yes,11752997
+qwen05_zs,component:POWER TRAIN,components,True,True,False,model error,model says no,11752997
+qwen05_zs,component:SEATS,components,False,False,True,model error,model says yes,11752997
+qwen05_zs,crash,crash,False,False,True,model error,model says yes,11752997
+qwen05_zs,injured,injured,False,False,True,model error,model says yes,11752997
+qwen05_zs,component:AIR BAGS,components,True,True,False,model error,model says no,11753127
+qwen05_zs,component:BACK OVER PREVENTION,components,False,False,True,model error,model says yes,11753127
+qwen05_zs,component:SEATS,components,False,False,True,model error,model says yes,11753127
+qwen05_zs,component:ENGINE,components,False,False,True,model error,model says yes,11753134
+qwen05_zs,component:SEATS,components,False,False,True,model error,model says yes,11753134
+qwen05_zs,component:STRUCTURE,components,True,True,False,model error,model says no,11753134
+qwen05_zs,crash,crash,False,False,True,model error,model says yes,11753134
+qwen05_zs,component:BACK OVER PREVENTION,components,False,False,True,model error,model says yes,11753707
+qwen05_zs,component:ELECTRICAL SYSTEM,components,True,True,False,model error,model says no,11753707
+qwen05_zs,component:FUEL/PROPULSION SYSTEM,components,False,False,True,model error,model says yes,11753707
+qwen05_zs,component:SERVICE BRAKES,components,True,True,False,model error,model says no,11753707
+qwen05_zs,crash,crash,False,False,True,model error,model says yes,11753707
+qwen05_zs,component:SEATS,components,False,False,True,model error,model says yes,11754858
+qwen05_zs,crash,crash,False,False,True,model error,model says yes,11754858
+qwen05_zs,component:BACK OVER PREVENTION,components,False,False,True,model error,model says yes,11754969
+qwen05_zs,component:SEATS,components,False,False,True,model error,model says yes,11754969
+qwen05_zs,component:SERVICE BRAKES,components,True,True,False,model error,model says no,11754969
+qwen05_zs,crash,crash,False,False,True,model error,model says yes,11754969
+qwen05_zs,component:SEATS,components,False,False,True,model error,model says yes,11755594
+qwen05_zs,crash,crash,False,False,True,model error,model says yes,11755594
+qwen05_zs,fire,fire,True,False,False,label noise,model says no,11755594
+qwen05_zs,injured,injured,False,False,True,model error,model says yes,11755594
+qwen05_zs,component:BACK OVER PREVENTION,components,False,False,True,model error,model says yes,11758182
+qwen05_zs,component:ENGINE,components,False,False,True,model error,model says yes,11758182
+qwen05_zs,component:FUEL/PROPULSION SYSTEM,components,False,False,True,model error,model says yes,11758182
+qwen05_zs,component:UNKNOWN OR OTHER,components,True,True,False,model error,model says no,11758182
+qwen05_zs,crash,crash,False,False,True,model error,model says yes,11758182
+qwen05_zs,injured,injured,False,False,True,model error,model says yes,11758182
+qwen05_zs,component:ENGINE,components,False,False,True,model error,model says yes,11758280
+qwen05_zs,component:POWER TRAIN,components,True,True,False,model error,model says no,11758280
+qwen05_zs,component:SEATS,components,False,False,True,model error,model says yes,11758280
+qwen05_zs,crash,crash,False,False,True,model error,model says yes,11758280
+qwen05_zs,component:ENGINE,components,False,False,True,model error,model says yes,11758489
+qwen05_zs,component:SEATS,components,False,False,True,model error,model says yes,11758489
+qwen05_zs,component:UNKNOWN OR OTHER,components,True,False,False,label noise,model says no,11758489
+qwen05_zs,component:BACK OVER PREVENTION,components,False,False,True,model error,model says yes,11758645
+qwen05_zs,component:SEATS,components,False,False,True,model error,model says yes,11758645
+qwen05_zs,component:SERVICE BRAKES,components,True,False,False,label noise,model says no,11758645
+qwen05_zs,deaths,deaths,True,False,False,label noise,model says no,11758645
+qwen05_zs,component:SEATS,components,False,False,True,model error,model says yes,11758647
+qwen05_zs,crash,crash,False,False,True,model error,model says yes,11758647
+qwen05_zs,component:SEATS,components,False,False,True,model error,model says yes,11758832
+qwen05_zs,component:STEERING,components,False,False,True,model error,model says yes,11758832
+qwen05_zs,component:WHEELS AND TIRES,components,False,False,True,model error,model says yes,11758832
+qwen05_zs,component:UNKNOWN OR OTHER,components,True,False,False,label noise,model says no,11758832
+qwen05_zs,crash,crash,False,False,True,model error,model says yes,11758832
+qwen05_zs,injured,injured,False,False,True,model error,model says yes,11758832
+qwen05_zs,component:ENGINE,components,False,False,True,model error,model says yes,11759722
+qwen05_zs,component:SEATS,components,False,False,True,model error,model says yes,11759722
+qwen05_zs,component:STEERING,components,True,True,False,model error,model says no,11759722
+qwen05_zs,crash,crash,False,False,True,model error,model says yes,11759722
+qwen05_zs,component:BACK OVER PREVENTION,components,False,False,True,model error,model says yes,11759787
+qwen05_zs,component:ELECTRICAL SYSTEM,components,True,True,False,model error,model says no,11759787
+qwen05_zs,component:FUEL/PROPULSION SYSTEM,components,False,False,True,model error,model says yes,11759787
+qwen05_zs,component:STEERING,components,True,True,False,model error,model says no,11759787
+qwen05_zs,component:ELECTRICAL SYSTEM,components,True,False,False,label noise,model says no,11760647
+qwen05_zs,component:SEATS,components,False,False,True,model error,model says yes,11760647
+qwen05_zs,crash,crash,False,False,True,model error,model says yes,11760647
+qwen05_zs,component:BACK OVER PREVENTION,components,False,False,True,model error,model says yes,11760678
+qwen05_zs,component:SEATS,components,False,False,True,model error,model says yes,11760678
+qwen05_zs,component:VISIBILITY,components,True,True,False,model error,model says no,11760678
+qwen05_zs,crash,crash,False,False,True,model error,model says yes,11760678
+qwen05_zs,injured,injured,False,False,True,model error,model says yes,11760678
+qwen05_zs,component:BACK OVER PREVENTION,components,False,False,True,model error,model says yes,11761027
+qwen05_zs,component:ENGINE,components,True,False,False,label noise,model says no,11761027
+qwen05_zs,component:FUEL/PROPULSION SYSTEM,components,False,True,True,label noise,model says yes,11761027
+qwen05_zs,component:SEATS,components,False,False,True,model error,model says yes,11761027
+qwen05_zs,crash,crash,False,False,True,model error,model says yes,11761027
+qwen05_zs,fire,fire,True,True,False,model error,model says no,11761027
+qwen05_zs,component:BACK OVER PREVENTION,components,False,True,True,label noise,model says yes,11761061
+qwen05_zs,component:ELECTRICAL SYSTEM,components,True,False,False,label noise,model says no,11761061
+qwen05_zs,crash,crash,False,False,True,model error,model says yes,11761061
+qwen05_zs,component:FUEL/PROPULSION SYSTEM,components,False,False,True,model error,model says yes,11761157
+qwen05_zs,component:SEATS,components,False,False,True,model error,model says yes,11761157
+qwen05_zs,component:STEERING,components,True,False,False,label noise,model says no,11761157
+qwen05_zs,component:UNKNOWN OR OTHER,components,True,False,False,label noise,model says no,11761157
+qwen05_zs,component:LANE DEPARTURE,components,True,True,False,model error,model says no,11761596
+qwen05_zs,component:LATCHES/LOCKS/LINKAGES,components,False,False,True,model error,model says yes,11761596
+qwen05_zs,component:SEATS,components,False,False,True,model error,model says yes,11761596
+qwen05_zs,crash,crash,False,False,True,model error,model says yes,11761596
+qwen05_zs,component:BACK OVER PREVENTION,components,False,False,True,model error,model says yes,11761796
+qwen05_zs,component:FUEL/PROPULSION SYSTEM,components,False,False,True,model error,model says yes,11761796
+qwen05_zs,component:UNKNOWN OR OTHER,components,True,False,False,label noise,model says no,11761796
+qwen05_zs,crash,crash,False,False,True,model error,model says yes,11761796
+qwen05_zs,component:ENGINE,components,False,False,True,model error,model says yes,11762352
+qwen05_zs,component:VEHICLE SPEED CONTROL,components,False,False,True,model error,model says yes,11762352
+qwen05_zs,crash,crash,False,False,True,model error,model says yes,11762352
+qwen05_zs,injured,injured,False,False,True,model error,model says yes,11762352
+qwen05_zs,component:BACK OVER PREVENTION,components,False,False,True,model error,model says yes,11762445
+qwen05_zs,component:ENGINE,components,False,False,True,model error,model says yes,11762445
+qwen05_zs,component:FUEL/PROPULSION SYSTEM,components,False,False,True,model error,model says yes,11762445
+qwen05_zs,component:LIGHTING,components,True,True,False,model error,model says no,11762445
+qwen05_zs,component:FUEL/PROPULSION SYSTEM,components,False,False,True,model error,model says yes,11762711
+qwen05_zs,component:UNKNOWN OR OTHER,components,True,False,False,label noise,model says no,11762711
+qwen05_zs,crash,crash,False,False,True,model error,model says yes,11762711
+qwen05_zs,injured,injured,False,False,True,model error,model says yes,11762711
+qwen05_zs,component:BACK OVER PREVENTION,components,False,False,True,model error,model says yes,11763340
+qwen05_zs,component:ENGINE,components,False,False,True,model error,model says yes,11763340
+qwen05_zs,component:FUEL/PROPULSION SYSTEM,components,False,False,True,model error,model says yes,11763340
+qwen05_zs,component:SERVICE BRAKES,components,True,True,False,model error,model says no,11763340
+qwen05_zs,component:VEHICLE SPEED CONTROL,components,True,False,False,label noise,model says no,11763340
+qwen05_zs,component:FUEL/PROPULSION SYSTEM,components,True,False,False,label noise,model says no,11763361
+qwen05_zs,component:VEHICLE SPEED CONTROL,components,False,False,True,model error,model says yes,11763361
+qwen05_zs,crash,crash,False,False,True,model error,model says yes,11763361
+qwen05_zs,component:AIR BAGS,components,True,True,False,model error,model says no,11763792
+qwen05_zs,component:SEAT BELTS,components,True,True,False,model error,model says no,11763792
+qwen05_zs,component:SEATS,components,False,False,True,model error,model says yes,11763792
+qwen05_zs,component:SUSPENSION,components,True,True,False,model error,model says no,11763792
+qwen05_zs,injured,injured,False,False,True,model error,model says yes,11763792
+qwen05_zs,deaths,deaths,True,True,False,model error,model says no,11763792
+qwen05_zs,component:AIR BAGS,components,True,True,False,model error,model says no,11764091
+qwen05_zs,component:BACK OVER PREVENTION,components,False,False,True,model error,model says yes,11764091
+qwen05_zs,component:ENGINE,components,False,False,True,model error,model says yes,11764091
+qwen05_zs,component:FUEL/PROPULSION SYSTEM,components,False,False,True,model error,model says yes,11764091
+qwen05_zs,crash,crash,False,False,True,model error,model says yes,11764091
+qwen05_zs,component:BACK OVER PREVENTION,components,False,False,True,model error,model says yes,11765065
+qwen05_zs,component:ELECTRICAL SYSTEM,components,True,True,False,model error,model says no,11765065
+qwen05_zs,component:FUEL/PROPULSION SYSTEM,components,False,False,True,model error,model says yes,11765065
+qwen05_zs,component:SEATS,components,False,False,True,model error,model says yes,11765065
+qwen05_zs,crash,crash,False,False,True,model error,model says yes,11765065
+qwen05_zs,component:ELECTRICAL SYSTEM,components,True,False,False,label noise,model says no,11765184
+qwen05_zs,component:FUEL/PROPULSION SYSTEM,components,True,False,False,label noise,model says no,11765184
+qwen05_zs,component:SEATS,components,False,False,True,model error,model says yes,11765184
+qwen05_zs,crash,crash,False,False,True,model error,model says yes,11765184
+qwen05_zs,component:BACK OVER PREVENTION,components,False,False,True,model error,model says yes,11765298
+qwen05_zs,component:SEATS,components,False,False,True,model error,model says yes,11765298
+qwen05_zs,component:STEERING,components,True,True,False,model error,model says no,11765298
+qwen05_zs,crash,crash,False,False,True,model error,model says yes,11765298
+qwen05_zs,component:ELECTRICAL SYSTEM,components,True,False,False,label noise,model says no,11765301
+qwen05_zs,component:ENGINE,components,False,True,True,label noise,model says yes,11765301
+qwen05_zs,component:POWER TRAIN,components,True,False,False,label noise,model says no,11765301
+qwen05_zs,component:SEATS,components,False,False,True,model error,model says yes,11765301
+qwen05_zs,component:VEHICLE SPEED CONTROL,components,True,False,False,label noise,model says no,11765301
+qwen05_zs,crash,crash,False,False,True,model error,model says yes,11765301
+qwen05_zs,component:SEATS,components,False,False,True,model error,model says yes,11765955
+qwen05_zs,crash,crash,False,False,True,model error,model says yes,11765955
+qwen05_zs,component:SEATS,components,False,False,True,model error,model says yes,11765992
+qwen05_zs,crash,crash,False,False,True,model error,model says yes,11765992
+qwen05_zs,component:BACK OVER PREVENTION,components,False,False,True,model error,model says yes,11766819
+qwen05_zs,component:FORWARD COLLISION AVOIDANCE,components,True,False,False,label noise,model says no,11766819
+qwen05_zs,component:FUEL/PROPULSION SYSTEM,components,True,False,False,label noise,model says no,11766819
+qwen05_zs,component:SEATS,components,False,False,True,model error,model says yes,11766819
+qwen05_zs,component:STEERING,components,True,False,False,label noise,model says no,11766819
+qwen05_zs,component:ENGINE,components,False,False,True,model error,model says yes,11767050
+qwen05_zs,component:POWER TRAIN,components,True,True,False,model error,model says no,11767050
+qwen05_zs,component:SEATS,components,False,False,True,model error,model says yes,11767050
+qwen05_zs,crash,crash,False,False,True,model error,model says yes,11767050
+qwen05_zs,injured,injured,False,False,True,model error,model says yes,11767050
+qwen05_zs,component:ELECTRICAL SYSTEM,components,True,False,False,label noise,model says no,11767563
+qwen05_zs,component:ENGINE,components,False,False,True,model error,model says yes,11767563
+qwen05_zs,component:SEATS,components,False,False,True,model error,model says yes,11767563
+qwen05_zs,component:SERVICE BRAKES,components,True,True,False,model error,model says no,11767563
+qwen05_zs,component:VEHICLE SPEED CONTROL,components,True,True,False,model error,model says no,11767563
+qwen05_zs,deaths,deaths,True,True,False,model error,model says no,11767563
+qwen05_zs,component:BACK OVER PREVENTION,components,False,False,True,model error,model says yes,11767694
+qwen05_zs,component:SEATS,components,False,False,True,model error,model says yes,11767694
+qwen05_zs,component:STRUCTURE,components,True,True,False,model error,model says no,11767694
+qwen05_zs,crash,crash,False,False,True,model error,model says yes,11767694
+llama32_fs,component:ELECTRICAL SYSTEM,components,True,True,False,model error,model says no,11728650
+llama32_fs,component:FORWARD COLLISION AVOIDANCE,components,False,True,True,label noise,model says yes,11728650
+llama32_fs,component:POWER TRAIN,components,False,False,True,model error,model says yes,11728650
+llama32_fs,component:UNKNOWN OR OTHER,components,False,False,True,model error,model says yes,11728650
+llama32_fs,component:LIGHTING,components,False,False,True,model error,model says yes,11731981
+llama32_fs,component:STRUCTURE,components,True,False,False,label noise,model says no,11731981
+llama32_fs,deaths,deaths,True,False,False,label noise,model says no,11733079
+llama32_fs,component:ENGINE,components,True,False,False,label noise,model says no,11734004
+llama32_fs,component:FUEL/PROPULSION SYSTEM,components,True,False,False,label noise,model says no,11734004
+llama32_fs,component:VEHICLE SPEED CONTROL,components,True,True,False,model error,model says no,11734004
+llama32_fs,component:UNKNOWN OR OTHER,components,False,False,True,model error,model says yes,11734004
+llama32_fs,component:SERVICE BRAKES,components,True,False,False,label noise,model says no,11734722
+llama32_fs,component:SUSPENSION,components,True,False,False,label noise,model says no,11734722
+llama32_fs,component:ENGINE,components,True,False,False,label noise,model says no,11734923
+llama32_fs,component:FUEL/PROPULSION SYSTEM,components,False,False,True,model error,model says yes,11734923
+llama32_fs,component:SERVICE BRAKES,components,True,True,False,model error,model says no,11734923
+llama32_fs,component:UNKNOWN OR OTHER,components,False,True,True,label noise,model says yes,11734923
+llama32_fs,crash,crash,False,False,True,model error,model says yes,11734923
+llama32_fs,injured,injured,False,False,True,model error,model says yes,11734923
+llama32_fs,component:BACK OVER PREVENTION,components,True,True,False,model error,model says no,11735479
+llama32_fs,component:ELECTRICAL SYSTEM,components,False,True,True,label noise,model says yes,11735479
+llama32_fs,component:LANE DEPARTURE,components,True,False,False,label noise,model says no,11735479
+llama32_fs,component:VISIBILITY,components,False,False,True,model error,model says yes,11735479
+llama32_fs,injured,injured,True,False,False,label noise,model says no,11735954
+llama32_fs,component:ENGINE,components,True,True,False,model error,model says no,11736819
+llama32_fs,component:FUEL/PROPULSION SYSTEM,components,True,False,False,label noise,model says no,11736819
+llama32_fs,component:LIGHTING,components,False,False,True,model error,model says yes,11737084
+llama32_fs,component:VISIBILITY,components,False,False,True,model error,model says yes,11737084
+llama32_fs,component:UNKNOWN OR OTHER,components,True,False,False,label noise,model says no,11737084
+llama32_fs,component:STRUCTURE,components,False,False,True,model error,model says yes,11737245
+llama32_fs,component:ELECTRICAL SYSTEM,components,True,True,False,model error,model says no,11737493
+llama32_fs,component:FUEL/PROPULSION SYSTEM,components,False,True,True,label noise,model says yes,11737493
+llama32_fs,component:SERVICE BRAKES,components,True,False,False,label noise,model says no,11737493
+llama32_fs,component:SERVICE BRAKES,components,True,False,False,label noise,model says no,11737530
+llama32_fs,component:UNKNOWN OR OTHER,components,False,True,True,label noise,model says yes,11737530
+llama32_fs,component:ELECTRICAL SYSTEM,components,True,False,False,label noise,model says no,11737810
+llama32_fs,component:FORWARD COLLISION AVOIDANCE,components,True,True,False,model error,model says no,11737810
+llama32_fs,injured,injured,True,False,False,label noise,model says no,11737810
+llama32_fs,component:ENGINE,components,True,True,False,model error,model says no,11737888
+llama32_fs,component:ENGINE,components,True,False,False,label noise,model says no,11738920
+llama32_fs,component:STEERING,components,True,True,False,model error,model says no,11738920
+llama32_fs,crash,crash,False,False,True,model error,model says yes,11739168
+llama32_fs,component:POWER TRAIN,components,True,False,False,label noise,model says no,11739611
+llama32_fs,component:SERVICE BRAKES,components,True,False,False,label noise,model says no,11739724
+llama32_fs,crash,crash,False,False,True,model error,model says yes,11739724
+llama32_fs,component:SERVICE BRAKES,components,True,True,False,model error,model says no,11739960
+llama32_fs,injured,injured,False,True,True,label noise,model says yes,11739960
+llama32_fs,component:FORWARD COLLISION AVOIDANCE,components,True,False,False,label noise,model says no,11740444
+llama32_fs,component:STRUCTURE,components,True,False,False,label noise,model says no,11740444
+llama32_fs,component:UNKNOWN OR OTHER,components,True,False,False,label noise,model says no,11741522
+llama32_fs,injured,injured,False,False,True,model error,model says yes,11741522
+llama32_fs,component:POWER TRAIN,components,True,True,False,model error,model says no,11742245
+llama32_fs,component:ENGINE,components,True,False,False,label noise,model says no,11742388
+llama32_fs,injured,injured,False,False,True,model error,model says yes,11742388
+llama32_fs,crash,crash,False,False,True,model error,model says yes,11742642
+llama32_fs,crash,crash,True,False,False,label noise,model says no,11742802
+llama32_fs,component:SERVICE BRAKES,components,True,True,False,model error,model says no,11742992
+llama32_fs,crash,crash,False,False,True,model error,model says yes,11742992
+llama32_fs,component:BACK OVER PREVENTION,components,True,False,False,label noise,model says no,11743489
+llama32_fs,component:FUEL/PROPULSION SYSTEM,components,True,False,False,label noise,model says no,11743489
+llama32_fs,component:SERVICE BRAKES,components,True,False,False,label noise,model says no,11743489
+llama32_fs,component:VEHICLE SPEED CONTROL,components,False,True,True,label noise,model says yes,11743489
+llama32_fs,fire,fire,False,False,True,model error,model says yes,11743877
+llama32_fs,component:LIGHTING,components,False,True,True,label noise,model says yes,11744116
+llama32_fs,component:UNKNOWN OR OTHER,components,True,False,False,label noise,model says no,11744116
+llama32_fs,crash,crash,False,True,True,label noise,model says yes,11744662
+llama32_fs,deaths,deaths,True,False,False,label noise,model says no,11744662
+llama32_fs,component:ENGINE,components,True,False,False,label noise,model says no,11745341
+llama32_fs,component:FUEL/PROPULSION SYSTEM,components,True,False,False,label noise,model says no,11745341
+llama32_fs,component:VEHICLE SPEED CONTROL,components,False,False,True,model error,model says yes,11745341
+llama32_fs,component:ELECTRICAL SYSTEM,components,True,False,False,label noise,model says no,11745882
+llama32_fs,component:UNKNOWN OR OTHER,components,True,False,False,label noise,model says no,11745882
+llama32_fs,component:UNKNOWN OR OTHER,components,True,False,False,label noise,model says no,11746093
+llama32_fs,crash,crash,False,False,True,model error,model says yes,11746093
+llama32_fs,component:SERVICE BRAKES,components,True,False,False,label noise,model says no,11746992
+llama32_fs,component:AIR BAGS,components,True,False,False,label noise,model says no,11748070
+llama32_fs,component:ELECTRICAL SYSTEM,components,True,False,False,label noise,model says no,11748070
+llama32_fs,component:FUEL/PROPULSION SYSTEM,components,False,False,True,model error,model says yes,11748070
+llama32_fs,component:POWER TRAIN,components,True,True,False,model error,model says no,11748070
+llama32_fs,component:FUEL/PROPULSION SYSTEM,components,False,False,True,model error,model says yes,11748599
+llama32_fs,component:SERVICE BRAKES,components,True,False,False,label noise,model says no,11748603
+llama32_fs,component:UNKNOWN OR OTHER,components,False,True,True,label noise,model says yes,11748603
+llama32_fs,crash,crash,True,False,False,label noise,model says no,11748603
+llama32_fs,component:ELECTRICAL SYSTEM,components,True,False,False,label noise,model says no,11748978
+llama32_fs,component:LATCHES/LOCKS/LINKAGES,components,False,True,True,label noise,model says yes,11748978
+llama32_fs,component:SEAT BELTS,components,True,True,False,model error,model says no,11748978
+llama32_fs,component:LATCHES/LOCKS/LINKAGES,components,False,True,True,label noise,model says yes,11749002
+llama32_fs,component:UNKNOWN OR OTHER,components,True,False,False,label noise,model says no,11749002
+llama32_fs,crash,crash,False,False,True,model error,model says yes,11749003
+llama32_fs,component:FUEL/PROPULSION SYSTEM,components,True,False,False,label noise,model says no,11749271
+llama32_fs,component:FORWARD COLLISION AVOIDANCE,components,True,False,False,label noise,model says no,11749658
+llama32_fs,component:POWER TRAIN,components,False,False,True,model error,model says yes,11749658
+llama32_fs,component:SERVICE BRAKES,components,True,False,False,label noise,model says no,11749658
+llama32_fs,component:SUSPENSION,components,True,False,False,label noise,model says no,11749658
+llama32_fs,crash,crash,False,False,True,model error,model says yes,11749658
+llama32_fs,injured,injured,False,False,True,model error,model says yes,11749658
+llama32_fs,component:FUEL/PROPULSION SYSTEM,components,False,False,True,model error,model says yes,11750357
+llama32_fs,component:FORWARD COLLISION AVOIDANCE,components,False,False,True,model error,model says yes,11750627
+llama32_fs,component:SEAT BELTS,components,True,False,False,label noise,model says no,11750627
+llama32_fs,component:ENGINE,components,True,False,False,label noise,model says no,11750722
+llama32_fs,component:STEERING,components,True,True,False,model error,model says no,11750722
+llama32_fs,component:VEHICLE SPEED CONTROL,components,False,True,True,label noise,model says yes,11750722
+llama32_fs,component:UNKNOWN OR OTHER,components,True,False,False,label noise,model says no,11750722
+llama32_fs,crash,crash,False,False,True,model error,model says yes,11750722
+llama32_fs,component:STRUCTURE,components,True,True,False,model error,model says no,11751552
+llama32_fs,component:VISIBILITY,components,False,False,True,model error,model says yes,11751552
+llama32_fs,component:UNKNOWN OR OTHER,components,False,False,True,model error,model says yes,11751552
+llama32_fs,component:ELECTRICAL SYSTEM,components,False,False,True,model error,model says yes,11752336
+llama32_fs,crash,crash,False,False,True,model error,model says yes,11752336
+llama32_fs,injured,injured,False,False,True,model error,model says yes,11752997
+llama32_fs,deaths,deaths,False,False,True,model error,model says yes,11753127
+llama32_fs,component:STEERING,components,False,True,True,label noise,model says yes,11753134
+llama32_fs,component:STRUCTURE,components,True,True,False,model error,model says no,11753134
+llama32_fs,component:ENGINE,components,True,False,False,label noise,model says no,11753707
+llama32_fs,fire,fire,True,False,False,label noise,model says no,11755594
+llama32_fs,component:FUEL/PROPULSION SYSTEM,components,False,False,True,model error,model says yes,11758182
+llama32_fs,component:UNKNOWN OR OTHER,components,True,True,False,model error,model says no,11758182
+llama32_fs,component:SERVICE BRAKES,components,True,False,False,label noise,model says no,11758645
+llama32_fs,component:UNKNOWN OR OTHER,components,False,True,True,label noise,model says yes,11758645
+llama32_fs,injured,injured,False,False,True,model error,model says yes,11758645
+llama32_fs,deaths,deaths,True,False,False,label noise,model says no,11758645
+llama32_fs,component:VISIBILITY,components,False,True,True,label noise,model says yes,11758832
+llama32_fs,component:UNKNOWN OR OTHER,components,True,False,False,label noise,model says no,11758832
+llama32_fs,component:ENGINE,components,True,False,False,label noise,model says no,11759787
+llama32_fs,component:ELECTRICAL SYSTEM,components,True,False,False,label noise,model says no,11760647
+llama32_fs,component:LIGHTING,components,False,False,True,model error,model says yes,11760678
+llama32_fs,component:ENGINE,components,True,False,False,label noise,model says no,11761027
+llama32_fs,component:FUEL/PROPULSION SYSTEM,components,False,True,True,label noise,model says yes,11761027
+llama32_fs,component:BACK OVER PREVENTION,components,False,True,True,label noise,model says yes,11761061
+llama32_fs,component:ELECTRICAL SYSTEM,components,True,False,False,label noise,model says no,11761061
+llama32_fs,component:BACK OVER PREVENTION,components,True,False,False,label noise,model says no,11761157
+llama32_fs,component:FORWARD COLLISION AVOIDANCE,components,False,False,True,model error,model says yes,11761157
+llama32_fs,component:UNKNOWN OR OTHER,components,True,False,False,label noise,model says no,11761157
+llama32_fs,component:STRUCTURE,components,False,True,True,label noise,model says yes,11761796
+llama32_fs,component:UNKNOWN OR OTHER,components,True,False,False,label noise,model says no,11761796
+llama32_fs,component:ELECTRICAL SYSTEM,components,False,False,True,model error,model says yes,11762711
+llama32_fs,component:UNKNOWN OR OTHER,components,True,False,False,label noise,model says no,11762711
+llama32_fs,injured,injured,False,False,True,model error,model says yes,11762711
+llama32_fs,component:VEHICLE SPEED CONTROL,components,True,False,False,label noise,model says no,11763340
+llama32_fs,crash,crash,False,False,True,model error,model says yes,11763361
+llama32_fs,component:SEAT BELTS,components,True,True,False,model error,model says no,11763792
+llama32_fs,crash,crash,False,False,True,model error,model says yes,11764091
+llama32_fs,component:ELECTRICAL SYSTEM,components,True,True,False,model error,model says no,11765065
+llama32_fs,component:UNKNOWN OR OTHER,components,False,False,True,model error,model says yes,11765065
+llama32_fs,component:ELECTRICAL SYSTEM,components,True,False,False,label noise,model says no,11765184
+llama32_fs,component:ENGINE,components,True,True,False,model error,model says no,11765184
+llama32_fs,component:FUEL/PROPULSION SYSTEM,components,True,False,False,label noise,model says no,11765184
+llama32_fs,component:VEHICLE SPEED CONTROL,components,False,False,True,model error,model says yes,11765184
+llama32_fs,crash,crash,False,False,True,model error,model says yes,11765184
+llama32_fs,component:ELECTRICAL SYSTEM,components,True,False,False,label noise,model says no,11765301
+llama32_fs,component:ENGINE,components,False,True,True,label noise,model says yes,11765301
+llama32_fs,component:POWER TRAIN,components,True,False,False,label noise,model says no,11765301
+llama32_fs,component:VEHICLE SPEED CONTROL,components,True,False,False,label noise,model says no,11765301
+llama32_fs,component:ENGINE,components,True,False,False,label noise,model says no,11765955
+llama32_fs,component:POWER TRAIN,components,False,True,True,label noise,model says yes,11765955
+llama32_fs,component:FUEL/PROPULSION SYSTEM,components,True,False,False,label noise,model says no,11766819
+llama32_fs,component:STEERING,components,True,False,False,label noise,model says no,11766819
+llama32_fs,component:ELECTRICAL SYSTEM,components,True,False,False,label noise,model says no,11767563
+llama32_fs,component:SERVICE BRAKES,components,True,True,False,model error,model says no,11767563
+llama32_fs,injured,injured,True,False,False,label noise,model says no,11767563
+llama32_fs,component:LATCHES/LOCKS/LINKAGES,components,False,False,True,model error,model says yes,11767694
+llama32_fs,component:STRUCTURE,components,True,True,False,model error,model says no,11767694
+qwen3_zs,component:SERVICE BRAKES,components,False,False,True,model error,model says yes,11728650
+qwen3_zs,component:UNKNOWN OR OTHER,components,False,False,True,model error,model says yes,11728650
+qwen3_zs,component:STRUCTURE,components,True,False,False,label noise,model says no,11731981
+qwen3_zs,component:VISIBILITY,components,False,True,True,label noise,model says yes,11731981
+qwen3_zs,component:VEHICLE SPEED CONTROL,components,False,False,True,model error,model says yes,11733079
+qwen3_zs,deaths,deaths,True,False,False,label noise,model says no,11733079
+qwen3_zs,component:STRUCTURE,components,False,False,True,model error,model says yes,11733297
+qwen3_zs,crash,crash,True,False,False,label noise,model says no,11733742
+qwen3_zs,injured,injured,True,False,False,label noise,model says no,11733742
+qwen3_zs,component:ENGINE,components,True,False,False,label noise,model says no,11734004
+qwen3_zs,component:FUEL/PROPULSION SYSTEM,components,True,False,False,label noise,model says no,11734004
+qwen3_zs,component:SERVICE BRAKES,components,False,False,True,model error,model says yes,11734004
+qwen3_zs,component:ENGINE,components,True,False,False,label noise,model says no,11734923
+qwen3_zs,component:SERVICE BRAKES,components,True,True,False,model error,model says no,11734923
+qwen3_zs,component:UNKNOWN OR OTHER,components,False,True,True,label noise,model says yes,11734923
+qwen3_zs,injured,injured,False,False,True,model error,model says yes,11734923
+qwen3_zs,component:ELECTRICAL SYSTEM,components,False,True,True,label noise,model says yes,11735479
+qwen3_zs,component:LANE DEPARTURE,components,True,False,False,label noise,model says no,11735479
+qwen3_zs,component:STRUCTURE,components,False,False,True,model error,model says yes,11735954
+qwen3_zs,injured,injured,True,False,False,label noise,model says no,11735954
+qwen3_zs,component:FUEL/PROPULSION SYSTEM,components,True,False,False,label noise,model says no,11736819
+qwen3_zs,component:STRUCTURE,components,False,False,True,model error,model says yes,11737084
+qwen3_zs,component:UNKNOWN OR OTHER,components,True,False,False,label noise,model says no,11737084
+qwen3_zs,component:STRUCTURE,components,False,False,True,model error,model says yes,11737245
+qwen3_zs,component:FUEL/PROPULSION SYSTEM,components,False,True,True,label noise,model says yes,11737493
+qwen3_zs,component:SERVICE BRAKES,components,True,False,False,label noise,model says no,11737493
+qwen3_zs,component:SERVICE BRAKES,components,True,False,False,label noise,model says no,11737530
+qwen3_zs,component:STRUCTURE,components,False,False,True,model error,model says yes,11737530
+qwen3_zs,injured,injured,True,False,False,label noise,model says no,11737530
+qwen3_zs,component:ELECTRICAL SYSTEM,components,True,False,False,label noise,model says no,11737810
+qwen3_zs,component:FORWARD COLLISION AVOIDANCE,components,True,True,False,model error,model says no,11737810
+qwen3_zs,injured,injured,True,False,False,label noise,model says no,11737810
+qwen3_zs,component:ENGINE,components,True,True,False,model error,model says no,11737888
+qwen3_zs,component:ENGINE,components,True,False,False,label noise,model says no,11738920
+qwen3_zs,component:POWER TRAIN,components,True,False,False,label noise,model says no,11739611
+qwen3_zs,component:SERVICE BRAKES,components,False,False,True,model error,model says yes,11739611
+qwen3_zs,component:SERVICE BRAKES,components,True,False,False,label noise,model says no,11739724
+qwen3_zs,injured,injured,True,True,False,model error,model says no,11739724
+qwen3_zs,component:AIR BAGS,components,False,False,True,model error,model says yes,11739960
+qwen3_zs,injured,injured,False,True,True,label noise,model says yes,11739960
+qwen3_zs,component:FORWARD COLLISION AVOIDANCE,components,True,False,False,label noise,model says no,11740444
+qwen3_zs,component:STRUCTURE,components,True,False,False,label noise,model says no,11740444
+qwen3_zs,component:UNKNOWN OR OTHER,components,True,False,False,label noise,model says no,11741522
+qwen3_zs,component:ELECTRICAL SYSTEM,components,True,False,False,label noise,model says no,11742245
+qwen3_zs,component:POWER TRAIN,components,True,True,False,model error,model says no,11742245
+qwen3_zs,component:VEHICLE SPEED CONTROL,components,False,False,True,model error,model says yes,11742245
+qwen3_zs,component:ENGINE,components,True,False,False,label noise,model says no,11742388
+qwen3_zs,component:UNKNOWN OR OTHER,components,False,False,True,model error,model says yes,11742388
+qwen3_zs,injured,injured,False,False,True,model error,model says yes,11742388
+qwen3_zs,component:VEHICLE SPEED CONTROL,components,False,False,True,model error,model says yes,11742642
+qwen3_zs,crash,crash,False,False,True,model error,model says yes,11742642
+qwen3_zs,crash,crash,True,False,False,label noise,model says no,11742802
+qwen3_zs,component:BACK OVER PREVENTION,components,True,False,False,label noise,model says no,11743489
+qwen3_zs,component:FUEL/PROPULSION SYSTEM,components,True,False,False,label noise,model says no,11743489
+qwen3_zs,component:SERVICE BRAKES,components,True,False,False,label noise,model says no,11743489
+qwen3_zs,component:STRUCTURE,components,False,False,True,model error,model says yes,11743489
+qwen3_zs,component:VEHICLE SPEED CONTROL,components,False,True,True,label noise,model says yes,11743489
+qwen3_zs,component:ELECTRICAL SYSTEM,components,False,False,True,model error,model says yes,11744116
+qwen3_zs,component:UNKNOWN OR OTHER,components,True,False,False,label noise,model says no,11744116
+qwen3_zs,component:STRUCTURE,components,False,False,True,model error,model says yes,11744662
+qwen3_zs,crash,crash,False,True,True,label noise,model says yes,11744662
+qwen3_zs,deaths,deaths,True,False,False,label noise,model says no,11744662
+qwen3_zs,component:ENGINE,components,True,False,False,label noise,model says no,11745341
+qwen3_zs,component:FUEL/PROPULSION SYSTEM,components,True,False,False,label noise,model says no,11745341
+qwen3_zs,component:STRUCTURE,components,False,False,True,model error,model says yes,11745341
+qwen3_zs,component:VEHICLE SPEED CONTROL,components,False,False,True,model error,model says yes,11745341
+qwen3_zs,component:ELECTRICAL SYSTEM,components,True,False,False,label noise,model says no,11745882
+qwen3_zs,component:UNKNOWN OR OTHER,components,True,False,False,label noise,model says no,11745882
+qwen3_zs,component:STRUCTURE,components,False,False,True,model error,model says yes,11745901
+qwen3_zs,component:UNKNOWN OR OTHER,components,True,False,False,label noise,model says no,11746093
+qwen3_zs,component:ELECTRICAL SYSTEM,components,True,True,False,model error,model says no,11746535
+qwen3_zs,component:ENGINE,components,False,True,True,label noise,model says yes,11746535
+qwen3_zs,component:FORWARD COLLISION AVOIDANCE,components,True,True,False,model error,model says no,11746992
+qwen3_zs,component:STRUCTURE,components,False,False,True,model error,model says yes,11746992
+qwen3_zs,component:AIR BAGS,components,True,False,False,label noise,model says no,11748070
+qwen3_zs,component:ELECTRICAL SYSTEM,components,True,False,False,label noise,model says no,11748070
+qwen3_zs,component:STRUCTURE,components,False,False,True,model error,model says yes,11748070
+qwen3_zs,component:SERVICE BRAKES,components,True,False,False,label noise,model says no,11748603
+qwen3_zs,component:UNKNOWN OR OTHER,components,False,True,True,label noise,model says yes,11748603
+qwen3_zs,crash,crash,True,False,False,label noise,model says no,11748603
+qwen3_zs,component:ELECTRICAL SYSTEM,components,True,False,False,label noise,model says no,11748978
+qwen3_zs,component:FUEL/PROPULSION SYSTEM,components,False,False,True,model error,model says yes,11748978
+qwen3_zs,component:LATCHES/LOCKS/LINKAGES,components,False,True,True,label noise,model says yes,11748978
+qwen3_zs,component:LATCHES/LOCKS/LINKAGES,components,False,True,True,label noise,model says yes,11749002
+qwen3_zs,component:UNKNOWN OR OTHER,components,True,False,False,label noise,model says no,11749002
+qwen3_zs,component:ELECTRICAL SYSTEM,components,False,False,True,model error,model says yes,11749003
+qwen3_zs,component:POWER TRAIN,components,True,True,False,model error,model says no,11749003
+qwen3_zs,component:VEHICLE SPEED CONTROL,components,False,False,True,model error,model says yes,11749003
+qwen3_zs,injured,injured,True,False,False,label noise,model says no,11749003
+qwen3_zs,component:ELECTRICAL SYSTEM,components,True,False,False,label noise,model says no,11749271
+qwen3_zs,component:FUEL/PROPULSION SYSTEM,components,True,False,False,label noise,model says no,11749271
+qwen3_zs,component:SERVICE BRAKES,components,False,False,True,model error,model says yes,11749271
+qwen3_zs,component:ENGINE,components,False,True,True,label noise,model says yes,11749658
+qwen3_zs,component:FORWARD COLLISION AVOIDANCE,components,True,False,False,label noise,model says no,11749658
+qwen3_zs,component:LATCHES/LOCKS/LINKAGES,components,False,False,True,model error,model says yes,11749658
+qwen3_zs,component:SERVICE BRAKES,components,True,False,False,label noise,model says no,11749658
+qwen3_zs,component:SUSPENSION,components,True,False,False,label noise,model says no,11749658
+qwen3_zs,component:VEHICLE SPEED CONTROL,components,False,False,True,model error,model says yes,11749658
+qwen3_zs,component:FUEL/PROPULSION SYSTEM,components,False,False,True,model error,model says yes,11750357
+qwen3_zs,component:SEAT BELTS,components,True,False,False,label noise,model says no,11750627
+qwen3_zs,component:ENGINE,components,True,False,False,label noise,model says no,11750722
+qwen3_zs,component:VEHICLE SPEED CONTROL,components,False,True,True,label noise,model says yes,11750722
+qwen3_zs,component:UNKNOWN OR OTHER,components,True,False,False,label noise,model says no,11750722
+qwen3_zs,component:ELECTRICAL SYSTEM,components,False,False,True,model error,model says yes,11752336
+qwen3_zs,component:UNKNOWN OR OTHER,components,False,False,True,model error,model says yes,11752336
+qwen3_zs,component:STRUCTURE,components,False,False,True,model error,model says yes,11753127
+qwen3_zs,injured,injured,True,False,False,label noise,model says no,11753127
+qwen3_zs,component:ENGINE,components,True,False,False,label noise,model says no,11753707
+qwen3_zs,fire,fire,True,False,False,label noise,model says no,11755594
+qwen3_zs,component:ELECTRICAL SYSTEM,components,False,True,True,label noise,model says yes,11758489
+qwen3_zs,component:FUEL/PROPULSION SYSTEM,components,False,False,True,model error,model says yes,11758489
+qwen3_zs,component:UNKNOWN OR OTHER,components,True,False,False,label noise,model says no,11758489
+qwen3_zs,component:SERVICE BRAKES,components,True,False,False,label noise,model says no,11758645
+qwen3_zs,component:UNKNOWN OR OTHER,components,False,True,True,label noise,model says yes,11758645
+qwen3_zs,deaths,deaths,True,False,False,label noise,model says no,11758645
+qwen3_zs,component:VISIBILITY,components,False,True,True,label noise,model says yes,11758832
+qwen3_zs,component:UNKNOWN OR OTHER,components,True,False,False,label noise,model says no,11758832
+qwen3_zs,component:ENGINE,components,True,False,False,label noise,model says no,11759787
+qwen3_zs,component:UNKNOWN OR OTHER,components,False,False,True,model error,model says yes,11759787
+qwen3_zs,component:ELECTRICAL SYSTEM,components,True,False,False,label noise,model says no,11760647
+qwen3_zs,component:STRUCTURE,components,False,False,True,model error,model says yes,11760678
+qwen3_zs,component:VISIBILITY,components,True,True,False,model error,model says no,11760678
+qwen3_zs,component:ELECTRICAL SYSTEM,components,False,True,True,label noise,model says yes,11761027
+qwen3_zs,component:ENGINE,components,True,False,False,label noise,model says no,11761027
+qwen3_zs,component:FUEL/PROPULSION SYSTEM,components,False,True,True,label noise,model says yes,11761027
+qwen3_zs,component:BACK OVER PREVENTION,components,False,True,True,label noise,model says yes,11761061
+qwen3_zs,component:ELECTRICAL SYSTEM,components,True,False,False,label noise,model says no,11761061
+qwen3_zs,component:BACK OVER PREVENTION,components,True,False,False,label noise,model says no,11761157
+qwen3_zs,component:FUEL/PROPULSION SYSTEM,components,False,False,True,model error,model says yes,11761157
+qwen3_zs,component:STEERING,components,True,False,False,label noise,model says no,11761157
+qwen3_zs,component:VEHICLE SPEED CONTROL,components,False,False,True,model error,model says yes,11761157
+qwen3_zs,component:STRUCTURE,components,False,True,True,label noise,model says yes,11761796
+qwen3_zs,component:UNKNOWN OR OTHER,components,True,False,False,label noise,model says no,11761796
+qwen3_zs,component:UNKNOWN OR OTHER,components,False,False,True,model error,model says yes,11762352
+qwen3_zs,component:POWER TRAIN,components,False,False,True,model error,model says yes,11762711
+qwen3_zs,component:UNKNOWN OR OTHER,components,True,False,False,label noise,model says no,11762711
+qwen3_zs,component:FUEL/PROPULSION SYSTEM,components,True,False,False,label noise,model says no,11763361
+qwen3_zs,component:STRUCTURE,components,False,False,True,model error,model says yes,11764091
+qwen3_zs,component:ELECTRICAL SYSTEM,components,True,False,False,label noise,model says no,11765184
+qwen3_zs,component:FUEL/PROPULSION SYSTEM,components,True,False,False,label noise,model says no,11765184
+qwen3_zs,component:VEHICLE SPEED CONTROL,components,False,False,True,model error,model says yes,11765184
+qwen3_zs,crash,crash,False,False,True,model error,model says yes,11765184
+qwen3_zs,component:ELECTRICAL SYSTEM,components,True,False,False,label noise,model says no,11765301
+qwen3_zs,component:ENGINE,components,False,True,True,label noise,model says yes,11765301
+qwen3_zs,component:POWER TRAIN,components,True,False,False,label noise,model says no,11765301
+qwen3_zs,component:VEHICLE SPEED CONTROL,components,True,False,False,label noise,model says no,11765301
+qwen3_zs,component:ENGINE,components,True,False,False,label noise,model says no,11765955
+qwen3_zs,component:VEHICLE SPEED CONTROL,components,False,False,True,model error,model says yes,11765955
+qwen3_zs,component:FORWARD COLLISION AVOIDANCE,components,True,False,False,label noise,model says no,11766819
+qwen3_zs,component:LANE DEPARTURE,components,False,True,True,label noise,model says yes,11766819
+qwen3_zs,component:SEAT BELTS,components,False,False,True,model error,model says yes,11766819
+qwen3_zs,component:STEERING,components,True,False,False,label noise,model says no,11766819
+qwen3_zs,component:ELECTRICAL SYSTEM,components,True,False,False,label noise,model says no,11767563
+qwen3_zs,component:SERVICE BRAKES,components,True,True,False,model error,model says no,11767563
+qwen3_zs,injured,injured,True,False,False,label noise,model says no,11767563
+qwen3_fs,component:ELECTRICAL SYSTEM,components,True,True,False,model error,model says no,11728650
+qwen3_fs,component:FORWARD COLLISION AVOIDANCE,components,False,True,True,label noise,model says yes,11728650
+qwen3_fs,component:SEAT BELTS,components,False,False,True,model error,model says yes,11728650
+qwen3_fs,component:UNKNOWN OR OTHER,components,False,False,True,model error,model says yes,11728650
+qwen3_fs,component:VISIBILITY,components,False,True,True,label noise,model says yes,11731981
+qwen3_fs,component:UNKNOWN OR OTHER,components,False,False,True,model error,model says yes,11731981
+qwen3_fs,crash,crash,False,False,True,model error,model says yes,11731981
+qwen3_fs,component:SERVICE BRAKES,components,False,False,True,model error,model says yes,11733079
+qwen3_fs,component:STEERING,components,False,True,True,label noise,model says yes,11733079
+qwen3_fs,deaths,deaths,True,False,False,label noise,model says no,11733079
+qwen3_fs,component:UNKNOWN OR OTHER,components,False,False,True,model error,model says yes,11733297
+qwen3_fs,injured,injured,True,False,False,label noise,model says no,11733742
+qwen3_fs,component:ENGINE,components,True,False,False,label noise,model says no,11734004
+qwen3_fs,component:FUEL/PROPULSION SYSTEM,components,True,False,False,label noise,model says no,11734004
+qwen3_fs,component:STRUCTURE,components,False,False,True,model error,model says yes,11734004
+qwen3_fs,component:FUEL/PROPULSION SYSTEM,components,False,False,True,model error,model says yes,11734606
+qwen3_fs,component:ENGINE,components,False,False,True,model error,model says yes,11734722
+qwen3_fs,component:SUSPENSION,components,True,False,False,label noise,model says no,11734722
+qwen3_fs,component:ENGINE,components,True,False,False,label noise,model says no,11734923
+qwen3_fs,component:SERVICE BRAKES,components,True,True,False,model error,model says no,11734923
+qwen3_fs,component:UNKNOWN OR OTHER,components,False,True,True,label noise,model says yes,11734923
+qwen3_fs,injured,injured,False,False,True,model error,model says yes,11734923
+qwen3_fs,component:ELECTRICAL SYSTEM,components,False,True,True,label noise,model says yes,11735479
+qwen3_fs,component:FORWARD COLLISION AVOIDANCE,components,False,False,True,model error,model says yes,11735479
+qwen3_fs,component:LANE DEPARTURE,components,True,False,False,label noise,model says no,11735479
+qwen3_fs,component:FORWARD COLLISION AVOIDANCE,components,False,False,True,model error,model says yes,11735954
+qwen3_fs,injured,injured,True,False,False,label noise,model says no,11735954
+qwen3_fs,component:FUEL/PROPULSION SYSTEM,components,True,False,False,label noise,model says no,11736819
+qwen3_fs,component:STRUCTURE,components,False,False,True,model error,model says yes,11737245
+qwen3_fs,component:FUEL/PROPULSION SYSTEM,components,False,True,True,label noise,model says yes,11737493
+qwen3_fs,component:SERVICE BRAKES,components,True,False,False,label noise,model says no,11737493
+qwen3_fs,component:SERVICE BRAKES,components,True,False,False,label noise,model says no,11737530
+qwen3_fs,component:STRUCTURE,components,False,False,True,model error,model says yes,11737530
+qwen3_fs,component:VEHICLE SPEED CONTROL,components,False,False,True,model error,model says yes,11737530
+qwen3_fs,component:UNKNOWN OR OTHER,components,False,True,True,label noise,model says yes,11737530
+qwen3_fs,injured,injured,True,False,False,label noise,model says no,11737530
+qwen3_fs,component:ELECTRICAL SYSTEM,components,True,False,False,label noise,model says no,11737810
+qwen3_fs,component:FORWARD COLLISION AVOIDANCE,components,True,True,False,model error,model says no,11737810
+qwen3_fs,injured,injured,True,False,False,label noise,model says no,11737810
+qwen3_fs,component:ENGINE,components,True,False,False,label noise,model says no,11738920
+qwen3_fs,component:ENGINE,components,False,False,True,model error,model says yes,11739168
+qwen3_fs,component:FORWARD COLLISION AVOIDANCE,components,False,False,True,model error,model says yes,11739611
+qwen3_fs,component:POWER TRAIN,components,True,False,False,label noise,model says no,11739611
+qwen3_fs,component:SERVICE BRAKES,components,False,False,True,model error,model says yes,11739611
+qwen3_fs,component:STEERING,components,False,False,True,model error,model says yes,11739611
+qwen3_fs,component:VEHICLE SPEED CONTROL,components,True,True,False,model error,model says no,11739611
+qwen3_fs,component:SERVICE BRAKES,components,True,False,False,label noise,model says no,11739724
+qwen3_fs,injured,injured,True,True,False,model error,model says no,11739724
+qwen3_fs,component:AIR BAGS,components,False,False,True,model error,model says yes,11739960
+qwen3_fs,injured,injured,False,True,True,label noise,model says yes,11739960
+qwen3_fs,component:FUEL/PROPULSION SYSTEM,components,False,False,True,model error,model says yes,11740116
+qwen3_fs,component:FORWARD COLLISION AVOIDANCE,components,True,False,False,label noise,model says no,11740444
+qwen3_fs,component:POWER TRAIN,components,False,False,True,model error,model says yes,11741522
+qwen3_fs,component:UNKNOWN OR OTHER,components,True,False,False,label noise,model says no,11741522
+qwen3_fs,component:ELECTRICAL SYSTEM,components,True,False,False,label noise,model says no,11742245
+qwen3_fs,component:POWER TRAIN,components,True,True,False,model error,model says no,11742245
+qwen3_fs,component:UNKNOWN OR OTHER,components,False,False,True,model error,model says yes,11742245
+qwen3_fs,component:ENGINE,components,True,False,False,label noise,model says no,11742388
+qwen3_fs,component:UNKNOWN OR OTHER,components,False,False,True,model error,model says yes,11742388
+qwen3_fs,component:SEATS,components,False,False,True,model error,model says yes,11742642
+qwen3_fs,crash,crash,False,False,True,model error,model says yes,11742642
+qwen3_fs,crash,crash,True,False,False,label noise,model says no,11742802
+qwen3_fs,component:ELECTRICAL SYSTEM,components,False,False,True,model error,model says yes,11742992
+qwen3_fs,component:BACK OVER PREVENTION,components,True,False,False,label noise,model says no,11743489
+qwen3_fs,component:FUEL/PROPULSION SYSTEM,components,True,False,False,label noise,model says no,11743489
+qwen3_fs,component:SERVICE BRAKES,components,True,False,False,label noise,model says no,11743489
+qwen3_fs,component:STRUCTURE,components,False,False,True,model error,model says yes,11743489
+qwen3_fs,component:VEHICLE SPEED CONTROL,components,False,True,True,label noise,model says yes,11743489
+qwen3_fs,component:ELECTRICAL SYSTEM,components,False,False,True,model error,model says yes,11744116
+qwen3_fs,component:VISIBILITY,components,False,False,True,model error,model says yes,11744116
+qwen3_fs,component:UNKNOWN OR OTHER,components,True,False,False,label noise,model says no,11744116
+qwen3_fs,component:STRUCTURE,components,False,False,True,model error,model says yes,11744662
+qwen3_fs,crash,crash,False,True,True,label noise,model says yes,11744662
+qwen3_fs,deaths,deaths,True,False,False,label noise,model says no,11744662
+qwen3_fs,component:FUEL/PROPULSION SYSTEM,components,True,False,False,label noise,model says no,11745341
+qwen3_fs,component:STRUCTURE,components,False,False,True,model error,model says yes,11745341
+qwen3_fs,component:ELECTRICAL SYSTEM,components,True,False,False,label noise,model says no,11745882
+qwen3_fs,component:UNKNOWN OR OTHER,components,True,False,False,label noise,model says no,11745882
+qwen3_fs,component:STRUCTURE,components,False,False,True,model error,model says yes,11745901
+qwen3_fs,component:UNKNOWN OR OTHER,components,True,False,False,label noise,model says no,11746093
+qwen3_fs,component:AIR BAGS,components,True,False,False,label noise,model says no,11748070
+qwen3_fs,component:ELECTRICAL SYSTEM,components,True,False,False,label noise,model says no,11748070
+qwen3_fs,component:ENGINE,components,False,False,True,model error,model says yes,11748070
+qwen3_fs,component:FUEL/PROPULSION SYSTEM,components,False,False,True,model error,model says yes,11748070
+qwen3_fs,component:POWER TRAIN,components,True,True,False,model error,model says no,11748070
+qwen3_fs,component:UNKNOWN OR OTHER,components,False,False,True,model error,model says yes,11748070
+qwen3_fs,component:FUEL/PROPULSION SYSTEM,components,False,False,True,model error,model says yes,11748599
+qwen3_fs,component:SERVICE BRAKES,components,True,False,False,label noise,model says no,11748603
+qwen3_fs,component:UNKNOWN OR OTHER,components,False,True,True,label noise,model says yes,11748603
+qwen3_fs,crash,crash,True,False,False,label noise,model says no,11748603
+qwen3_fs,component:ELECTRICAL SYSTEM,components,True,False,False,label noise,model says no,11748978
+qwen3_fs,component:LATCHES/LOCKS/LINKAGES,components,False,True,True,label noise,model says yes,11748978
+qwen3_fs,component:SEATS,components,False,False,True,model error,model says yes,11748978
+qwen3_fs,component:LATCHES/LOCKS/LINKAGES,components,False,True,True,label noise,model says yes,11749002
+qwen3_fs,component:UNKNOWN OR OTHER,components,True,False,False,label noise,model says no,11749002
+qwen3_fs,component:FUEL/PROPULSION SYSTEM,components,False,False,True,model error,model says yes,11749003
+qwen3_fs,crash,crash,False,False,True,model error,model says yes,11749003
+qwen3_fs,component:ELECTRICAL SYSTEM,components,True,False,False,label noise,model says no,11749271
+qwen3_fs,component:ENGINE,components,False,True,True,label noise,model says yes,11749658
+qwen3_fs,component:FORWARD COLLISION AVOIDANCE,components,True,False,False,label noise,model says no,11749658
+qwen3_fs,component:LANE DEPARTURE,components,False,False,True,model error,model says yes,11749658
+qwen3_fs,component:SERVICE BRAKES,components,True,False,False,label noise,model says no,11749658
+qwen3_fs,component:SUSPENSION,components,True,False,False,label noise,model says no,11749658
+qwen3_fs,component:VEHICLE SPEED CONTROL,components,False,False,True,model error,model says yes,11749658
+qwen3_fs,component:FUEL/PROPULSION SYSTEM,components,False,False,True,model error,model says yes,11750357
+qwen3_fs,component:FORWARD COLLISION AVOIDANCE,components,False,False,True,model error,model says yes,11750627
+qwen3_fs,component:SEAT BELTS,components,True,False,False,label noise,model says no,11750627
+qwen3_fs,component:UNKNOWN OR OTHER,components,False,False,True,model error,model says yes,11750627
+qwen3_fs,component:ENGINE,components,True,False,False,label noise,model says no,11750722
+qwen3_fs,component:VEHICLE SPEED CONTROL,components,False,True,True,label noise,model says yes,11750722
+qwen3_fs,component:UNKNOWN OR OTHER,components,True,False,False,label noise,model says no,11750722
+qwen3_fs,component:ELECTRICAL SYSTEM,components,False,False,True,model error,model says yes,11751487
+qwen3_fs,component:UNKNOWN OR OTHER,components,False,False,True,model error,model says yes,11751552
+qwen3_fs,component:FUEL/PROPULSION SYSTEM,components,False,False,True,model error,model says yes,11752336
+qwen3_fs,component:UNKNOWN OR OTHER,components,False,False,True,model error,model says yes,11752336
+qwen3_fs,component:ENGINE,components,False,False,True,model error,model says yes,11752997
+qwen3_fs,injured,injured,True,False,False,label noise,model says no,11753127
+qwen3_fs,component:ENGINE,components,True,False,False,label noise,model says no,11753707
+qwen3_fs,component:FUEL/PROPULSION SYSTEM,components,False,False,True,model error,model says yes,11753707
+qwen3_fs,component:STRUCTURE,components,False,False,True,model error,model says yes,11754969
+qwen3_fs,component:FUEL/PROPULSION SYSTEM,components,False,False,True,model error,model says yes,11755594
+qwen3_fs,fire,fire,True,False,False,label noise,model says no,11755594
+qwen3_fs,component:ELECTRICAL SYSTEM,components,False,True,True,label noise,model says yes,11758489
+qwen3_fs,component:FUEL/PROPULSION SYSTEM,components,False,False,True,model error,model says yes,11758489
+qwen3_fs,component:SERVICE BRAKES,components,True,False,False,label noise,model says no,11758645
+qwen3_fs,component:UNKNOWN OR OTHER,components,False,True,True,label noise,model says yes,11758645
+qwen3_fs,deaths,deaths,True,False,False,label noise,model says no,11758645
+qwen3_fs,component:VISIBILITY,components,False,True,True,label noise,model says yes,11758832
+qwen3_fs,component:UNKNOWN OR OTHER,components,True,False,False,label noise,model says no,11758832
+qwen3_fs,component:SUSPENSION,components,False,True,True,label noise,model says yes,11759722
+qwen3_fs,component:ENGINE,components,True,False,False,label noise,model says no,11759787
+qwen3_fs,component:SERVICE BRAKES,components,False,False,True,model error,model says yes,11759787
+qwen3_fs,component:ELECTRICAL SYSTEM,components,True,False,False,label noise,model says no,11760647
+qwen3_fs,component:VISIBILITY,components,True,True,False,model error,model says no,11760678
+qwen3_fs,component:UNKNOWN OR OTHER,components,False,False,True,model error,model says yes,11760678
+qwen3_fs,component:ELECTRICAL SYSTEM,components,False,True,True,label noise,model says yes,11761027
+qwen3_fs,component:ENGINE,components,True,False,False,label noise,model says no,11761027
+qwen3_fs,component:FUEL/PROPULSION SYSTEM,components,False,True,True,label noise,model says yes,11761027
+qwen3_fs,component:BACK OVER PREVENTION,components,False,True,True,label noise,model says yes,11761061
+qwen3_fs,component:ELECTRICAL SYSTEM,components,True,False,False,label noise,model says no,11761061
+qwen3_fs,component:BACK OVER PREVENTION,components,True,False,False,label noise,model says no,11761157
+qwen3_fs,component:FORWARD COLLISION AVOIDANCE,components,False,False,True,model error,model says yes,11761157
+qwen3_fs,component:FUEL/PROPULSION SYSTEM,components,False,False,True,model error,model says yes,11761157
+qwen3_fs,component:STEERING,components,True,False,False,label noise,model says no,11761157
+qwen3_fs,component:VEHICLE SPEED CONTROL,components,False,False,True,model error,model says yes,11761157
+qwen3_fs,component:UNKNOWN OR OTHER,components,True,False,False,label noise,model says no,11761157
+qwen3_fs,component:STRUCTURE,components,False,True,True,label noise,model says yes,11761796
+qwen3_fs,component:UNKNOWN OR OTHER,components,True,False,False,label noise,model says no,11761796
+qwen3_fs,component:UNKNOWN OR OTHER,components,False,False,True,model error,model says yes,11762352
+qwen3_fs,component:FUEL/PROPULSION SYSTEM,components,False,False,True,model error,model says yes,11762711
+qwen3_fs,component:POWER TRAIN,components,False,False,True,model error,model says yes,11762711
+qwen3_fs,component:UNKNOWN OR OTHER,components,True,False,False,label noise,model says no,11762711
+qwen3_fs,component:STEERING,components,False,False,True,model error,model says yes,11763340
+qwen3_fs,component:STRUCTURE,components,False,False,True,model error,model says yes,11763340
+qwen3_fs,component:VEHICLE SPEED CONTROL,components,True,False,False,label noise,model says no,11763340
+qwen3_fs,component:UNKNOWN OR OTHER,components,False,False,True,model error,model says yes,11764091
+qwen3_fs,injured,injured,True,True,False,model error,model says no,11764091
+qwen3_fs,component:ELECTRICAL SYSTEM,components,True,False,False,label noise,model says no,11765184
+qwen3_fs,component:FUEL/PROPULSION SYSTEM,components,True,False,False,label noise,model says no,11765184
+qwen3_fs,component:SERVICE BRAKES,components,False,False,True,model error,model says yes,11765184
+qwen3_fs,component:VEHICLE SPEED CONTROL,components,False,False,True,model error,model says yes,11765184
+qwen3_fs,crash,crash,False,False,True,model error,model says yes,11765184
+qwen3_fs,component:ELECTRICAL SYSTEM,components,True,False,False,label noise,model says no,11765301
+qwen3_fs,component:ENGINE,components,False,True,True,label noise,model says yes,11765301
+qwen3_fs,component:FUEL/PROPULSION SYSTEM,components,False,True,True,label noise,model says yes,11765301
+qwen3_fs,component:POWER TRAIN,components,True,False,False,label noise,model says no,11765301
+qwen3_fs,component:VEHICLE SPEED CONTROL,components,True,False,False,label noise,model says no,11765301
+qwen3_fs,component:LANE DEPARTURE,components,False,True,True,label noise,model says yes,11766819
+qwen3_fs,component:STEERING,components,True,False,False,label noise,model says no,11766819
+qwen3_fs,component:ELECTRICAL SYSTEM,components,True,False,False,label noise,model says no,11767563
+qwen3_fs,component:FORWARD COLLISION AVOIDANCE,components,False,False,True,model error,model says yes,11767563
+qwen3_fs,component:SERVICE BRAKES,components,True,True,False,model error,model says no,11767563
+qwen3_fs,injured,injured,True,False,False,label noise,model says no,11767563
+lora_free,component:AIR BAGS,components,False,False,True,model error,model says yes,11728650
+lora_free,component:ELECTRICAL SYSTEM,components,True,True,False,model error,model says no,11728650
+lora_free,component:FORWARD COLLISION AVOIDANCE,components,False,True,True,label noise,model says yes,11728650
+lora_free,component:SERVICE BRAKES,components,False,False,True,model error,model says yes,11728650
+lora_free,deaths,deaths,True,True,False,model error,model says no,11728650
+lora_free,component:STEERING,components,False,True,True,label noise,model says yes,11733079
+lora_free,deaths,deaths,True,False,False,label noise,model says no,11733079
+lora_free,crash,crash,True,False,False,label noise,model says no,11733742
+lora_free,injured,injured,True,False,False,label noise,model says no,11733742
+lora_free,component:AIR BAGS,components,False,False,True,model error,model says yes,11734004
+lora_free,component:ENGINE,components,True,False,False,label noise,model says no,11734004
+lora_free,component:FUEL/PROPULSION SYSTEM,components,True,False,False,label noise,model says no,11734004
+lora_free,component:VEHICLE SPEED CONTROL,components,True,True,False,model error,model says no,11734004
+lora_free,component:SERVICE BRAKES,components,True,False,False,label noise,model says no,11734722
+lora_free,component:SUSPENSION,components,True,False,False,label noise,model says no,11734722
+lora_free,component:VEHICLE SPEED CONTROL,components,False,False,True,model error,model says yes,11734722
+lora_free,component:ELECTRICAL SYSTEM,components,False,False,True,model error,model says yes,11734923
+lora_free,component:FUEL/PROPULSION SYSTEM,components,False,False,True,model error,model says yes,11734923
+lora_free,component:SERVICE BRAKES,components,True,True,False,model error,model says no,11734923
+lora_free,component:BACK OVER PREVENTION,components,True,True,False,model error,model says no,11735479
+lora_free,component:ELECTRICAL SYSTEM,components,False,True,True,label noise,model says yes,11735479
+lora_free,component:FORWARD COLLISION AVOIDANCE,components,False,False,True,model error,model says yes,11735479
+lora_free,component:LANE DEPARTURE,components,True,False,False,label noise,model says no,11735479
+lora_free,component:UNKNOWN OR OTHER,components,False,False,True,model error,model says yes,11735479
+lora_free,component:FUEL/PROPULSION SYSTEM,components,True,False,False,label noise,model says no,11736819
+lora_free,component:ENGINE,components,False,False,True,model error,model says yes,11737493
+lora_free,component:POWER TRAIN,components,False,False,True,model error,model says yes,11737493
+lora_free,component:SERVICE BRAKES,components,True,False,False,label noise,model says no,11737493
+lora_free,component:SERVICE BRAKES,components,True,False,False,label noise,model says no,11737530
+lora_free,component:STEERING,components,False,False,True,model error,model says yes,11737530
+lora_free,component:SUSPENSION,components,False,False,True,model error,model says yes,11737530
+lora_free,injured,injured,True,False,False,label noise,model says no,11737530
+lora_free,component:ELECTRICAL SYSTEM,components,True,False,False,label noise,model says no,11737810
+lora_free,component:FORWARD COLLISION AVOIDANCE,components,True,True,False,model error,model says no,11737810
+lora_free,injured,injured,True,False,False,label noise,model says no,11737810
+lora_free,component:FUEL/PROPULSION SYSTEM,components,True,False,False,label noise,model says no,11737888
+lora_free,component:ENGINE,components,True,False,False,label noise,model says no,11738920
+lora_free,component:FORWARD COLLISION AVOIDANCE,components,False,True,True,label noise,model says yes,11738920
+lora_free,component:SERVICE BRAKES,components,False,False,True,model error,model says yes,11738920
+lora_free,component:STEERING,components,True,True,False,model error,model says no,11738920
+lora_free,component:VEHICLE SPEED CONTROL,components,True,True,False,model error,model says no,11738920
+lora_free,injured,injured,True,True,False,model error,model says no,11738920
+lora_free,component:ELECTRICAL SYSTEM,components,False,False,True,model error,model says yes,11739611
+lora_free,component:ENGINE,components,False,False,True,model error,model says yes,11739611
+lora_free,component:POWER TRAIN,components,True,False,False,label noise,model says no,11739611
+lora_free,injured,injured,True,True,False,model error,model says no,11739724
+lora_free,component:AIR BAGS,components,False,False,True,model error,model says yes,11739960
+lora_free,component:FORWARD COLLISION AVOIDANCE,components,False,False,True,model error,model says yes,11739960
+lora_free,component:VEHICLE SPEED CONTROL,components,True,False,False,label noise,model says no,11739960
+lora_free,injured,injured,False,True,True,label noise,model says yes,11739960
+lora_free,component:FORWARD COLLISION AVOIDANCE,components,True,False,False,label noise,model says no,11740444
+lora_free,component:STRUCTURE,components,True,False,False,label noise,model says no,11740444
+lora_free,component:UNKNOWN OR OTHER,components,True,False,False,label noise,model says no,11741522
+lora_free,crash,crash,True,True,False,model error,model says no,11741522
+lora_free,component:POWER TRAIN,components,True,True,False,model error,model says no,11742245
+lora_free,component:UNKNOWN OR OTHER,components,False,False,True,model error,model says yes,11742388
+lora_free,component:FORWARD COLLISION AVOIDANCE,components,True,True,False,model error,model says no,11742642
+lora_free,component:SERVICE BRAKES,components,False,False,True,model error,model says yes,11742642
+lora_free,crash,crash,True,False,False,label noise,model says no,11742802
+lora_free,component:BACK OVER PREVENTION,components,True,False,False,label noise,model says no,11743489
+lora_free,component:ELECTRICAL SYSTEM,components,False,False,True,model error,model says yes,11743489
+lora_free,component:ENGINE,components,False,False,True,model error,model says yes,11743489
+lora_free,component:FUEL/PROPULSION SYSTEM,components,True,False,False,label noise,model says no,11743489
+lora_free,component:SERVICE BRAKES,components,True,False,False,label noise,model says no,11743489
+lora_free,component:VEHICLE SPEED CONTROL,components,False,True,True,label noise,model says yes,11743489
+lora_free,component:ELECTRICAL SYSTEM,components,False,False,True,model error,model says yes,11744116
+lora_free,crash,crash,False,True,True,label noise,model says yes,11744662
+lora_free,deaths,deaths,True,False,False,label noise,model says no,11744662
+lora_free,component:ENGINE,components,True,False,False,label noise,model says no,11745341
+lora_free,component:FORWARD COLLISION AVOIDANCE,components,False,False,True,model error,model says yes,11745341
+lora_free,component:FUEL/PROPULSION SYSTEM,components,True,False,False,label noise,model says no,11745341
+lora_free,component:SERVICE BRAKES,components,False,False,True,model error,model says yes,11745341
+lora_free,component:STRUCTURE,components,False,False,True,model error,model says yes,11745622
+lora_free,component:SUSPENSION,components,True,True,False,model error,model says no,11745622
+lora_free,component:UNKNOWN OR OTHER,components,False,False,True,model error,model says yes,11745758
+lora_free,component:ELECTRICAL SYSTEM,components,True,False,False,label noise,model says no,11745882
+lora_free,component:LANE DEPARTURE,components,True,True,False,model error,model says no,11745882
+lora_free,component:VISIBILITY,components,False,False,True,model error,model says yes,11745882
+lora_free,component:UNKNOWN OR OTHER,components,True,False,False,label noise,model says no,11745882
+lora_free,component:UNKNOWN OR OTHER,components,True,False,False,label noise,model says no,11746093
+lora_free,component:ELECTRICAL SYSTEM,components,False,False,True,model error,model says yes,11746992
+lora_free,component:ENGINE,components,False,False,True,model error,model says yes,11746992
+lora_free,component:FORWARD COLLISION AVOIDANCE,components,True,True,False,model error,model says no,11746992
+lora_free,component:AIR BAGS,components,True,False,False,label noise,model says no,11748070
+lora_free,component:ENGINE,components,False,False,True,model error,model says yes,11748070
+lora_free,component:FUEL/PROPULSION SYSTEM,components,False,False,True,model error,model says yes,11748070
+lora_free,component:POWER TRAIN,components,True,True,False,model error,model says no,11748070
+lora_free,component:FUEL/PROPULSION SYSTEM,components,False,False,True,model error,model says yes,11748599
+lora_free,component:ELECTRICAL SYSTEM,components,False,False,True,model error,model says yes,11748603
+lora_free,component:ENGINE,components,False,False,True,model error,model says yes,11748603
+lora_free,component:SERVICE BRAKES,components,True,False,False,label noise,model says no,11748603
+lora_free,component:UNKNOWN OR OTHER,components,False,True,True,label noise,model says yes,11748603
+lora_free,crash,crash,True,False,False,label noise,model says no,11748603
+lora_free,component:ELECTRICAL SYSTEM,components,True,False,False,label noise,model says no,11748978
+lora_free,component:SEATS,components,False,False,True,model error,model says yes,11748978
+lora_free,component:ELECTRICAL SYSTEM,components,False,False,True,model error,model says yes,11749002
+lora_free,component:STRUCTURE,components,False,False,True,model error,model says yes,11749002
+lora_free,component:UNKNOWN OR OTHER,components,True,False,False,label noise,model says no,11749002
+lora_free,injured,injured,True,False,False,label noise,model says no,11749003
+lora_free,component:ELECTRICAL SYSTEM,components,True,False,False,label noise,model says no,11749271
+lora_free,component:UNKNOWN OR OTHER,components,False,False,True,model error,model says yes,11749271
+lora_free,component:ELECTRICAL SYSTEM,components,False,False,True,model error,model says yes,11749658
+lora_free,component:ENGINE,components,False,True,True,label noise,model says yes,11749658
+lora_free,component:FORWARD COLLISION AVOIDANCE,components,True,False,False,label noise,model says no,11749658
+lora_free,component:FUEL/PROPULSION SYSTEM,components,False,False,True,model error,model says yes,11749658
+lora_free,component:SERVICE BRAKES,components,True,False,False,label noise,model says no,11749658
+lora_free,component:SUSPENSION,components,True,False,False,label noise,model says no,11749658
+lora_free,component:SEAT BELTS,components,True,False,False,label noise,model says no,11750627
+lora_free,injured,injured,False,False,True,model error,model says yes,11750627
+lora_free,component:ENGINE,components,True,False,False,label noise,model says no,11750722
+lora_free,component:VEHICLE SPEED CONTROL,components,False,True,True,label noise,model says yes,11750722
+lora_free,component:UNKNOWN OR OTHER,components,True,False,False,label noise,model says no,11750722
+lora_free,component:ELECTRICAL SYSTEM,components,True,True,False,model error,model says no,11751552
+lora_free,injured,injured,True,False,False,label noise,model says no,11753127
+lora_free,component:ENGINE,components,True,False,False,label noise,model says no,11753707
+lora_free,component:UNKNOWN OR OTHER,components,False,False,True,model error,model says yes,11753707
+lora_free,fire,fire,True,False,False,label noise,model says no,11755594
+lora_free,component:ELECTRICAL SYSTEM,components,False,False,True,model error,model says yes,11758182
+lora_free,component:ENGINE,components,False,False,True,model error,model says yes,11758182
+lora_free,component:FUEL/PROPULSION SYSTEM,components,False,False,True,model error,model says yes,11758182
+lora_free,component:UNKNOWN OR OTHER,components,True,True,False,model error,model says no,11758182
+lora_free,component:FORWARD COLLISION AVOIDANCE,components,False,False,True,model error,model says yes,11758489
+lora_free,component:LANE DEPARTURE,components,False,False,True,model error,model says yes,11758489
+lora_free,component:SERVICE BRAKES,components,False,False,True,model error,model says yes,11758489
+lora_free,component:UNKNOWN OR OTHER,components,True,False,False,label noise,model says no,11758489
+lora_free,component:FORWARD COLLISION AVOIDANCE,components,False,False,True,model error,model says yes,11758645
+lora_free,deaths,deaths,True,False,False,label noise,model says no,11758645
+lora_free,component:STRUCTURE,components,False,False,True,model error,model says yes,11758832
+lora_free,component:UNKNOWN OR OTHER,components,True,False,False,label noise,model says no,11758832
+lora_free,component:ENGINE,components,True,False,False,label noise,model says no,11759787
+lora_free,component:ELECTRICAL SYSTEM,components,True,False,False,label noise,model says no,11760647
+lora_free,component:ELECTRICAL SYSTEM,components,False,True,True,label noise,model says yes,11761027
+lora_free,component:ENGINE,components,True,False,False,label noise,model says no,11761027
+lora_free,component:UNKNOWN OR OTHER,components,False,False,True,model error,model says yes,11761061
+lora_free,component:BACK OVER PREVENTION,components,True,False,False,label noise,model says no,11761157
+lora_free,component:FORWARD COLLISION AVOIDANCE,components,False,False,True,model error,model says yes,11761157
+lora_free,component:LANE DEPARTURE,components,False,False,True,model error,model says yes,11761157
+lora_free,component:SERVICE BRAKES,components,False,False,True,model error,model says yes,11761157
+lora_free,component:STEERING,components,True,False,False,label noise,model says no,11761157
+lora_free,component:UNKNOWN OR OTHER,components,True,False,False,label noise,model says no,11761157
+lora_free,component:FORWARD COLLISION AVOIDANCE,components,False,False,True,model error,model says yes,11761596
+lora_free,component:LANE DEPARTURE,components,True,True,False,model error,model says no,11761596
+lora_free,component:STRUCTURE,components,False,True,True,label noise,model says yes,11761796
+lora_free,component:UNKNOWN OR OTHER,components,True,False,False,label noise,model says no,11761796
+lora_free,component:ELECTRICAL SYSTEM,components,False,False,True,model error,model says yes,11762711
+lora_free,component:STEERING,components,False,False,True,model error,model says yes,11762711
+lora_free,component:UNKNOWN OR OTHER,components,True,False,False,label noise,model says no,11762711
+lora_free,component:VEHICLE SPEED CONTROL,components,True,False,False,label noise,model says no,11763340
+lora_free,injured,injured,True,True,False,model error,model says no,11764091
+lora_free,component:ENGINE,components,False,False,True,model error,model says yes,11765065
+lora_free,component:STRUCTURE,components,False,False,True,model error,model says yes,11765065
+lora_free,component:ELECTRICAL SYSTEM,components,True,False,False,label noise,model says no,11765184
+lora_free,component:FUEL/PROPULSION SYSTEM,components,True,False,False,label noise,model says no,11765184
+lora_free,component:VEHICLE SPEED CONTROL,components,False,False,True,model error,model says yes,11765184
+lora_free,injured,injured,True,True,False,model error,model says no,11765184
+lora_free,component:ELECTRICAL SYSTEM,components,True,False,False,label noise,model says no,11765301
+lora_free,component:ENGINE,components,False,True,True,label noise,model says yes,11765301
+lora_free,component:FUEL/PROPULSION SYSTEM,components,False,True,True,label noise,model says yes,11765301
+lora_free,component:VEHICLE SPEED CONTROL,components,True,False,False,label noise,model says no,11765301
+lora_free,component:ENGINE,components,True,False,False,label noise,model says no,11765955
+lora_free,component:POWER TRAIN,components,False,True,True,label noise,model says yes,11765955
+lora_free,component:FUEL/PROPULSION SYSTEM,components,True,False,False,label noise,model says no,11766819
+lora_free,component:LANE DEPARTURE,components,False,True,True,label noise,model says yes,11766819
+lora_free,component:ENGINE,components,False,False,True,model error,model says yes,11767563
+lora_free,component:VEHICLE SPEED CONTROL,components,True,True,False,model error,model says no,11767563
+lora_free,injured,injured,True,False,False,label noise,model says no,11767563
+lora,component:AIR BAGS,components,False,False,True,model error,model says yes,11728650
+lora,component:ELECTRICAL SYSTEM,components,True,True,False,model error,model says no,11728650
+lora,component:FORWARD COLLISION AVOIDANCE,components,False,True,True,label noise,model says yes,11728650
+lora,component:SERVICE BRAKES,components,False,False,True,model error,model says yes,11728650
+lora,deaths,deaths,True,True,False,model error,model says no,11728650
+lora,component:STEERING,components,False,True,True,label noise,model says yes,11733079
+lora,deaths,deaths,True,False,False,label noise,model says no,11733079
+lora,crash,crash,True,False,False,label noise,model says no,11733742
+lora,injured,injured,True,False,False,label noise,model says no,11733742
+lora,component:AIR BAGS,components,False,False,True,model error,model says yes,11734004
+lora,component:ENGINE,components,True,False,False,label noise,model says no,11734004
+lora,component:FUEL/PROPULSION SYSTEM,components,True,False,False,label noise,model says no,11734004
+lora,component:VEHICLE SPEED CONTROL,components,True,True,False,model error,model says no,11734004
+lora,component:SERVICE BRAKES,components,True,False,False,label noise,model says no,11734722
+lora,component:SUSPENSION,components,True,False,False,label noise,model says no,11734722
+lora,component:VEHICLE SPEED CONTROL,components,False,False,True,model error,model says yes,11734722
+lora,component:ELECTRICAL SYSTEM,components,False,False,True,model error,model says yes,11734923
+lora,component:FUEL/PROPULSION SYSTEM,components,False,False,True,model error,model says yes,11734923
+lora,component:SERVICE BRAKES,components,True,True,False,model error,model says no,11734923
+lora,component:BACK OVER PREVENTION,components,True,True,False,model error,model says no,11735479
+lora,component:ELECTRICAL SYSTEM,components,False,True,True,label noise,model says yes,11735479
+lora,component:FORWARD COLLISION AVOIDANCE,components,False,False,True,model error,model says yes,11735479
+lora,component:LANE DEPARTURE,components,True,False,False,label noise,model says no,11735479
+lora,component:UNKNOWN OR OTHER,components,False,False,True,model error,model says yes,11735479
+lora,component:FUEL/PROPULSION SYSTEM,components,True,False,False,label noise,model says no,11736819
+lora,component:ENGINE,components,False,False,True,model error,model says yes,11737493
+lora,component:POWER TRAIN,components,False,False,True,model error,model says yes,11737493
+lora,component:SERVICE BRAKES,components,True,False,False,label noise,model says no,11737493
+lora,component:SERVICE BRAKES,components,True,False,False,label noise,model says no,11737530
+lora,component:STEERING,components,False,False,True,model error,model says yes,11737530
+lora,component:SUSPENSION,components,False,False,True,model error,model says yes,11737530
+lora,injured,injured,True,False,False,label noise,model says no,11737530
+lora,component:ELECTRICAL SYSTEM,components,True,False,False,label noise,model says no,11737810
+lora,component:FORWARD COLLISION AVOIDANCE,components,True,True,False,model error,model says no,11737810
+lora,injured,injured,True,False,False,label noise,model says no,11737810
+lora,component:FUEL/PROPULSION SYSTEM,components,True,False,False,label noise,model says no,11737888
+lora,component:ENGINE,components,True,False,False,label noise,model says no,11738920
+lora,component:FORWARD COLLISION AVOIDANCE,components,False,True,True,label noise,model says yes,11738920
+lora,component:SERVICE BRAKES,components,False,False,True,model error,model says yes,11738920
+lora,component:STEERING,components,True,True,False,model error,model says no,11738920
+lora,component:VEHICLE SPEED CONTROL,components,True,True,False,model error,model says no,11738920
+lora,injured,injured,True,True,False,model error,model says no,11738920
+lora,component:ELECTRICAL SYSTEM,components,False,False,True,model error,model says yes,11739611
+lora,component:ENGINE,components,False,False,True,model error,model says yes,11739611
+lora,component:POWER TRAIN,components,True,False,False,label noise,model says no,11739611
+lora,injured,injured,True,True,False,model error,model says no,11739724
+lora,component:AIR BAGS,components,False,False,True,model error,model says yes,11739960
+lora,component:FORWARD COLLISION AVOIDANCE,components,False,False,True,model error,model says yes,11739960
+lora,component:VEHICLE SPEED CONTROL,components,True,False,False,label noise,model says no,11739960
+lora,injured,injured,False,True,True,label noise,model says yes,11739960
+lora,component:FORWARD COLLISION AVOIDANCE,components,True,False,False,label noise,model says no,11740444
+lora,component:STRUCTURE,components,True,False,False,label noise,model says no,11740444
+lora,component:UNKNOWN OR OTHER,components,True,False,False,label noise,model says no,11741522
+lora,crash,crash,True,True,False,model error,model says no,11741522
+lora,component:POWER TRAIN,components,True,True,False,model error,model says no,11742245
+lora,component:UNKNOWN OR OTHER,components,False,False,True,model error,model says yes,11742388
+lora,component:FORWARD COLLISION AVOIDANCE,components,True,True,False,model error,model says no,11742642
+lora,component:SERVICE BRAKES,components,False,False,True,model error,model says yes,11742642
+lora,crash,crash,True,False,False,label noise,model says no,11742802
+lora,component:BACK OVER PREVENTION,components,True,False,False,label noise,model says no,11743489
+lora,component:ELECTRICAL SYSTEM,components,False,False,True,model error,model says yes,11743489
+lora,component:ENGINE,components,False,False,True,model error,model says yes,11743489
+lora,component:FUEL/PROPULSION SYSTEM,components,True,False,False,label noise,model says no,11743489
+lora,component:SERVICE BRAKES,components,True,False,False,label noise,model says no,11743489
+lora,component:VEHICLE SPEED CONTROL,components,False,True,True,label noise,model says yes,11743489
+lora,component:ELECTRICAL SYSTEM,components,False,False,True,model error,model says yes,11744116
+lora,crash,crash,False,True,True,label noise,model says yes,11744662
+lora,deaths,deaths,True,False,False,label noise,model says no,11744662
+lora,component:ENGINE,components,True,False,False,label noise,model says no,11745341
+lora,component:FORWARD COLLISION AVOIDANCE,components,False,False,True,model error,model says yes,11745341
+lora,component:FUEL/PROPULSION SYSTEM,components,True,False,False,label noise,model says no,11745341
+lora,component:SERVICE BRAKES,components,False,False,True,model error,model says yes,11745341
+lora,component:STRUCTURE,components,False,False,True,model error,model says yes,11745622
+lora,component:SUSPENSION,components,True,True,False,model error,model says no,11745622
+lora,component:UNKNOWN OR OTHER,components,False,False,True,model error,model says yes,11745758
+lora,component:ELECTRICAL SYSTEM,components,True,False,False,label noise,model says no,11745882
+lora,component:LANE DEPARTURE,components,True,True,False,model error,model says no,11745882
+lora,component:VISIBILITY,components,False,False,True,model error,model says yes,11745882
+lora,component:UNKNOWN OR OTHER,components,True,False,False,label noise,model says no,11745882
+lora,component:UNKNOWN OR OTHER,components,True,False,False,label noise,model says no,11746093
+lora,component:ELECTRICAL SYSTEM,components,False,False,True,model error,model says yes,11746992
+lora,component:ENGINE,components,False,False,True,model error,model says yes,11746992
+lora,component:FORWARD COLLISION AVOIDANCE,components,True,True,False,model error,model says no,11746992
+lora,component:AIR BAGS,components,True,False,False,label noise,model says no,11748070
+lora,component:ENGINE,components,False,False,True,model error,model says yes,11748070
+lora,component:FUEL/PROPULSION SYSTEM,components,False,False,True,model error,model says yes,11748070
+lora,component:POWER TRAIN,components,True,True,False,model error,model says no,11748070
+lora,component:FUEL/PROPULSION SYSTEM,components,False,False,True,model error,model says yes,11748599
+lora,component:ELECTRICAL SYSTEM,components,False,False,True,model error,model says yes,11748603
+lora,component:ENGINE,components,False,False,True,model error,model says yes,11748603
+lora,component:SERVICE BRAKES,components,True,False,False,label noise,model says no,11748603
+lora,component:UNKNOWN OR OTHER,components,False,True,True,label noise,model says yes,11748603
+lora,crash,crash,True,False,False,label noise,model says no,11748603
+lora,component:ELECTRICAL SYSTEM,components,True,False,False,label noise,model says no,11748978
+lora,component:SEATS,components,False,False,True,model error,model says yes,11748978
+lora,component:ELECTRICAL SYSTEM,components,False,False,True,model error,model says yes,11749002
+lora,component:STRUCTURE,components,False,False,True,model error,model says yes,11749002
+lora,component:UNKNOWN OR OTHER,components,True,False,False,label noise,model says no,11749002
+lora,injured,injured,True,False,False,label noise,model says no,11749003
+lora,component:ELECTRICAL SYSTEM,components,True,False,False,label noise,model says no,11749271
+lora,component:UNKNOWN OR OTHER,components,False,False,True,model error,model says yes,11749271
+lora,component:ELECTRICAL SYSTEM,components,False,False,True,model error,model says yes,11749658
+lora,component:ENGINE,components,False,True,True,label noise,model says yes,11749658
+lora,component:FORWARD COLLISION AVOIDANCE,components,True,False,False,label noise,model says no,11749658
+lora,component:FUEL/PROPULSION SYSTEM,components,False,False,True,model error,model says yes,11749658
+lora,component:SERVICE BRAKES,components,True,False,False,label noise,model says no,11749658
+lora,component:SUSPENSION,components,True,False,False,label noise,model says no,11749658
+lora,component:SEAT BELTS,components,True,False,False,label noise,model says no,11750627
+lora,injured,injured,False,False,True,model error,model says yes,11750627
+lora,component:ENGINE,components,True,False,False,label noise,model says no,11750722
+lora,component:VEHICLE SPEED CONTROL,components,False,True,True,label noise,model says yes,11750722
+lora,component:UNKNOWN OR OTHER,components,True,False,False,label noise,model says no,11750722
+lora,component:ELECTRICAL SYSTEM,components,True,True,False,model error,model says no,11751552
+lora,injured,injured,True,False,False,label noise,model says no,11753127
+lora,component:ENGINE,components,True,False,False,label noise,model says no,11753707
+lora,component:UNKNOWN OR OTHER,components,False,False,True,model error,model says yes,11753707
+lora,fire,fire,True,False,False,label noise,model says no,11755594
+lora,component:ELECTRICAL SYSTEM,components,False,False,True,model error,model says yes,11758182
+lora,component:ENGINE,components,False,False,True,model error,model says yes,11758182
+lora,component:FUEL/PROPULSION SYSTEM,components,False,False,True,model error,model says yes,11758182
+lora,component:UNKNOWN OR OTHER,components,True,True,False,model error,model says no,11758182
+lora,component:FORWARD COLLISION AVOIDANCE,components,False,False,True,model error,model says yes,11758489
+lora,component:LANE DEPARTURE,components,False,False,True,model error,model says yes,11758489
+lora,component:SERVICE BRAKES,components,False,False,True,model error,model says yes,11758489
+lora,component:UNKNOWN OR OTHER,components,True,False,False,label noise,model says no,11758489
+lora,component:FORWARD COLLISION AVOIDANCE,components,False,False,True,model error,model says yes,11758645
+lora,deaths,deaths,True,False,False,label noise,model says no,11758645
+lora,component:STRUCTURE,components,False,False,True,model error,model says yes,11758832
+lora,component:UNKNOWN OR OTHER,components,True,False,False,label noise,model says no,11758832
+lora,component:ENGINE,components,True,False,False,label noise,model says no,11759787
+lora,component:ELECTRICAL SYSTEM,components,True,False,False,label noise,model says no,11760647
+lora,component:ELECTRICAL SYSTEM,components,False,True,True,label noise,model says yes,11761027
+lora,component:ENGINE,components,True,False,False,label noise,model says no,11761027
+lora,component:UNKNOWN OR OTHER,components,False,False,True,model error,model says yes,11761061
+lora,component:BACK OVER PREVENTION,components,True,False,False,label noise,model says no,11761157
+lora,component:FORWARD COLLISION AVOIDANCE,components,False,False,True,model error,model says yes,11761157
+lora,component:LANE DEPARTURE,components,False,False,True,model error,model says yes,11761157
+lora,component:SERVICE BRAKES,components,False,False,True,model error,model says yes,11761157
+lora,component:STEERING,components,True,False,False,label noise,model says no,11761157
+lora,component:UNKNOWN OR OTHER,components,True,False,False,label noise,model says no,11761157
+lora,component:FORWARD COLLISION AVOIDANCE,components,False,False,True,model error,model says yes,11761596
+lora,component:LANE DEPARTURE,components,True,True,False,model error,model says no,11761596
+lora,component:STRUCTURE,components,False,True,True,label noise,model says yes,11761796
+lora,component:UNKNOWN OR OTHER,components,True,False,False,label noise,model says no,11761796
+lora,component:ELECTRICAL SYSTEM,components,False,False,True,model error,model says yes,11762711
+lora,component:STEERING,components,False,False,True,model error,model says yes,11762711
+lora,component:UNKNOWN OR OTHER,components,True,False,False,label noise,model says no,11762711
+lora,component:VEHICLE SPEED CONTROL,components,True,False,False,label noise,model says no,11763340
+lora,injured,injured,True,True,False,model error,model says no,11764091
+lora,component:ENGINE,components,False,False,True,model error,model says yes,11765065
+lora,component:STRUCTURE,components,False,False,True,model error,model says yes,11765065
+lora,component:ELECTRICAL SYSTEM,components,True,False,False,label noise,model says no,11765184
+lora,component:FUEL/PROPULSION SYSTEM,components,True,False,False,label noise,model says no,11765184
+lora,component:VEHICLE SPEED CONTROL,components,False,False,True,model error,model says yes,11765184
+lora,injured,injured,True,True,False,model error,model says no,11765184
+lora,component:ELECTRICAL SYSTEM,components,True,False,False,label noise,model says no,11765301
+lora,component:ENGINE,components,False,True,True,label noise,model says yes,11765301
+lora,component:FUEL/PROPULSION SYSTEM,components,False,True,True,label noise,model says yes,11765301
+lora,component:VEHICLE SPEED CONTROL,components,True,False,False,label noise,model says no,11765301
+lora,component:ENGINE,components,True,False,False,label noise,model says no,11765955
+lora,component:POWER TRAIN,components,False,True,True,label noise,model says yes,11765955
+lora,component:FUEL/PROPULSION SYSTEM,components,True,False,False,label noise,model says no,11766819
+lora,component:LANE DEPARTURE,components,False,True,True,label noise,model says yes,11766819
+lora,component:ENGINE,components,False,False,True,model error,model says yes,11767563
+lora,component:VEHICLE SPEED CONTROL,components,True,True,False,model error,model says no,11767563
+lora,injured,injured,True,False,False,label noise,model says no,11767563

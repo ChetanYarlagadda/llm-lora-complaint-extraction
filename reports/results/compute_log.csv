@@ -1,0 +1,13 @@
+stage,device,seconds_this_run,cached,seconds_when_computed,note
+data,cpu,3.51,False,3.51,parse NHTSA file / load cached splits
+keyword,cpu,0.1,False,0.1,
+tfidf,cpu,0.0,True,4.21,
+tfidf_full,cpu,0.0,True,44.23,
+distilbert,gpu,0.0,True,50.37,
+qwen05_zs,gpu,0.0,True,17.59,
+lora training,gpu,0.0,True,115.74,"1,500 examples, 340,644 tokens, 116 s in the training loop"
+lora_free,gpu,0.0,True,21.86,
+lora,gpu,0.0,True,22.97,
+qwen3_zs,gpu,0.0,True,113.23,0 new Ollama calls
+qwen3_fs,gpu,0.0,True,110.87,0 new Ollama calls
+llama32_fs,gpu,0.0,True,66.44,0 new Ollama calls

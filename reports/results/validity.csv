@@ -1,0 +1,11 @@
+system,display,valid,n
+keyword,Keyword rules,100,100
+tfidf,"TF-IDF + LR, 1.5k labels",100,100
+tfidf_full,"TF-IDF + LR, all 2025 labels",100,100
+distilbert,"DistilBERT, 1.5k labels",100,100
+qwen05_zs,"Qwen2.5-0.5B zero-shot, constrained",100,100
+llama32_fs,llama3.2:3b few-shot,100,100
+qwen3_zs,qwen3:4b zero-shot,100,100
+qwen3_fs,qwen3:4b few-shot,100,100
+lora_free,"Qwen2.5-0.5B + LoRA, free",100,100
+lora,"Qwen2.5-0.5B + LoRA, constrained",100,100

@@ -1,0 +1,290 @@
+{
+  "generated_utc": "2026-10-10T18:49:06+00:00",
+  "quick": false,
+  "data": {
+    "file": "COMPLAINTS_RECEIVED_2025-2026.zip",
+    "url": "https://static.nhtsa.gov/odi/ffdd/cmpl/COMPLAINTS_RECEIVED_2025-2026.zip",
+    "bytes": 41351222,
+    "sha256": "cb6215233506a11c0409defd5df33990e3b27ddc3ee4f3b52a8b65ad1f572ee1",
+    "inner_file": "COMPLAINTS_RECEIVED_2025-2026.txt",
+    "inner_timestamp": "2026-10-09 09:35",
+    "population": {
+      "complaints": 135048,
+      "received_from": "2025-01-01",
+      "received_to": "2026-10-07",
+      "crash": 0.036905396599727504,
+      "fire": 0.014076476512054972,
+      "injured_any": 0.023110301522421658,
+      "deaths_any": 0.0005331437711036076,
+      "components_per_complaint": 1.4425537586635864,
+      "narrative_chars_median": 553.0
+    }
+  },
+  "splits": {
+    "train": {
+      "n": 1500,
+      "strata": {
+        "random": 1040,
+        "crash": 150,
+        "injured": 150,
+        "fire": 125,
+        "deaths": 35
+      }
+    },
+    "val": {
+      "n": 400,
+      "strata": {
+        "random": 254,
+        "crash": 50,
+        "injured": 50,
+        "fire": 40,
+        "deaths": 6
+      }
+    },
+    "test": {
+      "n": 100,
+      "strata": {
+        "random": 50,
+        "injured": 15,
+        "crash": 15,
+        "fire": 12,
+        "deaths": 8
+      }
+    }
+  },
+  "sizes": {
+    "train": {
+      "quotas": {
+        "deaths": 35,
+        "fire": 125,
+        "injured": 150,
+        "crash": 150
+      },
+      "n_random": 1040,
+      "seed": 11
+    },
+    "val": {
+      "quotas": {
+        "deaths": 6,
+        "fire": 40,
+        "injured": 50,
+        "crash": 50
+      },
+      "n_random": 254,
+      "seed": 12
+    },
+    "test": {
+      "quotas": {
+        "deaths": 8,
+        "fire": 12,
+        "injured": 15,
+        "crash": 15
+      },
+      "n_random": 50,
+      "seed": 13
+    }
+  },
+  "systems": {
+    "keyword": "Keyword rules",
+    "tfidf": "TF-IDF + LR, 1.5k labels",
+    "tfidf_full": "TF-IDF + LR, all 2025 labels",
+    "distilbert": "DistilBERT, 1.5k labels",
+    "qwen05_zs": "Qwen2.5-0.5B zero-shot, constrained",
+    "llama32_fs": "llama3.2:3b few-shot",
+    "qwen3_zs": "qwen3:4b zero-shot",
+    "qwen3_fs": "qwen3:4b few-shot",
+    "lora_free": "Qwen2.5-0.5B + LoRA, free",
+    "lora": "Qwen2.5-0.5B + LoRA, constrained"
+  },
+  "info": {
+    "tfidf": {
+      "thresholds": [
+        0.6,
+        0.7,
+        0.35,
+        0.4,
+        0.4,
+        0.45,
+        0.25,
+        0.5,
+        0.2,
+        0.45,
+        0.4,
+        0.1,
+        0.4,
+        0.4,
+        0.35,
+        0.15,
+        0.4,
+        0.3,
+        0.15,
+        0.45,
+        0.45,
+        0.3,
+        0.5,
+        0.45
+      ],
+      "batch_seconds_per_item": 0.0001383680000435561,
+      "fit_seconds": 4.213432000004104
+    },
+    "tfidf_full": {
+      "thresholds": [
+        0.85,
+        0.7,
+        0.55,
+        0.75,
+        0.75,
+        0.85,
+        0.5,
+        0.5,
+        0.25,
+        0.55,
+        0.45,
+        0.55,
+        0.6,
+        0.4,
+        0.65,
+        0.5,
+        0.7,
+        0.6,
+        0.8,
+        0.4,
+        0.4,
+        0.5,
+        0.5,
+        0.15
+      ],
+      "batch_seconds_per_item": 0.00017447699996409939,
+      "fit_seconds": 44.2280877000012,
+      "train_n": 72235
+    },
+    "distilbert": {
+      "thresholds": [
+        0.35,
+        0.25,
+        0.25,
+        0.3,
+        0.25,
+        0.3,
+        0.05,
+        0.5,
+        0.1,
+        0.45,
+        0.1,
+        0.05,
+        0.45,
+        0.2,
+        0.1,
+        0.05,
+        0.1,
+        0.05,
+        0.05,
+        0.2,
+        0.4,
+        0.35,
+        0.3,
+        0.05
+      ],
+      "cache": "436ba2f886a8"
+    },
+    "constraint_qwen05_zs": {
+      "steps": 4372,
+      "interventions": 204
+    },
+    "lora": {
+      "cache": "e5091c0db7e3",
+      "train_seconds": 115.74320090000401,
+      "tokens": 340644,
+      "trainable_params": 8798208,
+      "examples": 1500,
+      "settings": {
+        "model_id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "r": 16,
+        "alpha": 32,
+        "dropout": 0.05,
+        "target_modules": [
+          "q_proj",
+          "k_proj",
+          "v_proj",
+          "o_proj",
+          "gate_proj",
+          "up_proj",
+          "down_proj"
+        ],
+        "lr": 0.0002,
+        "epochs": 1,
+        "batch_size": 8,
+        "max_length": 768,
+        "warmup_frac": 0.05,
+        "weight_decay": 0.0,
+        "seed": 0,
+        "max_steps": null
+      }
+    },
+    "constraint_lora": {
+      "steps": 3849,
+      "interventions": 0
+    },
+    "ollama": {
+      "qwen3_zs": {
+        "model": "qwen3:4b",
+        "new_calls": 0,
+        "cached_calls": 101,
+        "new_model_seconds": 0.0,
+        "prompt_tokens_median": 744.5,
+        "output_tokens_median": 47.5
+      },
+      "qwen3_fs": {
+        "model": "qwen3:4b",
+        "new_calls": 0,
+        "cached_calls": 101,
+        "new_model_seconds": 0.0,
+        "prompt_tokens_median": 1231.5,
+        "output_tokens_median": 52.0
+      },
+      "llama32_fs": {
+        "model": "llama3.2:3b",
+        "new_calls": 0,
+        "cached_calls": 101,
+        "new_model_seconds": 0.0,
+        "prompt_tokens_median": 1231.0,
+        "output_tokens_median": 36.0
+      },
+      "all_runs_model_seconds": {
+        "qwen3:4b": [
+          207,
+          236.42702149991237
+        ],
+        "llama3.2:3b": [
+          107,
+          74.51462169997103
+        ]
+      },
+      "few_shot_ids": [
+        11706295,
+        11698988,
+        11706665,
+        11655321
+      ]
+    }
+  },
+  "compute": {
+    "this_run_gpu_seconds": 0.0,
+    "this_run_cpu_seconds": 3.61,
+    "cold_run_gpu_seconds": 519.0699999999999,
+    "cold_run_cpu_seconds": 52.05,
+    "wall_seconds": 4.927379499989911
+  },
+  "env": {
+    "python": "3.12.10",
+    "torch": "2.11.0+cu128",
+    "cuda_device": "NVIDIA GeForce RTX 4050 Laptop GPU",
+    "transformers": "5.19.0",
+    "peft": "0.21.2",
+    "scikit-learn": "1.9.1",
+    "pandas": "2.3.3",
+    "numpy": "2.5.3",
+    "pydantic": "2.14.0",
+    "regex": "2026.9.29"
+  }
+}

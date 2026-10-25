@@ -1,0 +1,123 @@
+odino,decision,field,nhtsa,reference,systems_with_reference,n_systems,lora_with_reference,systems_siding_with_reference,reference_uncertain,reference_note
+11728650,component:FORWARD COLLISION AVOIDANCE,components,False,True,3,9,True,llama32_fs;qwen3_fs;lora,components,aftermarket driver-assist device did not brake; 2 injured and 2 rear occupants died
+11731981,component:STRUCTURE,components,True,False,6,9,False,keyword;tfidf;tfidf_full;qwen05_zs;llama32_fs;qwen3_zs,injured,sunroof glass exploded while driving; glass in eyes but no injury stated
+11731981,component:VISIBILITY,components,False,True,5,9,False,keyword;tfidf;distilbert;qwen3_zs;qwen3_fs,injured,sunroof glass exploded while driving; glass in eyes but no injury stated
+11733079,component:STEERING,components,False,True,5,9,True,keyword;tfidf;tfidf_full;qwen3_fs;lora,,electrical fault locked the steering; hit a parked car; wife injured
+11733079,deaths,deaths,True,False,8,9,True,keyword;tfidf;tfidf_full;qwen05_zs;llama32_fs;qwen3_zs;qwen3_fs;lora,,electrical fault locked the steering; hit a parked car; wife injured
+11733326,component:VISIBILITY,components,False,True,1,9,False,keyword,components,blower motor (HVAC) wiring faulty after recall repair
+11733742,crash,crash,True,False,4,9,True,keyword;distilbert;qwen3_zs;lora,crash,brakes failed completely; outcome not stated
+11733742,injured,injured,True,False,8,9,True,keyword;tfidf;tfidf_full;distilbert;qwen05_zs;qwen3_zs;qwen3_fs;lora,crash,brakes failed completely; outcome not stated
+11734004,component:ENGINE,components,True,False,8,9,True,keyword;tfidf;tfidf_full;distilbert;llama32_fs;qwen3_zs;qwen3_fs;lora,,sudden acceleration in a parking lot; hit a railing
+11734004,component:FUEL/PROPULSION SYSTEM,components,True,False,8,9,True,keyword;tfidf;tfidf_full;distilbert;llama32_fs;qwen3_zs;qwen3_fs;lora,,sudden acceleration in a parking lot; hit a railing
+11734722,component:SERVICE BRAKES,components,True,False,6,9,True,tfidf;tfidf_full;distilbert;qwen05_zs;llama32_fs;lora,components,axle / differential; long history of other faults mentioned
+11734722,component:SUSPENSION,components,True,False,8,9,True,keyword;tfidf;tfidf_full;distilbert;qwen05_zs;llama32_fs;qwen3_fs;lora,components,axle / differential; long history of other faults mentioned
+11734923,component:ENGINE,components,True,False,5,9,False,keyword;tfidf_full;llama32_fs;qwen3_zs;qwen3_fs,components,car caught fire while driving; no brakes
+11734923,component:UNKNOWN OR OTHER,components,False,True,6,9,False,keyword;tfidf;distilbert;llama32_fs;qwen3_zs;qwen3_fs,components,car caught fire while driving; no brakes
+11735479,component:ELECTRICAL SYSTEM,components,False,True,7,9,True,keyword;tfidf;tfidf_full;llama32_fs;qwen3_zs;qwen3_fs;lora,,infotainment display failure disables the rear camera
+11735479,component:LANE DEPARTURE,components,True,False,9,9,True,keyword;tfidf;tfidf_full;distilbert;qwen05_zs;llama32_fs;qwen3_zs;qwen3_fs;lora,,infotainment display failure disables the rear camera
+11735954,injured,injured,True,False,4,9,False,keyword;llama32_fs;qwen3_zs;qwen3_fs,,rear-ended another vehicle; airbags did not deploy
+11736819,component:FUEL/PROPULSION SYSTEM,components,True,False,8,9,True,tfidf;tfidf_full;distilbert;qwen05_zs;llama32_fs;qwen3_zs;qwen3_fs;lora,,engine wiring harness shorted with localized flames
+11737084,component:UNKNOWN OR OTHER,components,True,False,5,9,False,keyword;tfidf;qwen05_zs;llama32_fs;qwen3_zs,,dashboard fire from the radio area while parked
+11737493,component:FUEL/PROPULSION SYSTEM,components,False,True,5,9,False,keyword;tfidf_full;llama32_fs;qwen3_zs;qwen3_fs,,hybrid battery and hybrid system faults
+11737493,component:SERVICE BRAKES,components,True,False,9,9,True,keyword;tfidf;tfidf_full;distilbert;qwen05_zs;llama32_fs;qwen3_zs;qwen3_fs;lora,,hybrid battery and hybrid system faults
+11737530,component:SERVICE BRAKES,components,True,False,9,9,True,keyword;tfidf;tfidf_full;distilbert;qwen05_zs;llama32_fs;qwen3_zs;qwen3_fs;lora,,motorcycle crash; rider died; cause not determined
+11737530,component:UNKNOWN OR OTHER,components,False,True,5,9,False,keyword;tfidf;tfidf_full;llama32_fs;qwen3_fs,,motorcycle crash; rider died; cause not determined
+11737530,injured,injured,True,False,4,9,True,keyword;qwen3_zs;qwen3_fs;lora,,motorcycle crash; rider died; cause not determined
+11737810,component:ELECTRICAL SYSTEM,components,True,False,9,9,True,keyword;tfidf;tfidf_full;distilbert;qwen05_zs;llama32_fs;qwen3_zs;qwen3_fs;lora,components,brakes locked at highway speed with nothing around
+11737810,injured,injured,True,False,9,9,True,keyword;tfidf;tfidf_full;distilbert;qwen05_zs;llama32_fs;qwen3_zs;qwen3_fs;lora,components,brakes locked at highway speed with nothing around
+11737888,component:FUEL/PROPULSION SYSTEM,components,True,False,4,9,True,keyword;tfidf;distilbert;lora,components,engine caught fire after refuelling
+11738920,component:ENGINE,components,True,False,9,9,True,keyword;tfidf;tfidf_full;distilbert;qwen05_zs;llama32_fs;qwen3_zs;qwen3_fs;lora,components,unintended acceleration into a fence; both passengers injured and driver scratched
+11738920,component:FORWARD COLLISION AVOIDANCE,components,False,True,3,9,True,tfidf;distilbert;lora,components,unintended acceleration into a fence; both passengers injured and driver scratched
+11739611,component:AIR BAGS,components,False,True,3,9,False,keyword;tfidf;distilbert,,sudden acceleration into a school gate; airbag emblem injured the driver
+11739611,component:POWER TRAIN,components,True,False,8,9,True,tfidf;tfidf_full;distilbert;qwen05_zs;llama32_fs;qwen3_zs;qwen3_fs;lora,,sudden acceleration into a school gate; airbag emblem injured the driver
+11739724,component:SERVICE BRAKES,components,True,False,4,9,False,qwen05_zs;llama32_fs;qwen3_zs;qwen3_fs,injured,false automatic emergency braking caused back pain
+11739960,component:VEHICLE SPEED CONTROL,components,True,False,5,9,True,keyword;tfidf;tfidf_full;qwen05_zs;lora,components,slow acceleration then brake failure; crash; sternal contusion
+11739960,injured,injured,False,True,6,9,True,distilbert;qwen05_zs;llama32_fs;qwen3_zs;qwen3_fs;lora,components,slow acceleration then brake failure; crash; sternal contusion
+11740444,component:FORWARD COLLISION AVOIDANCE,components,True,False,7,9,True,keyword;distilbert;qwen05_zs;llama32_fs;qwen3_zs;qwen3_fs;lora,,severe front collision; no airbag deployed
+11740444,component:STRUCTURE,components,True,False,7,9,True,tfidf;tfidf_full;distilbert;qwen05_zs;llama32_fs;qwen3_zs;lora,,severe front collision; no airbag deployed
+11741522,component:UNKNOWN OR OTHER,components,True,False,9,9,True,keyword;tfidf;tfidf_full;distilbert;qwen05_zs;llama32_fs;qwen3_zs;qwen3_fs;lora,crash,subframe rusted through; mentions having hit another car
+11742245,component:ELECTRICAL SYSTEM,components,True,False,4,9,False,tfidf_full;qwen05_zs;qwen3_zs;qwen3_fs,,parked car rolled away (park / electronic parking brake); hit a pole
+11742388,component:ENGINE,components,True,False,4,9,False,keyword;llama32_fs;qwen3_zs;qwen3_fs,components,fuel odor then engine-bay fire
+11742802,crash,crash,True,False,7,9,True,keyword;tfidf;tfidf_full;llama32_fs;qwen3_zs;qwen3_fs;lora,,waiting for a recall airbag part
+11743489,component:BACK OVER PREVENTION,components,True,False,8,9,True,keyword;tfidf;tfidf_full;distilbert;llama32_fs;qwen3_zs;qwen3_fs;lora,,sudden acceleration onto a parked car
+11743489,component:FUEL/PROPULSION SYSTEM,components,True,False,8,9,True,keyword;tfidf;tfidf_full;distilbert;llama32_fs;qwen3_zs;qwen3_fs;lora,,sudden acceleration onto a parked car
+11743489,component:SERVICE BRAKES,components,True,False,9,9,True,keyword;tfidf;tfidf_full;distilbert;qwen05_zs;llama32_fs;qwen3_zs;qwen3_fs;lora,,sudden acceleration onto a parked car
+11743489,component:VEHICLE SPEED CONTROL,components,False,True,8,9,True,keyword;tfidf;tfidf_full;distilbert;llama32_fs;qwen3_zs;qwen3_fs;lora,,sudden acceleration onto a parked car
+11744116,component:LIGHTING,components,False,True,3,9,False,tfidf_full;qwen05_zs;llama32_fs,components,touch controls not illuminated at night
+11744116,component:UNKNOWN OR OTHER,components,True,False,6,9,False,keyword;tfidf;qwen05_zs;llama32_fs;qwen3_zs;qwen3_fs,components,touch controls not illuminated at night
+11744662,crash,crash,False,True,8,9,True,tfidf;tfidf_full;distilbert;qwen05_zs;llama32_fs;qwen3_zs;qwen3_fs;lora,,deer struck the car; airbag injured the passenger
+11744662,deaths,deaths,True,False,8,9,True,keyword;tfidf;tfidf_full;qwen05_zs;llama32_fs;qwen3_zs;qwen3_fs;lora,,deer struck the car; airbag injured the passenger
+11745341,component:ENGINE,components,True,False,7,9,True,keyword;tfidf;tfidf_full;distilbert;llama32_fs;qwen3_zs;lora,components,car did not accelerate; hit in an intersection; injuries
+11745341,component:FUEL/PROPULSION SYSTEM,components,True,False,8,9,True,keyword;tfidf;tfidf_full;distilbert;llama32_fs;qwen3_zs;qwen3_fs;lora,components,car did not accelerate; hit in an intersection; injuries
+11745341,component:POWER TRAIN,components,False,True,0,9,False,,components,car did not accelerate; hit in an intersection; injuries
+11745882,component:ELECTRICAL SYSTEM,components,True,False,6,9,True,keyword;qwen05_zs;llama32_fs;qwen3_zs;qwen3_fs;lora,,blind spot sensors unavailable
+11745882,component:UNKNOWN OR OTHER,components,True,False,7,9,True,keyword;tfidf_full;qwen05_zs;llama32_fs;qwen3_zs;qwen3_fs;lora,,blind spot sensors unavailable
+11746093,component:UNKNOWN OR OTHER,components,True,False,6,9,True,keyword;qwen05_zs;llama32_fs;qwen3_zs;qwen3_fs;lora,,recalled trim piece came off while driving
+11746535,component:ENGINE,components,False,True,3,9,False,keyword;qwen05_zs;qwen3_zs,components,stall from ignition coil failure
+11746992,component:SERVICE BRAKES,components,True,False,5,9,False,keyword;tfidf;distilbert;qwen05_zs;llama32_fs,,automatic braking; rear-ended by a truck; injuries
+11748070,component:AIR BAGS,components,True,False,9,9,True,keyword;tfidf;tfidf_full;distilbert;qwen05_zs;llama32_fs;qwen3_zs;qwen3_fs;lora,components,fire from the transmission area while towing
+11748070,component:ELECTRICAL SYSTEM,components,True,False,5,9,False,keyword;qwen05_zs;llama32_fs;qwen3_zs;qwen3_fs,components,fire from the transmission area while towing
+11748603,component:SERVICE BRAKES,components,True,False,9,9,True,keyword;tfidf;tfidf_full;distilbert;qwen05_zs;llama32_fs;qwen3_zs;qwen3_fs;lora,,no description (refers to a previous report)
+11748603,component:UNKNOWN OR OTHER,components,False,True,8,9,True,keyword;tfidf;tfidf_full;distilbert;llama32_fs;qwen3_zs;qwen3_fs;lora,,no description (refers to a previous report)
+11748603,crash,crash,True,False,7,9,True,keyword;tfidf;distilbert;llama32_fs;qwen3_zs;qwen3_fs;lora,,no description (refers to a previous report)
+11748978,component:ELECTRICAL SYSTEM,components,True,False,7,9,True,keyword;distilbert;qwen05_zs;llama32_fs;qwen3_zs;qwen3_fs;lora,,door lock and liftgate faults; rear seat belt stuck
+11748978,component:LATCHES/LOCKS/LINKAGES,components,False,True,4,9,False,keyword;llama32_fs;qwen3_zs;qwen3_fs,,door lock and liftgate faults; rear seat belt stuck
+11749002,component:LATCHES/LOCKS/LINKAGES,components,False,True,6,9,False,keyword;tfidf_full;qwen05_zs;llama32_fs;qwen3_zs;qwen3_fs,,rear door electric latch failed
+11749002,component:UNKNOWN OR OTHER,components,True,False,7,9,True,keyword;tfidf;qwen05_zs;llama32_fs;qwen3_zs;qwen3_fs;lora,,rear door electric latch failed
+11749003,injured,injured,True,False,5,9,True,tfidf;tfidf_full;distilbert;qwen3_zs;lora,,erratic transmission shifting while towing; dog thrown but unhurt
+11749271,component:ELECTRICAL SYSTEM,components,True,False,8,9,True,keyword;tfidf;tfidf_full;distilbert;qwen05_zs;qwen3_zs;qwen3_fs;lora,,overheating; cylinder head
+11749271,component:FUEL/PROPULSION SYSTEM,components,True,False,7,9,False,keyword;tfidf;tfidf_full;distilbert;qwen05_zs;llama32_fs;qwen3_zs,,overheating; cylinder head
+11749658,component:ENGINE,components,False,True,5,9,True,keyword;qwen05_zs;qwen3_zs;qwen3_fs;lora,components,warning lights; low oil; pulls to the right
+11749658,component:FORWARD COLLISION AVOIDANCE,components,True,False,9,9,True,keyword;tfidf;tfidf_full;distilbert;qwen05_zs;llama32_fs;qwen3_zs;qwen3_fs;lora,components,warning lights; low oil; pulls to the right
+11749658,component:SERVICE BRAKES,components,True,False,9,9,True,keyword;tfidf;tfidf_full;distilbert;qwen05_zs;llama32_fs;qwen3_zs;qwen3_fs;lora,components,warning lights; low oil; pulls to the right
+11749658,component:STEERING,components,False,True,0,9,False,,components,warning lights; low oil; pulls to the right
+11749658,component:SUSPENSION,components,True,False,8,9,True,keyword;tfidf;tfidf_full;qwen05_zs;llama32_fs;qwen3_zs;qwen3_fs;lora,components,warning lights; low oil; pulls to the right
+11750627,component:SEAT BELTS,components,True,False,9,9,True,keyword;tfidf;tfidf_full;distilbert;qwen05_zs;llama32_fs;qwen3_zs;qwen3_fs;lora,,emergency lane keeping steered into the oncoming lane; head-on crash killed 2
+11750722,component:ENGINE,components,True,False,8,9,True,keyword;tfidf;tfidf_full;distilbert;llama32_fs;qwen3_zs;qwen3_fs;lora,,accelerates on its own; steering wanders
+11750722,component:VEHICLE SPEED CONTROL,components,False,True,5,9,True,keyword;llama32_fs;qwen3_zs;qwen3_fs;lora,,accelerates on its own; steering wanders
+11750722,component:UNKNOWN OR OTHER,components,True,False,7,9,True,keyword;distilbert;qwen05_zs;llama32_fs;qwen3_zs;qwen3_fs;lora,,accelerates on its own; steering wanders
+11753127,injured,injured,True,False,4,9,True,keyword;qwen3_zs;qwen3_fs;lora,,front collision; airbags did not deploy
+11753134,component:STEERING,components,False,True,5,9,False,keyword;tfidf;tfidf_full;distilbert;llama32_fs,components,steering wheel shakes; structure recall
+11753707,component:ENGINE,components,True,False,8,9,True,keyword;tfidf;tfidf_full;distilbert;llama32_fs;qwen3_zs;qwen3_fs;lora,fire,smoke (no flames stated); ABS-module recall
+11754969,component:FORWARD COLLISION AVOIDANCE,components,False,True,0,9,False,,components,brakes activated on their own
+11755594,fire,fire,True,False,9,9,True,keyword;tfidf;tfidf_full;distilbert;qwen05_zs;llama32_fs;qwen3_zs;qwen3_fs;lora,,engine seized with smoke
+11758489,component:ELECTRICAL SYSTEM,components,False,True,2,9,False,qwen3_zs;qwen3_fs,components,remote summon feature steered into a parked SUV
+11758489,component:UNKNOWN OR OTHER,components,True,False,3,9,True,qwen05_zs;qwen3_zs;lora,components,remote summon feature steered into a parked SUV
+11758645,component:SERVICE BRAKES,components,True,False,4,9,False,qwen05_zs;llama32_fs;qwen3_zs;qwen3_fs,deaths,motorcycle crashed into a house; rider's outcome not stated
+11758645,component:UNKNOWN OR OTHER,components,False,True,3,9,False,llama32_fs;qwen3_zs;qwen3_fs,deaths,motorcycle crashed into a house; rider's outcome not stated
+11758645,deaths,deaths,True,False,8,9,True,keyword;tfidf;tfidf_full;qwen05_zs;llama32_fs;qwen3_zs;qwen3_fs;lora,deaths,motorcycle crashed into a house; rider's outcome not stated
+11758832,component:VISIBILITY,components,False,True,6,9,False,keyword;tfidf;distilbert;llama32_fs;qwen3_zs;qwen3_fs,,sunroof wind deflector broke; sunroof stuck open
+11758832,component:UNKNOWN OR OTHER,components,True,False,6,9,True,keyword;qwen05_zs;llama32_fs;qwen3_zs;qwen3_fs;lora,,sunroof wind deflector broke; sunroof stuck open
+11759722,component:SUSPENSION,components,False,True,3,9,False,tfidf;tfidf_full;qwen3_fs,,front-end wobble at speed
+11759787,component:ENGINE,components,True,False,8,9,True,keyword;tfidf;tfidf_full;distilbert;llama32_fs;qwen3_zs;qwen3_fs;lora,,stall and warning lights; steering failed; hit another car
+11760647,component:ELECTRICAL SYSTEM,components,True,False,9,9,True,keyword;tfidf;tfidf_full;distilbert;qwen05_zs;llama32_fs;qwen3_zs;qwen3_fs;lora,,steering wheel sticks
+11761027,component:ELECTRICAL SYSTEM,components,False,True,7,9,True,keyword;tfidf;tfidf_full;distilbert;qwen3_zs;qwen3_fs;lora,components,EV fire while charging
+11761027,component:ENGINE,components,True,False,9,9,True,keyword;tfidf;tfidf_full;distilbert;qwen05_zs;llama32_fs;qwen3_zs;qwen3_fs;lora,components,EV fire while charging
+11761027,component:FUEL/PROPULSION SYSTEM,components,False,True,5,9,False,keyword;qwen05_zs;llama32_fs;qwen3_zs;qwen3_fs,components,EV fire while charging
+11761061,component:BACK OVER PREVENTION,components,False,True,7,9,False,keyword;tfidf;distilbert;qwen05_zs;llama32_fs;qwen3_zs;qwen3_fs,,rear camera blue screen
+11761061,component:ELECTRICAL SYSTEM,components,True,False,7,9,False,keyword;tfidf;distilbert;qwen05_zs;llama32_fs;qwen3_zs;qwen3_fs,,rear camera blue screen
+11761157,component:BACK OVER PREVENTION,components,True,False,7,9,True,keyword;tfidf;distilbert;llama32_fs;qwen3_zs;qwen3_fs;lora,components,driver-assist reversing hit a pillar
+11761157,component:ELECTRICAL SYSTEM,components,False,True,1,9,False,keyword,components,driver-assist reversing hit a pillar
+11761157,component:STEERING,components,True,False,8,9,True,keyword;tfidf;tfidf_full;distilbert;qwen05_zs;qwen3_zs;qwen3_fs;lora,components,driver-assist reversing hit a pillar
+11761157,component:UNKNOWN OR OTHER,components,True,False,7,9,True,keyword;tfidf;distilbert;qwen05_zs;llama32_fs;qwen3_fs;lora,components,driver-assist reversing hit a pillar
+11761796,component:STRUCTURE,components,False,True,8,9,True,keyword;tfidf;tfidf_full;distilbert;llama32_fs;qwen3_zs;qwen3_fs;lora,,roof rust
+11761796,component:UNKNOWN OR OTHER,components,True,False,6,9,True,keyword;qwen05_zs;llama32_fs;qwen3_zs;qwen3_fs;lora,,roof rust
+11762711,component:UNKNOWN OR OTHER,components,True,False,9,9,True,keyword;tfidf;tfidf_full;distilbert;qwen05_zs;llama32_fs;qwen3_zs;qwen3_fs;lora,components,water pump seized; belt failure; lost charging and power steering
+11763340,component:VEHICLE SPEED CONTROL,components,True,False,4,9,True,qwen05_zs;llama32_fs;qwen3_fs;lora,components,ABS light; braking and lurching; spun into the median; chest bruising
+11763361,component:FUEL/PROPULSION SYSTEM,components,True,False,5,9,False,keyword;tfidf;distilbert;qwen05_zs;qwen3_zs,,rough idle and stalling
+11765184,component:ELECTRICAL SYSTEM,components,True,False,8,9,True,keyword;tfidf;tfidf_full;qwen05_zs;llama32_fs;qwen3_zs;qwen3_fs;lora,injured,loss of speed on the interstate; engine failure lights; jolting caused pain
+11765184,component:FUEL/PROPULSION SYSTEM,components,True,False,9,9,True,keyword;tfidf;tfidf_full;distilbert;qwen05_zs;llama32_fs;qwen3_zs;qwen3_fs;lora,injured,loss of speed on the interstate; engine failure lights; jolting caused pain
+11765301,component:ELECTRICAL SYSTEM,components,True,False,8,9,True,keyword;tfidf_full;distilbert;qwen05_zs;llama32_fs;qwen3_zs;qwen3_fs;lora,components,reduced power after a hybrid recall
+11765301,component:ENGINE,components,False,True,8,9,True,keyword;tfidf;distilbert;qwen05_zs;llama32_fs;qwen3_zs;qwen3_fs;lora,components,reduced power after a hybrid recall
+11765301,component:FUEL/PROPULSION SYSTEM,components,False,True,2,9,True,qwen3_fs;lora,components,reduced power after a hybrid recall
+11765301,component:POWER TRAIN,components,True,False,7,9,False,keyword;tfidf;distilbert;qwen05_zs;llama32_fs;qwen3_zs;qwen3_fs,components,reduced power after a hybrid recall
+11765301,component:VEHICLE SPEED CONTROL,components,True,False,9,9,True,keyword;tfidf;tfidf_full;distilbert;qwen05_zs;llama32_fs;qwen3_zs;qwen3_fs;lora,components,reduced power after a hybrid recall
+11765955,component:ENGINE,components,True,False,7,9,True,keyword;tfidf;tfidf_full;distilbert;llama32_fs;qwen3_zs;lora,components,hesitation and jerking when accelerating
+11765955,component:POWER TRAIN,components,False,True,5,9,True,tfidf;tfidf_full;distilbert;llama32_fs;lora,components,hesitation and jerking when accelerating
+11766819,component:ELECTRICAL SYSTEM,components,False,True,1,9,False,keyword,components,driver-assist steered into a barrier
+11766819,component:FORWARD COLLISION AVOIDANCE,components,True,False,4,9,False,keyword;distilbert;qwen05_zs;qwen3_zs,components,driver-assist steered into a barrier
+11766819,component:FUEL/PROPULSION SYSTEM,components,True,False,7,9,True,keyword;tfidf;tfidf_full;distilbert;qwen05_zs;llama32_fs;lora,components,driver-assist steered into a barrier
+11766819,component:LANE DEPARTURE,components,False,True,5,9,True,tfidf;tfidf_full;qwen3_zs;qwen3_fs;lora,components,driver-assist steered into a barrier
+11766819,component:STEERING,components,True,False,6,9,False,tfidf;distilbert;qwen05_zs;llama32_fs;qwen3_zs;qwen3_fs,components,driver-assist steered into a barrier
+11767563,component:ELECTRICAL SYSTEM,components,True,False,8,9,False,keyword;tfidf;tfidf_full;distilbert;qwen05_zs;llama32_fs;qwen3_zs;qwen3_fs,components,double fatal crash; acceleration despite braking
+11767563,injured,injured,True,False,8,9,True,keyword;tfidf;tfidf_full;distilbert;llama32_fs;qwen3_zs;qwen3_fs;lora,components,double fatal crash; acceleration despite braking

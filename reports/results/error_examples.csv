@@ -1,0 +1,167 @@
+system,decision,field,nhtsa,reference,model,kind,direction,odino,systems_disagreeing_with_nhtsa,n_systems,reference_uncertain,reference_note
+lora,component:FORWARD COLLISION AVOIDANCE,components,False,True,True,label noise,model says yes,11728650,3,9,components,aftermarket driver-assist device did not brake; 2 injured and 2 rear occupants died
+lora,component:STEERING,components,False,True,True,label noise,model says yes,11733079,5,9,,electrical fault locked the steering; hit a parked car; wife injured
+lora,component:ENGINE,components,True,False,False,label noise,model says no,11734004,8,9,,sudden acceleration in a parking lot; hit a railing
+lora,component:FUEL/PROPULSION SYSTEM,components,True,False,False,label noise,model says no,11734004,8,9,,sudden acceleration in a parking lot; hit a railing
+lora,component:SERVICE BRAKES,components,True,False,False,label noise,model says no,11734722,6,9,components,axle / differential; long history of other faults mentioned
+lora,component:SUSPENSION,components,True,False,False,label noise,model says no,11734722,8,9,components,axle / differential; long history of other faults mentioned
+lora,component:ELECTRICAL SYSTEM,components,False,True,True,label noise,model says yes,11735479,7,9,,infotainment display failure disables the rear camera
+lora,component:LANE DEPARTURE,components,True,False,False,label noise,model says no,11735479,9,9,,infotainment display failure disables the rear camera
+lora,component:FUEL/PROPULSION SYSTEM,components,True,False,False,label noise,model says no,11736819,8,9,,engine wiring harness shorted with localized flames
+lora,component:SERVICE BRAKES,components,True,False,False,label noise,model says no,11737493,9,9,,hybrid battery and hybrid system faults
+lora,component:SERVICE BRAKES,components,True,False,False,label noise,model says no,11737530,9,9,,motorcycle crash; rider died; cause not determined
+lora,component:ELECTRICAL SYSTEM,components,True,False,False,label noise,model says no,11737810,9,9,components,brakes locked at highway speed with nothing around
+lora,component:FUEL/PROPULSION SYSTEM,components,True,False,False,label noise,model says no,11737888,4,9,components,engine caught fire after refuelling
+lora,component:ENGINE,components,True,False,False,label noise,model says no,11738920,9,9,components,unintended acceleration into a fence; both passengers injured and driver scratched
+lora,component:FORWARD COLLISION AVOIDANCE,components,False,True,True,label noise,model says yes,11738920,3,9,components,unintended acceleration into a fence; both passengers injured and driver scratched
+lora,component:POWER TRAIN,components,True,False,False,label noise,model says no,11739611,8,9,,sudden acceleration into a school gate; airbag emblem injured the driver
+lora,component:VEHICLE SPEED CONTROL,components,True,False,False,label noise,model says no,11739960,5,9,components,slow acceleration then brake failure; crash; sternal contusion
+lora,component:FORWARD COLLISION AVOIDANCE,components,True,False,False,label noise,model says no,11740444,7,9,,severe front collision; no airbag deployed
+lora,component:STRUCTURE,components,True,False,False,label noise,model says no,11740444,7,9,,severe front collision; no airbag deployed
+lora,component:UNKNOWN OR OTHER,components,True,False,False,label noise,model says no,11741522,9,9,crash,subframe rusted through; mentions having hit another car
+lora,component:BACK OVER PREVENTION,components,True,False,False,label noise,model says no,11743489,8,9,,sudden acceleration onto a parked car
+lora,component:FUEL/PROPULSION SYSTEM,components,True,False,False,label noise,model says no,11743489,8,9,,sudden acceleration onto a parked car
+lora,component:SERVICE BRAKES,components,True,False,False,label noise,model says no,11743489,9,9,,sudden acceleration onto a parked car
+lora,component:VEHICLE SPEED CONTROL,components,False,True,True,label noise,model says yes,11743489,8,9,,sudden acceleration onto a parked car
+lora,component:ENGINE,components,True,False,False,label noise,model says no,11745341,7,9,components,car did not accelerate; hit in an intersection; injuries
+lora,component:FUEL/PROPULSION SYSTEM,components,True,False,False,label noise,model says no,11745341,8,9,components,car did not accelerate; hit in an intersection; injuries
+lora,component:ELECTRICAL SYSTEM,components,True,False,False,label noise,model says no,11745882,6,9,,blind spot sensors unavailable
+lora,component:UNKNOWN OR OTHER,components,True,False,False,label noise,model says no,11745882,7,9,,blind spot sensors unavailable
+lora,component:UNKNOWN OR OTHER,components,True,False,False,label noise,model says no,11746093,6,9,,recalled trim piece came off while driving
+lora,component:AIR BAGS,components,True,False,False,label noise,model says no,11748070,9,9,components,fire from the transmission area while towing
+lora,component:SERVICE BRAKES,components,True,False,False,label noise,model says no,11748603,9,9,,no description (refers to a previous report)
+lora,component:UNKNOWN OR OTHER,components,False,True,True,label noise,model says yes,11748603,8,9,,no description (refers to a previous report)
+lora,component:ELECTRICAL SYSTEM,components,True,False,False,label noise,model says no,11748978,7,9,,door lock and liftgate faults; rear seat belt stuck
+lora,component:UNKNOWN OR OTHER,components,True,False,False,label noise,model says no,11749002,7,9,,rear door electric latch failed
+lora,component:ELECTRICAL SYSTEM,components,True,False,False,label noise,model says no,11749271,8,9,,overheating; cylinder head
+lora,component:ENGINE,components,False,True,True,label noise,model says yes,11749658,5,9,components,warning lights; low oil; pulls to the right
+lora,component:FORWARD COLLISION AVOIDANCE,components,True,False,False,label noise,model says no,11749658,9,9,components,warning lights; low oil; pulls to the right
+lora,component:SERVICE BRAKES,components,True,False,False,label noise,model says no,11749658,9,9,components,warning lights; low oil; pulls to the right
+lora,component:SUSPENSION,components,True,False,False,label noise,model says no,11749658,8,9,components,warning lights; low oil; pulls to the right
+lora,component:SEAT BELTS,components,True,False,False,label noise,model says no,11750627,9,9,,emergency lane keeping steered into the oncoming lane; head-on crash killed 2
+lora,component:ENGINE,components,True,False,False,label noise,model says no,11750722,8,9,,accelerates on its own; steering wanders
+lora,component:VEHICLE SPEED CONTROL,components,False,True,True,label noise,model says yes,11750722,5,9,,accelerates on its own; steering wanders
+lora,component:UNKNOWN OR OTHER,components,True,False,False,label noise,model says no,11750722,7,9,,accelerates on its own; steering wanders
+lora,component:ENGINE,components,True,False,False,label noise,model says no,11753707,8,9,fire,smoke (no flames stated); ABS-module recall
+lora,component:UNKNOWN OR OTHER,components,True,False,False,label noise,model says no,11758489,3,9,components,remote summon feature steered into a parked SUV
+lora,component:UNKNOWN OR OTHER,components,True,False,False,label noise,model says no,11758832,6,9,,sunroof wind deflector broke; sunroof stuck open
+lora,component:ENGINE,components,True,False,False,label noise,model says no,11759787,8,9,,stall and warning lights; steering failed; hit another car
+lora,component:ELECTRICAL SYSTEM,components,True,False,False,label noise,model says no,11760647,9,9,,steering wheel sticks
+lora,component:ELECTRICAL SYSTEM,components,False,True,True,label noise,model says yes,11761027,7,9,components,EV fire while charging
+lora,component:ENGINE,components,True,False,False,label noise,model says no,11761027,9,9,components,EV fire while charging
+lora,component:BACK OVER PREVENTION,components,True,False,False,label noise,model says no,11761157,7,9,components,driver-assist reversing hit a pillar
+lora,component:STEERING,components,True,False,False,label noise,model says no,11761157,8,9,components,driver-assist reversing hit a pillar
+lora,component:UNKNOWN OR OTHER,components,True,False,False,label noise,model says no,11761157,7,9,components,driver-assist reversing hit a pillar
+lora,component:STRUCTURE,components,False,True,True,label noise,model says yes,11761796,8,9,,roof rust
+lora,component:UNKNOWN OR OTHER,components,True,False,False,label noise,model says no,11761796,6,9,,roof rust
+lora,component:UNKNOWN OR OTHER,components,True,False,False,label noise,model says no,11762711,9,9,components,water pump seized; belt failure; lost charging and power steering
+lora,component:VEHICLE SPEED CONTROL,components,True,False,False,label noise,model says no,11763340,4,9,components,ABS light; braking and lurching; spun into the median; chest bruising
+lora,component:ELECTRICAL SYSTEM,components,True,False,False,label noise,model says no,11765184,8,9,injured,loss of speed on the interstate; engine failure lights; jolting caused pain
+lora,component:FUEL/PROPULSION SYSTEM,components,True,False,False,label noise,model says no,11765184,9,9,injured,loss of speed on the interstate; engine failure lights; jolting caused pain
+lora,component:ELECTRICAL SYSTEM,components,True,False,False,label noise,model says no,11765301,8,9,components,reduced power after a hybrid recall
+lora,component:ENGINE,components,False,True,True,label noise,model says yes,11765301,8,9,components,reduced power after a hybrid recall
+lora,component:FUEL/PROPULSION SYSTEM,components,False,True,True,label noise,model says yes,11765301,2,9,components,reduced power after a hybrid recall
+lora,component:VEHICLE SPEED CONTROL,components,True,False,False,label noise,model says no,11765301,9,9,components,reduced power after a hybrid recall
+lora,component:ENGINE,components,True,False,False,label noise,model says no,11765955,7,9,components,hesitation and jerking when accelerating
+lora,component:POWER TRAIN,components,False,True,True,label noise,model says yes,11765955,5,9,components,hesitation and jerking when accelerating
+lora,component:FUEL/PROPULSION SYSTEM,components,True,False,False,label noise,model says no,11766819,7,9,components,driver-assist steered into a barrier
+lora,component:LANE DEPARTURE,components,False,True,True,label noise,model says yes,11766819,5,9,components,driver-assist steered into a barrier
+lora,crash,crash,True,False,False,label noise,model says no,11733742,4,9,crash,brakes failed completely; outcome not stated
+lora,crash,crash,True,False,False,label noise,model says no,11742802,7,9,,waiting for a recall airbag part
+lora,crash,crash,False,True,True,label noise,model says yes,11744662,8,9,,deer struck the car; airbag injured the passenger
+lora,crash,crash,True,False,False,label noise,model says no,11748603,7,9,,no description (refers to a previous report)
+lora,deaths,deaths,True,False,False,label noise,model says no,11733079,8,9,,electrical fault locked the steering; hit a parked car; wife injured
+lora,deaths,deaths,True,False,False,label noise,model says no,11744662,8,9,,deer struck the car; airbag injured the passenger
+lora,deaths,deaths,True,False,False,label noise,model says no,11758645,8,9,deaths,motorcycle crashed into a house; rider's outcome not stated
+lora,fire,fire,True,False,False,label noise,model says no,11755594,9,9,,engine seized with smoke
+lora,injured,injured,True,False,False,label noise,model says no,11733742,8,9,crash,brakes failed completely; outcome not stated
+lora,injured,injured,True,False,False,label noise,model says no,11737530,4,9,,motorcycle crash; rider died; cause not determined
+lora,injured,injured,True,False,False,label noise,model says no,11737810,9,9,components,brakes locked at highway speed with nothing around
+lora,injured,injured,False,True,True,label noise,model says yes,11739960,6,9,components,slow acceleration then brake failure; crash; sternal contusion
+lora,injured,injured,True,False,False,label noise,model says no,11749003,5,9,,erratic transmission shifting while towing; dog thrown but unhurt
+lora,injured,injured,True,False,False,label noise,model says no,11753127,4,9,,front collision; airbags did not deploy
+lora,injured,injured,True,False,False,label noise,model says no,11767563,8,9,components,double fatal crash; acceleration despite braking
+lora,component:AIR BAGS,components,False,False,True,model error,model says yes,11728650,4,9,components,aftermarket driver-assist device did not brake; 2 injured and 2 rear occupants died
+lora,component:ELECTRICAL SYSTEM,components,True,True,False,model error,model says no,11728650,8,9,components,aftermarket driver-assist device did not brake; 2 injured and 2 rear occupants died
+lora,component:SERVICE BRAKES,components,False,False,True,model error,model says yes,11728650,3,9,components,aftermarket driver-assist device did not brake; 2 injured and 2 rear occupants died
+lora,component:AIR BAGS,components,False,False,True,model error,model says yes,11734004,3,9,,sudden acceleration in a parking lot; hit a railing
+lora,component:VEHICLE SPEED CONTROL,components,True,True,False,model error,model says no,11734004,5,9,,sudden acceleration in a parking lot; hit a railing
+lora,component:VEHICLE SPEED CONTROL,components,False,False,True,model error,model says yes,11734722,1,9,components,axle / differential; long history of other faults mentioned
+lora,component:ELECTRICAL SYSTEM,components,False,False,True,model error,model says yes,11734923,4,9,components,car caught fire while driving; no brakes
+lora,component:FUEL/PROPULSION SYSTEM,components,False,False,True,model error,model says yes,11734923,3,9,components,car caught fire while driving; no brakes
+lora,component:SERVICE BRAKES,components,True,True,False,model error,model says no,11734923,8,9,components,car caught fire while driving; no brakes
+lora,component:BACK OVER PREVENTION,components,True,True,False,model error,model says no,11735479,4,9,,infotainment display failure disables the rear camera
+lora,component:FORWARD COLLISION AVOIDANCE,components,False,False,True,model error,model says yes,11735479,2,9,,infotainment display failure disables the rear camera
+lora,component:UNKNOWN OR OTHER,components,False,False,True,model error,model says yes,11735479,2,9,,infotainment display failure disables the rear camera
+lora,component:ENGINE,components,False,False,True,model error,model says yes,11737493,3,9,,hybrid battery and hybrid system faults
+lora,component:POWER TRAIN,components,False,False,True,model error,model says yes,11737493,1,9,,hybrid battery and hybrid system faults
+lora,component:STEERING,components,False,False,True,model error,model says yes,11737530,1,9,,motorcycle crash; rider died; cause not determined
+lora,component:SUSPENSION,components,False,False,True,model error,model says yes,11737530,1,9,,motorcycle crash; rider died; cause not determined
+lora,component:FORWARD COLLISION AVOIDANCE,components,True,True,False,model error,model says no,11737810,9,9,components,brakes locked at highway speed with nothing around
+lora,component:SERVICE BRAKES,components,False,False,True,model error,model says yes,11738920,3,9,components,unintended acceleration into a fence; both passengers injured and driver scratched
+lora,component:STEERING,components,True,True,False,model error,model says no,11738920,6,9,components,unintended acceleration into a fence; both passengers injured and driver scratched
+lora,component:VEHICLE SPEED CONTROL,components,True,True,False,model error,model says no,11738920,2,9,components,unintended acceleration into a fence; both passengers injured and driver scratched
+lora,component:ELECTRICAL SYSTEM,components,False,False,True,model error,model says yes,11739611,1,9,,sudden acceleration into a school gate; airbag emblem injured the driver
+lora,component:ENGINE,components,False,False,True,model error,model says yes,11739611,2,9,,sudden acceleration into a school gate; airbag emblem injured the driver
+lora,component:AIR BAGS,components,False,False,True,model error,model says yes,11739960,4,9,components,slow acceleration then brake failure; crash; sternal contusion
+lora,component:FORWARD COLLISION AVOIDANCE,components,False,False,True,model error,model says yes,11739960,3,9,components,slow acceleration then brake failure; crash; sternal contusion
+lora,component:POWER TRAIN,components,True,True,False,model error,model says no,11742245,7,9,,parked car rolled away (park / electronic parking brake); hit a pole
+lora,component:UNKNOWN OR OTHER,components,False,False,True,model error,model says yes,11742388,3,9,components,fuel odor then engine-bay fire
+lora,component:FORWARD COLLISION AVOIDANCE,components,True,True,False,model error,model says no,11742642,5,9,,phantom braking; mild neck injury
+lora,component:SERVICE BRAKES,components,False,False,True,model error,model says yes,11742642,4,9,,phantom braking; mild neck injury
+lora,component:ELECTRICAL SYSTEM,components,False,False,True,model error,model says yes,11743489,1,9,,sudden acceleration onto a parked car
+lora,component:ENGINE,components,False,False,True,model error,model says yes,11743489,4,9,,sudden acceleration onto a parked car
+lora,component:ELECTRICAL SYSTEM,components,False,False,True,model error,model says yes,11744116,7,9,components,touch controls not illuminated at night
+lora,component:FORWARD COLLISION AVOIDANCE,components,False,False,True,model error,model says yes,11745341,1,9,components,car did not accelerate; hit in an intersection; injuries
+lora,component:SERVICE BRAKES,components,False,False,True,model error,model says yes,11745341,1,9,components,car did not accelerate; hit in an intersection; injuries
+lora,component:STRUCTURE,components,False,False,True,model error,model says yes,11745622,3,9,,rear coil spring detached
+lora,component:SUSPENSION,components,True,True,False,model error,model says no,11745622,4,9,,rear coil spring detached
+lora,component:UNKNOWN OR OTHER,components,False,False,True,model error,model says yes,11745758,1,9,,radio static
+lora,component:LANE DEPARTURE,components,True,True,False,model error,model says no,11745882,3,9,,blind spot sensors unavailable
+lora,component:VISIBILITY,components,False,False,True,model error,model says yes,11745882,2,9,,blind spot sensors unavailable
+lora,component:ELECTRICAL SYSTEM,components,False,False,True,model error,model says yes,11746992,1,9,,automatic braking; rear-ended by a truck; injuries
+lora,component:ENGINE,components,False,False,True,model error,model says yes,11746992,2,9,,automatic braking; rear-ended by a truck; injuries
+lora,component:FORWARD COLLISION AVOIDANCE,components,True,True,False,model error,model says no,11746992,7,9,,automatic braking; rear-ended by a truck; injuries
+lora,component:ENGINE,components,False,False,True,model error,model says yes,11748070,4,9,components,fire from the transmission area while towing
+lora,component:FUEL/PROPULSION SYSTEM,components,False,False,True,model error,model says yes,11748070,4,9,components,fire from the transmission area while towing
+lora,component:POWER TRAIN,components,True,True,False,model error,model says no,11748070,7,9,components,fire from the transmission area while towing
+lora,component:FUEL/PROPULSION SYSTEM,components,False,False,True,model error,model says yes,11748599,4,9,,coolant loss into the oil
+lora,component:ELECTRICAL SYSTEM,components,False,False,True,model error,model says yes,11748603,2,9,,no description (refers to a previous report)
+lora,component:ENGINE,components,False,False,True,model error,model says yes,11748603,1,9,,no description (refers to a previous report)
+lora,component:SEATS,components,False,False,True,model error,model says yes,11748978,4,9,,door lock and liftgate faults; rear seat belt stuck
+lora,component:ELECTRICAL SYSTEM,components,False,False,True,model error,model says yes,11749002,2,9,,rear door electric latch failed
+lora,component:STRUCTURE,components,False,False,True,model error,model says yes,11749002,3,9,,rear door electric latch failed
+lora,component:UNKNOWN OR OTHER,components,False,False,True,model error,model says yes,11749271,2,9,,overheating; cylinder head
+lora,component:ELECTRICAL SYSTEM,components,False,False,True,model error,model says yes,11749658,1,9,components,warning lights; low oil; pulls to the right
+lora,component:FUEL/PROPULSION SYSTEM,components,False,False,True,model error,model says yes,11749658,2,9,components,warning lights; low oil; pulls to the right
+lora,component:ELECTRICAL SYSTEM,components,True,True,False,model error,model says no,11751552,3,9,,structure recall part unavailable; infotainment glitches
+lora,component:UNKNOWN OR OTHER,components,False,False,True,model error,model says yes,11753707,1,9,fire,smoke (no flames stated); ABS-module recall
+lora,component:ELECTRICAL SYSTEM,components,False,False,True,model error,model says yes,11758182,3,9,,parked car caught fire; origin unknown
+lora,component:ENGINE,components,False,False,True,model error,model says yes,11758182,5,9,,parked car caught fire; origin unknown
+lora,component:FUEL/PROPULSION SYSTEM,components,False,False,True,model error,model says yes,11758182,3,9,,parked car caught fire; origin unknown
+lora,component:UNKNOWN OR OTHER,components,True,True,False,model error,model says no,11758182,5,9,,parked car caught fire; origin unknown
+lora,component:FORWARD COLLISION AVOIDANCE,components,False,False,True,model error,model says yes,11758489,2,9,components,remote summon feature steered into a parked SUV
+lora,component:LANE DEPARTURE,components,False,False,True,model error,model says yes,11758489,1,9,components,remote summon feature steered into a parked SUV
+lora,component:SERVICE BRAKES,components,False,False,True,model error,model says yes,11758489,1,9,components,remote summon feature steered into a parked SUV
+lora,component:FORWARD COLLISION AVOIDANCE,components,False,False,True,model error,model says yes,11758645,2,9,deaths,motorcycle crashed into a house; rider's outcome not stated
+lora,component:STRUCTURE,components,False,False,True,model error,model says yes,11758832,3,9,,sunroof wind deflector broke; sunroof stuck open
+lora,component:UNKNOWN OR OTHER,components,False,False,True,model error,model says yes,11761061,4,9,,rear camera blue screen
+lora,component:FORWARD COLLISION AVOIDANCE,components,False,False,True,model error,model says yes,11761157,6,9,components,driver-assist reversing hit a pillar
+lora,component:LANE DEPARTURE,components,False,False,True,model error,model says yes,11761157,1,9,components,driver-assist reversing hit a pillar
+lora,component:SERVICE BRAKES,components,False,False,True,model error,model says yes,11761157,2,9,components,driver-assist reversing hit a pillar
+lora,component:FORWARD COLLISION AVOIDANCE,components,False,False,True,model error,model says yes,11761596,1,9,,repeated driver-attention alerts from the lane departure feature
+lora,component:LANE DEPARTURE,components,True,True,False,model error,model says no,11761596,4,9,,repeated driver-attention alerts from the lane departure feature
+lora,component:ELECTRICAL SYSTEM,components,False,False,True,model error,model says yes,11762711,2,9,components,water pump seized; belt failure; lost charging and power steering
+lora,component:STEERING,components,False,False,True,model error,model says yes,11762711,5,9,components,water pump seized; belt failure; lost charging and power steering
+lora,component:ENGINE,components,False,False,True,model error,model says yes,11765065,1,9,,electrical fire under the radio while parked
+lora,component:STRUCTURE,components,False,False,True,model error,model says yes,11765065,2,9,,electrical fire under the radio while parked
+lora,component:VEHICLE SPEED CONTROL,components,False,False,True,model error,model says yes,11765184,4,9,injured,loss of speed on the interstate; engine failure lights; jolting caused pain
+lora,component:ENGINE,components,False,False,True,model error,model says yes,11767563,2,9,components,double fatal crash; acceleration despite braking
+lora,component:VEHICLE SPEED CONTROL,components,True,True,False,model error,model says no,11767563,5,9,components,double fatal crash; acceleration despite braking
+lora,crash,crash,True,True,False,model error,model says no,11741522,4,9,crash,subframe rusted through; mentions having hit another car
+lora,deaths,deaths,True,True,False,model error,model says no,11728650,3,9,components,aftermarket driver-assist device did not brake; 2 injured and 2 rear occupants died
+lora,injured,injured,True,True,False,model error,model says no,11738920,1,9,components,unintended acceleration into a fence; both passengers injured and driver scratched
+lora,injured,injured,True,True,False,model error,model says no,11739724,8,9,injured,false automatic emergency braking caused back pain
+lora,injured,injured,False,False,True,model error,model says yes,11750627,5,9,,emergency lane keeping steered into the oncoming lane; head-on crash killed 2
+lora,injured,injured,True,True,False,model error,model says no,11764091,4,9,injured,airbag deployed without impact; two people with ringing ears
+lora,injured,injured,True,True,False,model error,model says no,11765184,5,9,injured,loss of speed on the interstate; engine failure lights; jolting caused pain

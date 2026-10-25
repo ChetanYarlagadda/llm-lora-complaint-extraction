@@ -1,0 +1,101 @@
+odino,components,crash,fire,injured,deaths,uncertain,note
+11728650,ELECTRICAL SYSTEM;FORWARD COLLISION AVOIDANCE,1,0,2,2,components,aftermarket driver-assist device did not brake; 2 injured and 2 rear occupants died
+11731981,VISIBILITY,0,0,0,0,injured,sunroof glass exploded while driving; glass in eyes but no injury stated
+11733079,ELECTRICAL SYSTEM;STEERING,1,0,1,0,,electrical fault locked the steering; hit a parked car; wife injured
+11733297,BACK OVER PREVENTION,1,0,0,0,,rear camera image wrong; backed into a trailer
+11733326,ELECTRICAL SYSTEM;VISIBILITY,0,0,0,0,components,blower motor (HVAC) wiring faulty after recall repair
+11733742,SERVICE BRAKES,0,0,0,0,crash,brakes failed completely; outcome not stated
+11734004,VEHICLE SPEED CONTROL,1,0,0,0,,sudden acceleration in a parking lot; hit a railing
+11734606,POWER TRAIN,0,0,0,0,,transmission drum failure; shifts on its own
+11734722,POWER TRAIN,0,0,0,0,components,axle / differential; long history of other faults mentioned
+11734923,SERVICE BRAKES;UNKNOWN OR OTHER,0,1,0,0,components,car caught fire while driving; no brakes
+11735479,BACK OVER PREVENTION;ELECTRICAL SYSTEM,0,0,0,0,,infotainment display failure disables the rear camera
+11735954,AIR BAGS,1,0,0,0,,rear-ended another vehicle; airbags did not deploy
+11736819,ELECTRICAL SYSTEM;ENGINE,0,1,0,0,,engine wiring harness shorted with localized flames
+11737084,ELECTRICAL SYSTEM,0,1,0,0,,dashboard fire from the radio area while parked
+11737245,AIR BAGS,1,0,1,0,,T-bone crash; airbags did not deploy; driver injured
+11737493,ELECTRICAL SYSTEM;FUEL/PROPULSION SYSTEM,0,0,0,0,,hybrid battery and hybrid system faults
+11737530,UNKNOWN OR OTHER,1,0,0,1,,motorcycle crash; rider died; cause not determined
+11737810,FORWARD COLLISION AVOIDANCE;SERVICE BRAKES,0,0,0,0,components,brakes locked at highway speed with nothing around
+11737888,ENGINE,0,1,0,0,components,engine caught fire after refuelling
+11738920,FORWARD COLLISION AVOIDANCE;STEERING;VEHICLE SPEED CONTROL,1,0,3,0,components,unintended acceleration into a fence; both passengers injured and driver scratched
+11739168,POWER TRAIN,0,0,0,0,,transmission pump detached
+11739611,AIR BAGS;VEHICLE SPEED CONTROL,1,0,1,0,,sudden acceleration into a school gate; airbag emblem injured the driver
+11739724,FORWARD COLLISION AVOIDANCE,0,0,1,0,injured,false automatic emergency braking caused back pain
+11739960,SERVICE BRAKES,1,0,1,0,components,slow acceleration then brake failure; crash; sternal contusion
+11740029,STEERING,0,0,0,0,,steering pulls to the right; recall repair dispute
+11740116,ENGINE,0,0,0,0,,engine seized
+11740444,AIR BAGS,1,0,0,0,,severe front collision; no airbag deployed
+11741522,STRUCTURE,1,0,0,0,crash,subframe rusted through; mentions having hit another car
+11742245,POWER TRAIN;SERVICE BRAKES,1,0,0,0,,parked car rolled away (park / electronic parking brake); hit a pole
+11742388,FUEL/PROPULSION SYSTEM,0,1,0,0,components,fuel odor then engine-bay fire
+11742642,FORWARD COLLISION AVOIDANCE,0,0,1,0,,phantom braking; mild neck injury
+11742802,AIR BAGS,0,0,0,0,,waiting for a recall airbag part
+11742992,FORWARD COLLISION AVOIDANCE;SERVICE BRAKES,0,0,0,0,components,unexpected emergency braking; braking-system recall
+11743489,VEHICLE SPEED CONTROL,1,0,0,0,,sudden acceleration onto a parked car
+11743877,FUEL/PROPULSION SYSTEM,0,0,0,0,,fuel odor; suspected fuel leak
+11744116,LIGHTING,0,0,0,0,components,touch controls not illuminated at night
+11744502,BACK OVER PREVENTION,0,0,0,0,,rear camera image distorted; recall part unavailable
+11744662,AIR BAGS,1,0,1,0,,deer struck the car; airbag injured the passenger
+11745341,POWER TRAIN,1,0,1,0,components,car did not accelerate; hit in an intersection; injuries
+11745622,SUSPENSION,0,0,0,0,,rear coil spring detached
+11745758,ELECTRICAL SYSTEM,0,0,0,0,,radio static
+11745882,LANE DEPARTURE,0,0,0,0,,blind spot sensors unavailable
+11745901,AIR BAGS,1,0,1,0,,rear-end crash; airbag did not fully deploy; wrist fracture
+11746093,STRUCTURE,0,0,0,0,,recalled trim piece came off while driving
+11746535,ELECTRICAL SYSTEM;ENGINE,0,0,0,0,components,stall from ignition coil failure
+11746992,FORWARD COLLISION AVOIDANCE,1,0,1,0,,automatic braking; rear-ended by a truck; injuries
+11747188,ELECTRICAL SYSTEM,0,0,0,0,,vehicle fails to start; electrical recall
+11748070,POWER TRAIN,0,1,0,0,components,fire from the transmission area while towing
+11748599,ENGINE,0,0,0,0,,coolant loss into the oil
+11748603,UNKNOWN OR OTHER,0,0,0,0,,no description (refers to a previous report)
+11748978,LATCHES/LOCKS/LINKAGES;SEAT BELTS,0,0,0,0,,door lock and liftgate faults; rear seat belt stuck
+11749002,LATCHES/LOCKS/LINKAGES,0,0,0,0,,rear door electric latch failed
+11749003,POWER TRAIN,0,0,0,0,,erratic transmission shifting while towing; dog thrown but unhurt
+11749271,ENGINE,0,0,0,0,,overheating; cylinder head
+11749658,ENGINE;STEERING,0,0,0,0,components,warning lights; low oil; pulls to the right
+11750357,ENGINE,0,0,0,0,,overheating; coolant loss; misfire code
+11750627,LANE DEPARTURE,1,0,0,2,,emergency lane keeping steered into the oncoming lane; head-on crash killed 2
+11750722,STEERING;VEHICLE SPEED CONTROL,0,0,0,0,,accelerates on its own; steering wanders
+11751487,AIR BAGS,1,0,0,0,,collision; airbag did not deploy; driver not injured
+11751552,ELECTRICAL SYSTEM;STRUCTURE,0,0,0,0,,structure recall part unavailable; infotainment glitches
+11752336,ENGINE,0,1,0,0,components,stall; smoke and flames under the hood
+11752997,POWER TRAIN,0,0,0,0,,hard shifting
+11753127,AIR BAGS,1,0,0,0,,front collision; airbags did not deploy
+11753134,STEERING;STRUCTURE,0,0,0,0,components,steering wheel shakes; structure recall
+11753707,ELECTRICAL SYSTEM;SERVICE BRAKES,0,0,0,0,fire,smoke (no flames stated); ABS-module recall
+11754858,ENGINE,0,0,0,0,,engine failure
+11754969,FORWARD COLLISION AVOIDANCE;SERVICE BRAKES,0,0,0,0,components,brakes activated on their own
+11755594,ENGINE,0,0,0,0,,engine seized with smoke
+11758182,UNKNOWN OR OTHER,0,1,0,0,,parked car caught fire; origin unknown
+11758280,POWER TRAIN,0,0,0,0,,transmission leadframe; hard shifting
+11758489,ELECTRICAL SYSTEM,1,0,0,0,components,remote summon feature steered into a parked SUV
+11758645,UNKNOWN OR OTHER,1,0,0,0,deaths,motorcycle crashed into a house; rider's outcome not stated
+11758647,ENGINE,0,0,0,0,,replacement engine failed
+11758832,VISIBILITY,0,0,0,0,,sunroof wind deflector broke; sunroof stuck open
+11759722,STEERING;SUSPENSION,0,0,0,0,,front-end wobble at speed
+11759787,ELECTRICAL SYSTEM;STEERING,1,0,0,0,,stall and warning lights; steering failed; hit another car
+11760647,STEERING,0,0,0,0,,steering wheel sticks
+11760678,VISIBILITY,0,0,0,0,,rear windshield shattered
+11761027,ELECTRICAL SYSTEM;FUEL/PROPULSION SYSTEM,0,1,0,0,components,EV fire while charging
+11761061,BACK OVER PREVENTION,0,0,0,0,,rear camera blue screen
+11761157,ELECTRICAL SYSTEM,1,0,0,0,components,driver-assist reversing hit a pillar
+11761596,LANE DEPARTURE,0,0,0,0,,repeated driver-attention alerts from the lane departure feature
+11761796,STRUCTURE,0,0,0,0,,roof rust
+11762352,FUEL/PROPULSION SYSTEM,0,1,0,0,,fuel leak; truck fire while towing
+11762445,LIGHTING,0,0,0,0,,LED headlight failures
+11762711,ENGINE,0,0,0,0,components,water pump seized; belt failure; lost charging and power steering
+11763340,SERVICE BRAKES,1,0,1,0,components,ABS light; braking and lurching; spun into the median; chest bruising
+11763361,ENGINE,0,0,0,0,,rough idle and stalling
+11763792,AIR BAGS;SEAT BELTS;SUSPENSION,1,0,0,1,,suspension failure; airbags did not deploy; driver ejected and died
+11764091,AIR BAGS,0,0,2,0,injured,airbag deployed without impact; two people with ringing ears
+11765065,ELECTRICAL SYSTEM,0,1,0,0,,electrical fire under the radio while parked
+11765184,ENGINE,0,0,1,0,injured,loss of speed on the interstate; engine failure lights; jolting caused pain
+11765298,STEERING,0,0,0,0,,steering rack loose from the subframe
+11765301,ENGINE;FUEL/PROPULSION SYSTEM,0,0,0,0,components,reduced power after a hybrid recall
+11765955,POWER TRAIN,0,0,0,0,components,hesitation and jerking when accelerating
+11765992,ENGINE,0,0,0,0,,engine failure (connecting-rod bearing)
+11766819,ELECTRICAL SYSTEM;LANE DEPARTURE,1,0,0,0,components,driver-assist steered into a barrier
+11767050,POWER TRAIN,0,0,0,0,,transmission failure
+11767563,SERVICE BRAKES;VEHICLE SPEED CONTROL,1,0,0,2,components,double fatal crash; acceleration despite braking
+11767694,STRUCTURE,0,0,0,0,,B pillar detached while driving
