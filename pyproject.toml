@@ -1,0 +1,11 @@
+[project]
+name = "llm-lora-complaint-extraction"
+version = "1.0.0"
+description = "Narrative to validated JSON on NHTSA vehicle complaints: LoRA-tuned Qwen2.5-0.5B with constrained decoding vs prompted local LLMs and classifiers, with a reference spot-check of label noise."
+requires-python = ">=3.10"
+license = "MIT"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+filterwarnings = ["ignore::DeprecationWarning", "ignore::FutureWarning", "ignore::UserWarning"]
