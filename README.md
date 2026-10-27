@@ -1,5 +1,7 @@
 # LoRA vs Prompting for Structured Extraction from Vehicle Safety Complaints
 
+[![CI](https://github.com/ChetanYarlagadda/llm-lora-complaint-extraction/actions/workflows/ci.yml/badge.svg)](https://github.com/ChetanYarlagadda/llm-lora-complaint-extraction/actions/workflows/ci.yml)
+
 **Can a 0.5B-parameter model, LoRA-tuned on 1,500 complaints, turn NHTSA vehicle complaint narratives into a validated
 JSON record as well as 3-4B local LLMs prompted with the schema, and how much of what looks like model error is really
 noise in the "free" labels?** This project compares nine extraction systems on the same 100 test complaints, scores them
@@ -348,6 +350,8 @@ notebooks/        analysis.ipynb, the walkthrough with tables and figures
 reports/          figures/ and results/ (every number quoted above; predictions without narrative text)
 tests/            pytest: schema and parser, constrained decoder on a toy tokenizer (incl. ties), metrics on
                   hand-computed cases, flat-file parsing, sampling, prompts, keyword rules, classifier outputs, API
+.github/workflows/ CI: pyflakes and the pytest suite on CPU-only PyTorch (toy tokenizer, keyword backend, no
+                  NHTSA, model or Ollama access)
 ```
 
 ## License
